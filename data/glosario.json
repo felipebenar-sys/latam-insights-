@@ -791,6 +791,18 @@
     {
       "termino": "Director científico (CSO)",
       "definicion": "Persona que dirige la investigación de una compañía de biotecnología: decide qué enfermedades estudiar y qué medicamentos nuevos desarrollar. Para quien invierte, el cambio de esta persona importa porque influye en los futuros productos de la empresa."
+    },
+    {
+      "termino": "Leucemia mieloide aguda (LMA)",
+      "definicion": "Es un cáncer de la sangre que empieza en la médula ósea, el lugar dentro de los huesos donde se fabrican las células de la sangre. Las células enfermas crecen muy rápido y desplazan a las sanas. Es más común en personas mayores y muchas no pueden recibir quimioterapia intensa, por eso hay demanda de tratamientos nuevos, lo que importa a quien invierte en compañías que los desarrollan."
+    },
+    {
+      "termino": "Inhibidor de Bcl-2",
+      "definicion": "Es un medicamento que bloquea Bcl-2, una proteína que ayuda a las células cancerosas a no morir. Al bloquearla, las células enfermas pueden morir de forma natural. Se usa contra varios cánceres de la sangre, y para un inversionista es una clase de medicamentos con competidores ya aprobados."
+    },
+    {
+      "termino": "Estudio aleatorizado doble ciego",
+      "definicion": "Es un ensayo clínico en el que los pacientes se asignan al azar a cada grupo y ni ellos ni los médicos saben qué tratamiento recibe cada uno. Así se evita que las expectativas influyan en los resultados. Es el tipo de estudio que los reguladores consideran más confiable para aprobar un medicamento."
     }
   ]
 }
