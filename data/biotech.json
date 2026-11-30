@@ -1,5 +1,5 @@
 {
-  "actualizado": "Nov 23, 2026",
+  "actualizado": "Nov 30, 2026",
   "fases": {
     "Phase 1": "First test of a drug in people, usually in a small group. The question it tries to answer: is it safe, and what dose can be given without causing serious harm? It does not yet try to prove that the drug works.",
     "Phase 1/2": "A study that joins two stages into one. First it answers the phase 1 question (is it safe, and what dose should be used?) and then, with the chosen dose, it starts answering the phase 2 question (are there signs that it works?).",
@@ -12,7 +12,7 @@
     "Approved (China)": "China's drug regulator has authorized selling it there, but it is not yet approved in the U.S. The remaining question is whether it can be approved in other countries, and for that the company keeps running studies, usually phase 3."
   },
   "panorama": {
-    "actualizado": "Nov 23, 2026",
+    "actualizado": "Nov 30, 2026",
     "companias": [
       {
         "nombre": "Arcus Biosciences",
@@ -169,7 +169,7 @@
   "calendario": {
     "mes": "2026-11",
     "mes_texto": "November 2026",
-    "actualizado": "Nov 23, 2026",
+    "actualizado": "Nov 30, 2026",
     "eventos": [
       {
         "fecha": "2026-11-03",
@@ -396,6 +396,14 @@
         "fuente_url": "https://www.biospace.com/press-releases/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-daraxonrasib-plus-chemotherapy-in-first-line-metastatic-pancreatic-cancer-at-ena-2026"
       },
       {
+        "fecha": "2026-11-23",
+        "ticker": "RCUS",
+        "tipo": "Clinical data",
+        "evento": "Stopped the phase 3 study PRISM-1 of quemliclustat in pancreatic cancer after it did not reach its main goal on survival.",
+        "confirmada": true,
+        "fuente_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm"
+      },
+      {
         "fecha": null,
         "cuando": "November 6–9",
         "ticker": "KARD",
@@ -435,15 +443,11 @@
         "enfermedad": "Clear cell kidney cancer"
       },
       "que_hace": "Develops cancer drugs and drugs for inflammatory diseases. Casdatifan is a pill that blocks HIF-2α, a protein that drives the growth of the most common type of kidney cancer.",
-      "estado": "Its phase 3 study PEAK-1 compares casdatifan plus cabozantinib against cabozantinib alone. In data from the ARC-20 study presented in October 2026, with that combination as a second treatment, patients went a median of 14.5 months without the cancer getting worse.",
+      "estado": "Its phase 3 study PEAK-1 compares casdatifan plus cabozantinib against cabozantinib alone. In November 2026 it stopped PRISM-1, a phase 3 study of another drug, quemliclustat, in pancreatic cancer, because it did not reach its main goal on survival.",
       "hitos": [
         {
           "texto": "Start of the phase 3 study PEAK-20, as a first treatment",
           "fecha": "Before end of 2026"
-        },
-        {
-          "texto": "Interim analysis of quemliclustat in pancreatic cancer (PRISM-1)",
-          "fecha": "Q4 2026"
         },
         {
           "texto": "Finishes enrolling patients for PEAK-1",
