@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-27",
-  "generado": "2026-11-27 14:54",
-  "ventana_horas": 48,
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30 19:02",
+  "ventana_horas": 96,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
     {
@@ -10,16 +10,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial - RTTNews",
-          "fuente": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTR3bXQwWEdoLWhlMUZQU3QwT1pOb3RraVVGNEN3MlpZMGp4YlBmVFdFN1h3R1NvVHhUd1dKSzFHcFJxaVNyV1pnNVMzM3ZNMHg4YnhLNjZ4VGprNlRtZzZEREttRHZ2NVZFQUVyeUNPVmpZaUp5czl1N0paU1pzUG92ektuZnNvSUlmc3RVZzYtS0dUS2NnMVNlcFZ0WnNYb2JWSS12aTJqdVFsM3NrbXd0TFRGc1dUaW1rMDY3OS05X1ZmbUJB?oc=5",
-          "fecha": "2026-11-27 10:13"
-        },
-        {
-          "titulo": "Arcus halts a major pancreatic cancer trial after its experimental CD73 inhibitor fails to improve survival - Medical Daily",
-          "fuente": "Medical Daily",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVFVTFJ6WnlYY0s0QUFHRlI5SUl5MmRYLTM3S3I0OXEzcWgxVjRSb0c0akhBTjlxX25zNVpTZUlMWGE0ZnRCdXhLR2J0dXhLY3hrSTVoeWZxZGJxOTZnb0VpSnpVR3Z6bUl1WXo0Q20xMTJkUnZPQVRPMlZlYTU4d1c1VlAtMG5kRDZlQkZka2lveTc1TDgwX1NUVQ?oc=5",
-          "fecha": "2026-11-26 10:33"
+          "titulo": "Arcus Halts Phase 3 Pancreatic Cancer Trial - Wisevoter",
+          "fuente": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW5CNDI5Ri0tS2xtUllhejRQQVM2RklWLVBnblFWcm5HOEdYajNPTmNlQ3N1dS0yNFBRVHJHNldPRE1kSDZLRXJwZjljRXJpUU9NX01odjR3dTNyV2JFTDlIamVPRFBBTElVWnp0VGhORG9qVEZ0MnU4c045NXlWX3ZJV0l0WFJMczIxSldjS3VqbWc3dGxldE16QkdzN19m?oc=5",
+          "fecha": "2026-11-26 23:23"
         }
       ],
       "grupo": "biotecnologia"
@@ -27,15 +21,77 @@
     {
       "clave": "AAPG",
       "nombre": "Ascentage Pharma",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Ascentage Pharma Granted Orphan Drug Designations from U.S. - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVXJuVEtFUWk5N0NNT01hSWlHS1hxRU5JcEZPSHhkUTVWTkttdlBKZkphZmZHbk1UREZ3ZFlfLTQ0aGVDVHlrSmFBdDNRVUpJM2RfZnprdnhfWFgxYjdaaWdZSTBfN2tFbkZDbEpvd2dIT1FMRmg5dDFRWXdfci11X3EzZnhCc01yYTdPQzI5ZmxQNG44LVJ1TE56R2FGdnJ1d3dPb2xJdUtENS11c0ZFZWtOM1lWc1BKcU10ekNhT0J6cVJsazIzaUFHVnRFY04xMGE3a3R0dW13MW5DU2s4RzFJc2ZRRFVSem1NaVFDdERmeWo2amFoazlNZ3NUeXdjcS1VaHlsRldJQzZjamZFZVNzd3FZN1FlUlNlcWJyZU9EMGNCalFXeVZB?oc=5",
+          "fecha": "2026-11-30 18:30"
+        },
+        {
+          "titulo": "Ascentage Pharma Completes Phase III AML Trial Enrollment - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0hVaG4zdlhJWTJQUFFRMENkVGRMNmt2TUlWVnZ0cnRGRDB5ZXoxWDhUcnpGZFo3X21JdEt6NTNuYm52QldHU3ZVcktjeXJET2xDN2hTeUhlX0hXWVd0REhoeG13UVFwSE5qT202MVNmVTNhUXAtZzJ5dFZybUhKRTBVS3h4dFo4REdxcVJ3OE14TzBzYmxsMGhVaGJLMzhp?oc=5",
+          "fecha": "2026-11-30 08:31"
+        },
+        {
+          "titulo": "Ascentage Pharma Completes Enrollment of All Planned Patients in... - Quantisnow",
+          "fuente": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXpDNllXcGZCT1dSbHVVR2Nyc29TVE1xZTRmY1plV1pCcGk1cHpUSXphZHM2VXBHSEUySlF6TXNSbnBnUnh2elByNEhBTjFCNW8tUEpxcllqVGxfRk54c3lKWW5IRWRyRlEyWlFVZXlZSXFmWkVhdFEzN0c0cTFINnRvaUlEbThJcVBocTh1VS15YTFjVndCOTF3Q0FoZnB0Wm5VRnRpVHB0akphbDhj?oc=5",
+          "fecha": "2026-11-30 05:21"
+        },
+        {
+          "titulo": "Why is Ascentage Pharma stock surging today? - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRS1YTE9yNkNlS2dIRVdlTG5GVmZ3dlF6ZXFzTUNRRzZoTVNYcXZrSEZJRWxKTVkxX2lmOWhNVmozaVgzaW5MQUZIUDNrdFY1SDVHVWxnTm0yTkFXNVNWLXFIcDVxTXpXa2RjMkJCbXVUNG1sTU9naHdRV2lCMExMYlVRSVVRLU40VW9JWVdRb3lBbEF3YmJwUDEtQkRITmxxcHFWbXRjWlI?oc=5",
+          "fecha": "2026-11-30 02:18"
+        },
+        {
+          "titulo": "Ascentage Pharma shares jump 19% on AML trial milestone - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUy12UnpUNVk4QjgyRzZTR1lqd1JBRE5MQThEZ2NDRUNDYmpYX3YwbkVCSVJjNlhhM0lDVmNhb2g1T0FTbWdsOXp2a00yYkFIQXNzX2JiMWJVUWlWV2ZtUGd2OWJBREhlSXlqb3Y3ZUZ3Yl9fOVpOQ3EzYnBrZTVJMEVLSFlIcnh6WU1mZTRMYnYtYy1vQ0NqMVdPaTVUUU1jUUo3Q0NMem80TTdfaS13V05ldVhERlk?oc=5",
+          "fecha": "2026-11-30 01:34"
+        },
+        {
+          "titulo": "Ascentage Pharma's Lisaftoclax Hits Enrollment Target in Phase III AML Trial; Hong Kong Shares Gap Higher in Early Trading - BigGo Finance",
+          "fuente": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWGJMV0V5eDZ4Tkw4UzM5UnhMU0IweWFLZm82QzJtczFYdHdMdVRIYkFoekd5dHFKencwOGZzclM5LUZ3RzVVb1NrdHdPSEMta0dWOVdna241dHhvdWNSNFVFdmp5RU9JelFZdWhiUk15aFFDdWc?oc=5",
+          "fecha": "2026-11-29 21:56"
+        },
+        {
+          "titulo": "Ascentage Pharma completes patient enrollment i... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnExS1dkbFlNV0Ftb2w2UmgzRHVUTUhlTjhlMFBTc011LXZFeE1CaWdVaWVzbERvSFg0S3FPMUZwRmZaamUxaG9RY2hFakItcmtkRE0wVU5hTDFfempJcU1XTXB3SnVJQzUteksySW44R2NRR0JLOURCaDZJUmF3U3J2aGk0RHFWNDh2bmRfV21EZy05bHoyM2p6aV83Skd0R1d2NHdva3JySVE?oc=5",
+          "fecha": "2026-11-29 18:43"
+        },
+        {
+          "titulo": "Ascentage Pharma Completes Enrollment of All Planned Patients in Global Registrational Phase III Study of Lisaftoclax for AML - lincolnjournal.com",
+          "fuente": "lincolnjournal.com",
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcnlpSDNaT01yTGh6Y241NlZBS29VRzFEVTJjcW8zRF9lUFV1TVRiQUsyaU9ZRW9DY2hYQ3VQY25ob25CNmhmSjA2UlhpUEhGNUo2aDVTazN2LWJnbjhtNWNzRDBPU0hGcDhYblV3YkRzSUVfeUtZUi1vX0FDSlNxbWMzSElreDVwQlVtUUR2LXcxNmFGRjJBa2Z4dlRkQy1yMzZmMXl1b0V6Ql9OSFZGTGJQQUtaTmhhOS03elcybm5QMEFWVXlZN0ViUU5LeFVHcFlwc0Z5MmtJbjB5cjJldVphc3NHNkpIVVBEV1R0Q2hJVS1CemRJUE1mN2ViUktaS2duZmZhVUFoYTZ0Y0hyX0pyZ1ZZVzFUQ2pNaU5jLTRwZE40RFVRXzJPQk9OVTkteE1LTFFzM0lzZ3BRTXc?oc=5",
+          "fecha": "2026-11-29 18:30"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
       "clave": "CELC",
       "nombre": "Celcuity",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Celcuity Announces Multiple Presentations at the 2026 San Antonio Breast Cancer Symposium - The Manila Times",
+          "fuente": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSjB6OHo3ZkdtSU9TMHd4ZnJCVWJNZ2d6VzZlUnBabUtNYXFRa05rMHdTQjVka1dzUTJnMFVueWFzcURfV3ZzV3JucVc2R1prb2lqUXd5UmxtMS1OcTRINXJrY3NIU25nSk1OZGY4Ykk1VHpvR2t2clV0VTk4aEVwQWhNQ3pENVVfd1dtblU0MnRmOTk4dDZHbW1rVDJHSVExTGk0QVVjNzRWcXV0M1ZBVzdCbXBtV1pDZVV5RHl4NTQ0QkxCQzN1bS1FNWd5OGpSU1I5TF9OaVNsYXUtUTJLRmtkYkNlQzVVZTdsaFJkN2lBYk9Gb1Z3djVhMNIB-wFBVV95cUxOSjB6OHo3ZkdtSU9TMHd4ZnJCVWJNZ2d6VzZlUnBabUtNYXFRa05rMHdTQjVka1dzUTJnMFVueWFzcURfV3ZzV3JucVc2R1prb2lqUXd5UmxtMS1OcTRINXJrY3NIU25nSk1OZGY4Ykk1VHpvR2t2clV0VTk4aEVwQWhNQ3pENVVfd1dtblU0MnRmOTk4dDZHbW1rVDJHSVExTGk0QVVjNzRWcXV0M1ZBVzdCbXBtV1pDZVV5RHl4NTQ0QkxCQzN1bS1FNWd5OGpSU1I5TF9OaVNsYXUtUTJLRmtkYkNlQzVVZTdsaFJkN2lBYk9Gb1Z3djVhMA?oc=5",
+          "fecha": "2026-11-30 08:45"
+        },
+        {
+          "titulo": "(CELC) as a Liquidity Pulse for Institutional Tactics - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUtJTVdfblJQVnZWYzhUSDZCLUNDX3puZm43LXdVek1jQXBmcXZlbmVUbnFJVGlpdjJYYmJTUjZ0MEh4bjVyQU9WRnBSYXlzbnRwUzNoSW5sZWhvdGZmME5BU1Jndk04WC1KTWxsdk9UTlNveFhqbkJ4RlU5aHFsWEtBMlc2NEkwT2ptNDUxSnBVNVNhM1Z2Zi11REtDeUdSOGdzYlA1N29Gd04tZjhCNkdJUi1uaE9DTVpndmV6eUQ4TmJhTE1CQThkRQ?oc=5",
+          "fecha": "2026-11-30 00:30"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -44,10 +100,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Trading the Move, Not the Narrative: (CYTK) Edition - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnZPdVFNdHBCb3RMUGJGZE5iVFJJU0tzVEtwWFFmUko5RGlxbzJ3TTg3SmIxdzBMNHdjdGJlOU1vek1EVGZteVpHUGRUaXgyRU00bGtQV0ktbjRjb2RSZjEyZ0p6TUllcHNiaWYwaXhva1V0d0Y5UmtTSWtDYnZfeWFaSzRrMHlSNVlzbDRMTWtneWZXVkVLLUxSSWhSN2J6VkNiekhPSlBGZ2o5SUFmeXM0RXRfcmwySll3N25fOWFja1V3YnZQbFFB?oc=5",
-          "fecha": "2026-11-26 06:16"
+          "titulo": "Cytokinetics at evercore isi healthconx: launch gains and nHCM push By Investing.com - Investing.com India",
+          "fuente": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYUhvMHdaWk5fZ2lhVV9uQTlSbTlnWlJna3lsclpTSFA1ZkV2UEZZWmY4UERQNTNFSEVUUUhHTlhnQm5LMzFHUkZvSEZIY0QxQy1CRjdtMDFoZHh6NkN1dDF0S2JiRU9mUk84YU9TUlV3TmxlVktON1BmUEt1TUpJQnZUVEQ2dTc0QndweHpDYzVMa21lSEFRNUNKbnRyWnVIMWhaaHN0RjlmaFhRUTRGWlpoaEJ6dVpqSmZNUk1pYmp6OXpMcHc?oc=5",
+          "fecha": "2026-11-30 15:47"
+        },
+        {
+          "titulo": "Cytokinetics, Incorporated (CYTK) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+          "fuente": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbU43SDBEc0d1emE2UTlIYk82TU83VHExdW1WYmFFajZJMWlndW05UWFIVTJ0YlVZTWhER2dPYnVoUEFoSzYtLWd6VEhhVkJneXNtdEtkYkEwVGNPX3NRR244RUVrVWw0cU9TQ1pFcW5sNVpyZXpnaWNrbHhmNGdILXZuYVhQTUU1cFlmeFVLd21jQQ?oc=5",
+          "fecha": "2026-11-29 14:54"
         }
       ],
       "grupo": "biotecnologia"
@@ -57,6 +119,24 @@
       "nombre": "Edgewise Therapeutics",
       "estado": "con_noticias",
       "noticias": [
+        {
+          "titulo": "Unusual Options Volume Report: SMMT, XIFR, EWTX - Schaeffer's Investment Research",
+          "fuente": "Schaeffer's Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazVjN21JSVplc3dsWXJMNzNTdUE0SUN3dS1UVVRoVnRTYVNsWWNJenh0ejNCNFBfZ3FyTk1GUW0teThSd0FGbHZBUmxsYkdZQ1FqTWRBOGFUOG43Y2lkY2xGTjkzcFB2UU9xOEJkdkJTQzBTZ1JrZDlySmpaVHpySEV6dERXdkVzbFVzbmVsX1VOcFBsZDZ2c2JpRXVSR0hZdUlYbmI1Sm9Tdw?oc=5",
+          "fecha": "2026-11-30 11:38"
+        },
+        {
+          "titulo": "Unusual Options Volume Report: SMMT, XIFR, EWTX",
+          "fuente": "Schaeffer's Investment Research",
+          "url": "https://finance.yahoo.com/markets/options/articles/unusual-options-volume-report-smmt-163829176.html",
+          "fecha": "2026-11-30 11:38"
+        },
+        {
+          "titulo": "Edgewise Therapeutics (EWTX) Stock Looks About Right On A Huge Three Year Run - Yahoo Finance",
+          "fuente": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHZzMWRkb09UOGIyb0N2UDY3Z1VialZJdnRwVGRSX0NVb2N1SXozZGhCQ2Q0bGJVSVYwYVd3d1ZvTno3TFU5UTk0WHdETUdTbkp1emJCdXBnVGZpN3F2VGFlazc5Z1BfMTVpTDNFb2xRWnl1dVhSRnFkTXc5RUt5RmQxNHZNTU5fMHFncU9rRWZBTkNicnJKNVgxM19yOElKZUx5NFRn?oc=5",
+          "fecha": "2026-11-27 17:11"
+        },
         {
           "titulo": "Edgewise Therapeutics stock hits all-time high of 48.78 USD - Investing.com",
           "fuente": "Investing.com",
@@ -76,8 +156,57 @@
     {
       "clave": "IDYA",
       "nombre": "IDEAYA Biosciences",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "IDEAYA wins FDA priority review for darovasertib combo in metastatic uveal melanoma - AllSci",
+          "fuente": "AllSci",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNelJ1bU9jeFNaTXZvd2hQYWZDSWU3M1FyYXN3WDdRd2ZxeUM2MUZ2QlVLNUV4bXZwQXRoZXp4T1R4QTZ3STR0N1JnYV9lM0lKOFJKUHFYdUw5eW5ZZmRYUG1sSFJQSW1rY0NOVHZhMVhlMVROaVF3RFNoZ2lhTE41YTlrSQ?oc=5",
+          "fecha": "2026-11-30 14:28"
+        },
+        {
+          "titulo": "Ideaya Biosciences stock target reiterated at $63 by Wedbush on FDA NDA acceptance - Investing.com India",
+          "fuente": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXlkX3ZQX2h6WjYtY1RCdjFHQnBLWUZfN0hwQWp2dTVORXNpZDFKVVBpcFpESmhqcWJzb2lYSzRxYlk5R1lmQ2N6UkIwd1R3czE4VzZhcjRxUkF2ODloU3NvaVJJbzNReW5QcWxUYnRyT0syTTJPSjBXVkZZTjEyNV9RRnhia0hKb1Ixc3Vsc0RUaWlvd1I0Nk5SWTUtS1N2Z0N2ZzRTU0VXeHJCWTBQN0NqWU1ZNy1COEJHUks0SDloWmpaaTJ3MlozQ0ZrOUhQemJwVGlXbE9Hdw?oc=5",
+          "fecha": "2026-11-30 12:15"
+        },
+        {
+          "titulo": "IDEAYA Wins FDA Priority Review for Melanoma Drug - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTlPa215MEFRTzVYY0JhMVZMRjlwWS15NEhSVEdSenA5QzVURERhRGl0MndWSmFZenA2NlRObXJ6RTQxM25rdF9NZmFtLWhybkM3ckJiWFFIS0FGVS01Y1FnVHNOV2MzYklkRFVabHNjcE9GV0NFOEtNNm5QY3lpLWI5amh5aE9aTkpjdVBMTTlOcW5fZ1lqWXo4dkg5Rmc1Snc?oc=5",
+          "fecha": "2026-11-30 11:09"
+        },
+        {
+          "titulo": "IDEAYA Biosciences gets FDA priority review for darovasertib in metastatic uveal melanoma - Mugglehead Investment Magazine",
+          "fuente": "Mugglehead Investment Magazine",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0lqUTgyb0EwaVRrMV9HM1lBQ3F3cldBRlNBbWEwSkxIbnV2Y2tOcWlYM0Rla1lPdUVQYVJPREFpTDM4dnpCbDVZaGVlVzhobkpVX2NLdzc2TDVXU1hVUkc2czV2ZHVEbnlPcXJBcEozek80VENldUdNdnpjckVHNA?oc=5",
+          "fecha": "2026-11-30 07:46"
+        },
+        {
+          "titulo": "FDA gives IDEAYA's eye-cancer combo priority review, May 30 decision - MLQ.ai",
+          "fuente": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1hJRVZSWTNkTTVUWEc1M1NMOHd0bU9pZGRWbldtV1B5SkVEZVhUU0drS1VvUjBGNC1JRktucVlPWDRIVlQxWTdOb2dKSXRPV0V5eFZqbzFmVUtiMFhCNUp6STJFUTl2VnVJMFh1Z1FvODlNVmhDb1FvSVo0VHJBcTl3bndmYkJicDFrNjczcno?oc=5",
+          "fecha": "2026-11-30 07:27"
+        },
+        {
+          "titulo": "FDA accepts IDEAYA’s NDA for uveal melanoma drug combo - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGpIdXNsMnRieE8taHF6c3F3RXJDYlVuN0prWGRZeURFajVuY3JOUlZFLUFyS2tfYm82Wk92U0dFNlhrLW9mVFhYNFJZaFBBSGUzeFVxcm5UZmNPOTNtNDV3bWphejFIaFh4RVo5c1pWX2lhMktvdHpwMFFJOElHaEItN2kzYnFsS1JlUms1RXpsYWdKa211WHdVU0ZMU2xVaHNTSVd5T0RWMTJ5VDRj?oc=5",
+          "fecha": "2026-11-30 07:00"
+        },
+        {
+          "titulo": "IDEAYA’s Darovasertib Combination Wins FDA Priority Review - Securities.io",
+          "fuente": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR05PU09EcGJDUEVBc0FlSE1qbkZnOUlkbEFxTUw4aHV5VGVxV2VLSjZhRnFZM0dXNGZkeDZhMEx0ZE1hUGhITXJVNEpQbEEySVFXcGRPelpWUTJmTGtORUFLSVU2SHk2U3BpblZwQVVrOHhqbWV3MzRVQmNxQ2phczdRbU1ockhjWTFNVg?oc=5",
+          "fecha": "2026-11-30 06:15"
+        },
+        {
+          "titulo": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma - PR Newswire",
+          "fuente": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRHg0M3NfMHJ5OE5DYk5WS05lZEdGUlNOTTUwYVdfb2RENEtZUFFubXRSbF9zdmVtZHNRWURYS3dseTZ2SjR5ODNVNEVMMHdGSUpDOVotUUVjYWkybGQ0TFpXZ1hNNnlJazA3ejRRdjRrZENuY00xT0lhQnJDakxxWDc1UW1sWTVRUW5tVEZYQXpkVlR2TV9aMlpLWUJ4VEJrQndRWTZMRjhNaXFyTzZKNk5ndkdIb1dseVNSNVV1Y1BzaWJIeVdFTGRtUkozSS1JdmpxV2EzdzRvcE1FRF9wbm1kOWF3MlhacVJLeW9Gc0tnNlYwUlEzbXFDV2tJX05Rd0M4WlFER3N5THVDQUVSVXFENDBDWkF0UlozWmQzY1hZRW0xdkJ4LUV5UVc2QTFFR0V3SUlYekZadGc?oc=5",
+          "fecha": "2026-11-30 06:00"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -93,9 +222,33 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Fair Value models flagged Kardigan as overvalued before 50% plunge By Investing.com - Investing.com Nigeria",
-          "fuente": "Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSnp5ZFk5MWltXzFNelRac1NUaEdoMjVFMlFCQmJDazlNekFBZ2Q0TUd3Z2h3OFAyOHB5TEphbHFDelNIX2hGQlhYTzVNYjhaRHJCaHdqQTVFUi1kUE1OSWhVdEljREhOUUwzUjRGV3A3UVdLNmgzcDlwR1h3V2tXQW9Idy1oem1VMDhMQm1qWWRSMW9Qc1Vnb05HM0F4cUpPNTl2LWNXVkdTcWtFU293Njd6MTZHeHJBOGNJcUNUUWVNaThV?oc=5",
+          "titulo": "Slide of 8% Hits Kardigan (NASDAQ:KARD) Today as $591.4 Million Cash Pile Meets a Run of 2027 Pipeline Readouts - Kalkine",
+          "fuente": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY3pPa25Sd3hfZjFGRnhQZDkzb2U5WUNyZDNkNkFTd2ttWFFNc3VncXFEYkhMM0RNXzJsbmp2Tkp4RW5Teko2SEZiYW4xdUp5czIwREpHeHdyVEFzclZkYTkzRjFaMEhyZ3JDY1ZxanJlM1BDLUlHSk9uMUFCWThRbXJuMHNfVDJfS3RzdUVRZXB1YXJTZkttUE5iVmdZQ21YbEFZNlhJREZxdEhBblpHTWpfdExyaWZSRU5leVJhUmQ2RlV3cWdWNlAyRW5UUEVLZGo0WjdNa2M0TUw3?oc=5",
+          "fecha": "2026-11-30 14:45"
+        },
+        {
+          "titulo": "Top 5 Decliners Falling Again: Kardigan (NASDAQ:KARD), Dick's Sporting Goods (NYSE:DKS) Lead the Slide, and More - Kalkine",
+          "fuente": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2hQLXRJbmxoVnRrS1dzR2RKbVN6WE5zS3lLWDRndHpzZG1NRDB2VHUwUHdIMC05b0RTczk4SG5VNS1ZZXh4c1JjR2ducW5UbldiN3BfV085OWw4ZFVmeThhcmk3aWozTkhaOEIyQ0NRWVF4Qm5tUFFidXM4TFVYWDhGZnlTa2FWRjlPUXFCTnhJWUh0MEUxd1lwS3Q3OFFRbjBDMWNma2o1a3B3SmFaeVlkb0hndndVb0hSejVUM2RCQnVvZkdyQ3IyTGJXY0s5OXRuVlByYzg5bWs?oc=5",
+          "fecha": "2026-11-30 14:45"
+        },
+        {
+          "titulo": "What Is Behind Kardigan (NASDAQ:KARD) Dropping 8% Today? Three 2027 Trial Readouts and $591.4 Million in Cash - kalkine.ca",
+          "fuente": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa2hYZUVTS1QyVUZ4RkZYVWo1dmNDYkJDbDhzckdXM2RhS3lILTgxTWtLYThxUi1VRGh3RDNCbzRHSld2QzBEWWwteEJybFhHNXJqVTdpWDNRMzB6bHdoTFhUZ29ZWDFGTmRFWVUtRFpGU2d0SDVwTGEtaUxMeXZvSzZHdlh6UlZ1WkkwWXNOQU5pY0lWYU1sTjhOYkZObHlPY1NUbGZrdFk1dktxZFA2OHFRTlkzTEllYzZEclpRZjEtRWM2dlQzaFZJaFkzLUdidGI0?oc=5",
+          "fecha": "2026-11-30 14:34"
+        },
+        {
+          "titulo": "Top 5 Stocks Skidding Lower: Kardigan (NASDAQ:KARD), Dick's Sporting Goods (NYSE:DKS) and More - kalkine.ca",
+          "fuente": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEtjWEJER0pva0dHY3FYN3RydTR0V2R0d2RsZHloeG1iUWEzQUlqeU9wdVFXS1hiWUdCc0NxZkxvQjJETXR5WUZ4LUxGakNUeW9MNUxFOHo1dmQzMWFQOExTRjJPZmtyYkRqTHBXZ1dSVEtiNzNNUmNnY19qZzdUYzJ2eXhaOHpJSXQtY2dnZmkwZFJGVzdBdklLRFlPX3VpbzdyOXZnMDBhb2o5NU54cDd3VXBkZHByZVExZi1oUQ?oc=5",
+          "fecha": "2026-11-30 13:32"
+        },
+        {
+          "titulo": "Fair Value models flagged Kardigan as overvalued before 50% plunge By Investing.com - Investing.com South Africa",
+          "fuente": "Investing.com South Africa",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHFzcV8tNERUcDF0OEVNZFdyRkF0eVRGQVRDOVZOYmpRNW50YkZoTzB3MHVkVXV6aWFZUzVSUk9ibElTcEVrVFNBeWo1TXRqMWpvN2VoYWtnOUtTX25kbjV4aU9OYWVTaThjbHg0NV92d0JnVTdnVGcyR0hacktCclpobjJ4c3A4S2pwbFZOOEdEb2Z4WVh2a3R0QmdYc3hmZ1otUXhIYV9CZXJBaHEwV2d0SXFEUUFhU1JjYmdfd0FRSFND?oc=5",
           "fecha": "2026-11-27 00:12"
         }
       ],
@@ -104,8 +257,39 @@
     {
       "clave": "PVLA",
       "nombre": "Palvella Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Palvella Therapeutics to ring Nasdaq Opening Be... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcllvRV9PaFlCUTJYWGIxZXlsZElGM1piSDFNRllOSGd0eEpXV2FNNlBrREFCaUxCRmsyYmRhei0xTklPdGtsbVY4akxyOE0tSmZpQ3ZmRDhaZEVhMkQ3TzNxQkhsMVpBQy1vblBSUjNycE9yS1oyeXUwN1h4MlVQcVVzNDJXcTdJck1UN21Ia0hlemNNMUFDMGprZWZhV090bHZmSjBhMlZUZ2dHWHBEcw?oc=5",
+          "fecha": "2026-11-30 07:42"
+        },
+        {
+          "titulo": "Palvella Therapeutics to Ring the Nasdaq Opening Bell on December 7, 2026 - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPem9kWWwwM2xBY0ZPWFZRbThtc3I1RFI3cWFhTTh3YnNVVXVpaFlsNF9sMk14QThtYmhkYnl5VS1GN2hnd1lwQWNxSnNISmlwUGFIRGcydEpDVzNrbWhha3YxWVZwYTVuWUdLeEpVZHFtdDBEdEtyYnZkNkN0MTRxQks1MVZVNjBha2dRMHdqdm5vbEhtZEtFUHZ3LUpjZE1CYUVPdENEdFBMZUg3M2h1QUlqdjF6djFodWpPX3dteE1ERGtRNjVET1VXeEpkZmpWVlZrZ2Y5RjZLRnhG?oc=5",
+          "fecha": "2026-11-30 07:30"
+        },
+        {
+          "titulo": "Palvella Therapeutics stock backed by H.C. Wainwright after EMPD program diligence - Investing.com UK",
+          "fuente": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYzFmY3ItOHhPVTk1d1B4UGlqS1p2STVUMWgtME9xX0lhMnlseS0wUU5HVndNY2x2UGlGWW5YU1lJNHJMSnNCc1FwNTF6V0dSZXN2Z3I5YTE4NDF1dWJHdGd1ZEw3SlFTYzV1d0NDNG9lQ2hRdjlUQWJzQ3JtMks5OUZMTEpHX1d0aDR6eW52anJhaTRIQWpxVXpUV2UtWUctTlljLUR4MUtfZlFsbjcxOXhRZEg2X1hVVHdNR2E4bmxwQU5DdGQzNksyOHdIRGlGZ1Y4MmdqZ1c?oc=5",
+          "fecha": "2026-11-30 06:52"
+        },
+        {
+          "titulo": "Palvella Targets Rare Skin Cancer With New Topical Therapy - MyChesCo",
+          "fuente": "MyChesCo",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1RkR0ZnbjFZSk56XzhCNEhUSHlZUE9GbWpMOS0zYm9zX3JpZ1JPWElhSE1NYzd1SGZhX0l5eWplblMzVU5nTk9ucnVPWll4LTBIWGNocUJyOUdrSkUzLTMtZC0wMWtFV3gtalpoSU9xU0hLRy1Nb0RLaFhlcHU5VU9kcnVMRmtaUWFvOV9JbmVic1A1YXdqXzNjTTFxU3BES3pmaGZRb3ZnWVIwR0hWR3JtcE5qZw?oc=5",
+          "fecha": "2026-11-29 18:54"
+        },
+        {
+          "titulo": "Palvella Advances Topical Docetaxel for Rare Skin Disease - Wisevoter",
+          "fuente": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcy1USVJoYUxxZjdNMmZuelhGdFdKTmFESkVBQTdud2hmUDVqZ3NneW0zZHQ5Z2xoTlduWU5oUDYtellla2NQT2loaGU5UkJ3VFdhb3JXUFJwZG9pX1FYUml4Nlhsa3pWelBUU2d1c2xUY3JHSEpZdXJ1TnYxTXI1TTZHWkpweVdNSGlYRTV5enI?oc=5",
+          "fecha": "2026-11-29 12:29"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -121,28 +305,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Jesse Garcia on Transforming the Future of RAS-Driven Cancers – Revolution Medicines - Oncodaily",
-          "fuente": "Oncodaily",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mLUdMa1VpdTJaV0tqZGoyZjY4azB6V04yVVBOdDVHUUpsc2tudTZzTldwekg4b1lyQlVITjVfMG9wY2h1MkVEbFhSXzhoR2FmazN0YjE1anR6NjRUcE4zdVlndzNHX2d5?oc=5",
-          "fecha": "2026-11-26 09:34"
-        },
-        {
-          "titulo": "Understanding the Biology Behind RAS-Driven NSCLC – Revolution Medicines - Oncodaily",
-          "fuente": "Oncodaily",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9udUNsWS1HcW0yVm5NVDlzRWgzLTBtVzJ6eXdzUUlTZEFCb09zU1llbUdwSkVsTzZyZTdEbS1GY1lBZGhpWnhZUmoza0wwa0daVDJ3T0RySnBBZDNNRTdLYlNmUmhpeXo3TDNDMzVYNzI2ZF9zSjh0bQ?oc=5",
-          "fecha": "2026-11-25 18:04"
-        },
-        {
-          "titulo": "Revolution Medicines (RVMD) Stock Gets Fair Value Bump After Rasonque Launch Praise - Yahoo Finance",
+          "titulo": "The Zacks Analyst Blog Highlights Vera Therapeutics, BridgeBio Pharma, Revolution Medicines, Agios Pharmaceuticals and Stoke Therapeutics - Yahoo Finance",
           "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRll0b0NlUkxMQ24zUkM2V3RWLVN6a0h2cVZEQ2o2RHpHTTB3aWktV0JwRHMxU3hIVUE0cGFKVUY4ZVRxOFFGX01mQlFPZFpEbjdzTXNYS1lpTE9FVVZJandkcGV5bnRzVERWR1FtR0tMUUoyVGRaWVJGM0Z2ZHZETU9RcXp1ajhIRm5Zc0xvTk9wSUI4OXlaczlTVWtoUUk4NUZ3?oc=5",
-          "fecha": "2026-11-25 17:08"
-        },
-        {
-          "titulo": "How Investors May Respond To Revolution Medicines Stock As Pancreatic Cancer Data Impresses - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlE5aldvWUt3NWhJWVRvWE5YcjhSbHRwd0VCRkZxb3VWWGRVaDlmdFM3VTdvVDEzVGRwZ29BbDZPQjhuMjBmX3ZDNGlOckRyRi1KS3Jra2hiSjhvUEZJXzhEY19vZGN3T0c0TVQ2aDliWVdqUmlBVjJnamdaX1hicm1BR3NHZ3d4d0NEb29vaFpyMjRTZ1Y1S2JlQmozd0J3RWtXekpR?oc=5",
-          "fecha": "2026-11-25 16:12"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZjNrYTRIeUhUT3hRclloU2kxbEZ4dTVrSXljSzl4bkZLTjhFQUpFR2RldkI1QllPNkg0NlJfLVZvd1AzSE54cER0QmFRbnktZlM2WUtLWlBsQ2g3VUozUFFXdW9xYlZLNjl3ek1QUmI1ZVpQVlByZnEwWmFZYktBRUhVZDVOeUw3aGt0X3ZNdjAzSlRLc0s5Umpzcw?oc=5",
+          "fecha": "2026-11-27 01:44"
         }
       ],
       "grupo": "biotecnologia"
@@ -157,8 +323,15 @@
     {
       "clave": "TNGX",
       "nombre": "Tango Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Tango Therapeutics (TNGX) Stock Looks Expensive Against Its Book Value - Yahoo Finance",
+          "fuente": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWZaUzlNeUp6N1FwTEpQTE0yRTljdTI5enNlU1Zmb0l2dVhYcEVKemZlQ3ZqWjBsRUVLRklaTUoxOXNKajhlRjBrdmtQRG9TNWV2WUJZM2JRRXBSVkVDQWJIWjU0Zmw3YlU4LXA0T1NtbjEtOGlYX0JoeDNXQ2Zyd2EydjI3TFRPVlYtQWViV0xfWWl0VFlDOHhUMnVlLUhvc2c?oc=5",
+          "fecha": "2026-11-28 02:10"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
