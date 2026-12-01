@@ -2,6 +2,30 @@
   "mes": "2026-11",
   "notas": [
     {
+      "id": "2026-11-30-01",
+      "fecha": "2026-11-30",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "AAPG",
+      "fecha_noticia": "2026-11-29",
+      "titulo": "Ascentage Pharma termina de inscribir pacientes en su estudio de Fase 3 de lisaftoclax contra la leucemia mieloide aguda",
+      "resumen": "Ascentage Pharma informó el 29 de noviembre que completó la inscripción de todos los pacientes previstos en GLORA-3, su estudio global de Fase 3 de lisaftoclax en leucemia mieloide aguda (LMA).",
+      "contexto": "GLORA-3 es un estudio aleatorizado y doble ciego, en varios centros y países, pensado para pedir la aprobación del medicamento. Incluye pacientes con LMA recién diagnosticada que tienen 70 años o más o que no pueden recibir la quimioterapia de inducción estándar por otras enfermedades u otros motivos. Prueba lisaftoclax, una pastilla que bloquea la proteína Bcl-2, junto con azacitidina. El comunicado no dice cuántos pacientes se inscribieron.",
+      "que_significa": "Con la inscripción completa, el estudio pasa a la etapa de seguir a los pacientes. Su objetivo principal es la supervivencia global, es decir, cuánto tiempo viven los pacientes; también mide cuántos responden al tratamiento y la seguridad. Lisaftoclax ya está aprobado en China desde julio de 2025 para adultos con leucemia linfocítica crónica o linfoma linfocítico pequeño que ya recibieron al menos un tratamiento, incluido un inhibidor de BTK, y está en la lista de reembolso de China. En Estados Unidos todavía no está aprobado por la FDA. La compañía tiene en marcha cuatro estudios globales de Fase 3 con este medicamento.",
+      "mirar": "La compañía no dio fecha para los resultados de GLORA-3.",
+      "terminos": [
+        "Leucemia mieloide aguda (LMA)",
+        "Inhibidor de Bcl-2",
+        "Estudio aleatorizado doble ciego",
+        "Fase 3",
+        "Supervivencia global (OS)",
+        "Aprobado (China)",
+        "FDA"
+      ],
+      "fuente": "Ascentage Pharma (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411603/0/en/ascentage-pharma-completes-enrollment-of-all-planned-patients-in-global-registrational-phase-iii-study-of-lisaftoclax-for-aml.html"
+    },
+    {
       "id": "2026-11-24-02",
       "fecha": "2026-11-24",
       "categoria": "biotecnologia",
@@ -1018,6 +1042,7 @@
     "https://www.globenewswire.com/news-release/2026/11/05/3396310/0/en/palvella-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
     "https://www.globenewswire.com/news-release/2026/11/05/3396999/0/en/celcuity-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
     "https://www.globenewswire.com/news-release/2026/11/16/3403219/35409/en/cytokinetics-announces-prescribing-information-for-myqorzo-aficamten-expanded-to-include-data-from-phase-3-maple-hcm.html",
+    "https://www.globenewswire.com/news-release/2026/11/29/3411603/0/en/ascentage-pharma-completes-enrollment-of-all-planned-patients-in-global-registrational-phase-iii-study-of-lisaftoclax-for-aml.html",
     "https://www.infobae.com/america/agencias/2026/11/10/el-emisor-brasileno-dice-que-la-inflacion-exige-mantener-los-tipos-elevados-por-mas-tiempo/",
     "https://www.infobae.com/economia/2026/11/02/las-acciones-argentinas-cayeron-por-sexta-rueda-seguida-el-riesgo-pais-supero-los-800-puntos-y-el-bcra-no-compro-reservas/",
     "https://www.infobae.com/economia/2026/11/09/cae-el-riesgo-pais-argentino-en-una-sesion-positiva-para-los-mercados-internacionales/",

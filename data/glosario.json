@@ -803,6 +803,26 @@
     {
       "termino": "Estudio aleatorizado doble ciego",
       "definicion": "Es un ensayo clínico en el que los pacientes se asignan al azar a cada grupo y ni ellos ni los médicos saben qué tratamiento recibe cada uno. Así se evita que las expectativas influyan en los resultados. Es el tipo de estudio que los reguladores consideran más confiable para aprobar un medicamento."
+    },
+    {
+      "termino": "Designación de medicamento huérfano",
+      "definicion": "Es un estatus que la FDA (en EE. UU.) o la Comisión Europea dan a un medicamento en desarrollo para una enfermedad rara. No significa que el medicamento esté aprobado. Si llega a aprobarse, la compañía recibe beneficios como años de exclusividad en el mercado y descuentos en tarifas, lo que puede hacer más rentable el producto."
+    },
+    {
+      "termino": "Revisión prioritaria",
+      "definicion": "Es una decisión de la FDA de revisar una solicitud de aprobación más rápido de lo normal: en unos seis meses en lugar de unos diez. Se da a medicamentos que podrían mejorar de forma importante el tratamiento de una enfermedad grave. No garantiza la aprobación, pero adelanta la fecha de la decisión."
+    },
+    {
+      "termino": "Solicitud de nuevo medicamento (NDA)",
+      "definicion": "Es el expediente que una compañía entrega a la FDA para pedir permiso de vender un medicamento nuevo en EE. UU. Incluye los resultados de los estudios clínicos y datos de fabricación. Cuando la FDA la acepta para revisión, fija una fecha límite (fecha PDUFA) para decidir."
+    },
+    {
+      "termino": "Síndrome mielodisplásico (SMD)",
+      "definicion": "Es un grupo de cánceres en los que la médula ósea produce células de la sangre defectuosas y en poca cantidad. Es más común en personas mayores. En algunos pacientes, sobre todo en los de alto riesgo, puede convertirse en leucemia mieloide aguda."
+    },
+    {
+      "termino": "Melanoma uveal",
+      "definicion": "Es un cáncer raro que nace en el ojo, en la capa que contiene los vasos sanguíneos y el iris. Es distinto del melanoma de la piel. Cuando se extiende a otros órganos (metastásico), sobre todo al hígado, es difícil de tratar y hay pocas opciones."
     }
   ]
 }
