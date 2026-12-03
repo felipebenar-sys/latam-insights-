@@ -1,6 +1,11 @@
 {
   "meses": [
     {
+      "mes": "2026-12",
+      "notas": 2,
+      "ediciones": 1
+    },
+    {
       "mes": "2026-11",
       "notas": 31,
       "ediciones": 16

@@ -1,0 +1,57 @@
+{
+  "mes": "2026-12",
+  "notas": [
+    {
+      "id": "2026-12-01-02",
+      "fecha": "2026-12-01",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "AAPG",
+      "fecha_noticia": "2026-11-30",
+      "titulo": "Lisaftoclax de Ascentage Pharma recibe designación de medicamento huérfano en EE. UU. y Europa para el síndrome mielodisplásico",
+      "resumen": "Ascentage Pharma informó que la FDA y la Comisión Europea dieron a lisaftoclax la designación de medicamento huérfano para tratar el síndrome mielodisplásico (SMD).",
+      "contexto": "Lisaftoclax es un inhibidor de Bcl-2, una proteína que ayuda a las células de cáncer a no morir. Ya está aprobado en China para un tipo de leucemia (CLL/SLL) en pacientes tratados antes. En SMD se estudia en GLORA-4, un estudio de Fase 3 en pacientes recién diagnosticados de alto riesgo, que se realiza en EE. UU., China, Japón y Europa. Antes de esta, lisaftoclax tenía cinco designaciones de medicamento huérfano de la FDA.",
+      "que_significa": "La designación no es una aprobación. Si lisaftoclax llega a aprobarse para SMD, la compañía tendría beneficios como siete años de exclusividad en EE. UU. y hasta diez en la Unión Europea. El SMD es un cáncer de la médula ósea que en algunos pacientes se convierte en leucemia mieloide aguda.",
+      "mirar": "El avance y los resultados del estudio de Fase 3 GLORA-4 en SMD.",
+      "terminos": [
+        "Designación de medicamento huérfano",
+        "Síndrome mielodisplásico (SMD)",
+        "Inhibidor de Bcl-2",
+        "Fase 3",
+        "FDA",
+        "Leucemia mieloide aguda (LMA)"
+      ],
+      "fuente": "Ascentage Pharma (comunicado, formulario 6-K ante la SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea0314013-6k_ascentage.htm"
+    },
+    {
+      "id": "2026-12-01-01",
+      "fecha": "2026-12-01",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "IDYA",
+      "fecha_noticia": "2026-11-30",
+      "titulo": "La FDA acepta revisar darovasertib de IDEAYA contra el melanoma uveal metastásico y le da revisión prioritaria",
+      "resumen": "La FDA aceptó para revisión la solicitud de IDEAYA para vender darovasertib junto con crizotinib en pacientes con melanoma uveal metastásico. Le dio revisión prioritaria y fijó el 30 de mayo de 2027 como fecha límite para decidir.",
+      "contexto": "Darovasertib es una pastilla que bloquea la proteína PKC, y crizotinib es otra pastilla que bloquea la proteína c-MET. La compañía dice que es su primera solicitud de este tipo y que la FDA no planea por ahora una reunión de comité asesor. El medicamento ya tiene designaciones Fast Track, de medicamento huérfano y de terapia innovadora. Servier tiene los derechos fuera de EE. UU. desde 2025.",
+      "que_significa": "Aceptar la solicitud no es aprobarla: significa que la FDA empezará a estudiar los datos. La revisión prioritaria hace que la decisión llegue antes de lo normal. El melanoma uveal es un cáncer raro del ojo y, cuando se extiende, hay pocos tratamientos. Darovasertib todavía no está aprobado en ningún país.",
+      "mirar": "La decisión de la FDA, con fecha límite el 30 de mayo de 2027.",
+      "terminos": [
+        "FDA",
+        "Solicitud de nuevo medicamento (NDA)",
+        "Revisión prioritaria",
+        "Fecha PDUFA",
+        "Melanoma uveal",
+        "Designación Fast Track",
+        "Designación de terapia innovadora",
+        "Designación de medicamento huérfano"
+      ],
+      "fuente": "IDEAYA Biosciences (comunicado vía PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html"
+    }
+  ],
+  "urls": [
+    "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+    "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea0314013-6k_ascentage.htm"
+  ]
+}

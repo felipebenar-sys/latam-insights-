@@ -823,6 +823,10 @@
     {
       "termino": "Melanoma uveal",
       "definicion": "Es un cáncer raro que nace en el ojo, en la capa que contiene los vasos sanguíneos y el iris. Es distinto del melanoma de la piel. Cuando se extiende a otros órganos (metastásico), sobre todo al hígado, es difícil de tratar y hay pocas opciones."
+    },
+    {
+      "termino": "Inhibidor de topoisomerasa I (TOP1)",
+      "definicion": "Es un tipo de medicamento que bloquea la topoisomerasa I, una proteína que las células necesitan para copiar su ADN cuando se dividen. Si se bloquea, las células que se dividen rápido, como las del cáncer, se dañan y mueren. Muchos conjugados anticuerpo-fármaco (ADC) usan este tipo de sustancia como la 'carga' que llevan hasta el tumor. Para quien invierte, ayuda a entender con qué tecnología compite una compañía frente a otras que desarrollan ADC."
     }
   ]
 }
