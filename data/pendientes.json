@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-02",
-  "generado": "2026-12-02 03:54",
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03 08:18",
   "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
@@ -10,10 +10,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Arcus at Evercore ISI HealthCONx: casdatifan drives 2027 push By Investing.com - Investing.com India",
-          "fuente": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJaVkJ5NVZSWTlPWEEzbjNuM0pQYkx6b0dGdlBQUEdwdlBoX0ZRbzgzZUctSHJtcGItN29Eb2Z3SXpIS29DcXBGN013cEFodUVzV2lmS2VKc0pSb1F5Y1BtWHdPZWdQaXNtS29neC1EaUsycHg3c0lvMzhlZjFYemlpX1lvdTBNNWJmOVhvN21iMWFLN0FGUlhSTjBOUWx4MTQzS3hNNEdmMVBjbk9LNjdRUU1HYm1mT25HN3hB?oc=5",
-          "fecha": "2026-12-01 17:21"
+          "titulo": "CrowdStrike Joins Wedbush Best Ideas List as Reddit, Arcus Exit - www.tokenpost.com",
+          "fuente": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZMGdsSDlTXzRzWUZja3BhaXR4bHo4UnRJSXBuLWRSck9vRjdIQVZUTlpnVUxRRGk3YkhEcW96N2Zna2Jtc09vMVlTWWNqMjE5OVFXRUhERzVIQQ?oc=5",
+          "fecha": "2026-12-02 07:37"
         }
       ],
       "grupo": "biotecnologia"
@@ -34,42 +34,6 @@
           "fuente": "grafa.com",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnNESjVqeW1MZzAyTEVBOVIwaXBldEc2ZGFOU0xGb2lkSmZwMGdGdndQYlQyUi12SzdpRW5DQ1V0U0V6aTBQWTNEQXNDX1U1REgtRzlIRFFSM1BwQmRNRUVndnZ5UjFRVS1zRXdKQTRhVFdJZnNIWmtOM2tmQW14bUJmZ3owRFl0NmRkZXZaYUZvczQtLTFnc2FrelU3V0N1RDhFWlpn?oc=5",
           "fecha": "2026-12-01 08:40"
-        },
-        {
-          "titulo": "Ascentage Completes Enrollment in Lisaftoclax Phase III - Wisevoter",
-          "fuente": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX29LUHljQWZTVnlGcTdfMjdGVERVRHV5Uy1MT3NCaHR6U0lRTldIWnhxQXZYdS1GSFRXSVVDd3k4Z0stTi0wWVFsSEw3NVNBMFBRY0pwV3dRak4xQnR5RTZWQmVKeWRNa1FxRlFOSUozVzh6a2VYUlg0VzBBek1oQ283d1BMWE9zRUw0dUZXODBNZFhmc2c?oc=5",
-          "fecha": "2026-12-01 02:24"
-        },
-        {
-          "titulo": "Ascentage Pharma Group International (SEHK:6855) Jumped, What Is Driving Attention Now? - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXhkdTBrZG5XMTRsa0RvUDFrZXd5cTNwRUdQVXNqV0lxVXNnVFNtR20tNXBjbWtaWElnX19IQXZ1Q2Z6WkpFenpVcmJyX3RrVnV0UU9rQVEzWGhyR0NHaDlCSEtJRndBMXRZRkhfcXhERDZPeHBGQjJkRWlOZU9RelVWZUczbTFQbW96UTE1dnBNZHZ3Z2dRTjZCYzk2Q0Z6aU9pVQ?oc=5",
-          "fecha": "2026-11-30 20:13"
-        },
-        {
-          "titulo": "Ascentage Pharma's Lisaftoclax Wins US and EU Orphan Drug Designations, Targeting Myelodysplastic Syndromes - BigGo Finance",
-          "fuente": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mcWtZX1ZjRVYtZkhEejEtNk92VWJld3B2OUxadWFHNGpmenBiMW01RUUxNHpManJvd01OaUJxT2pBRGxVOGhmMTN2UldkTDROd2ZrXzFFWmlLbUkzYTItTElna3JwWEtyRGFDUTZiNUltWXp2VUE?oc=5",
-          "fecha": "2026-11-30 20:05"
-        },
-        {
-          "titulo": "Ascentage Pharma Granted Orphan Drug Designations from U.S. FDA and European Commission for Lisaftoclax in Myelodysplastic Syndrome - The Manila Times",
-          "fuente": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZjdTUldyaEhCUERONTRxR0tsSFhEdlBPUDE2a3dGa1ZDeTZvNDJ4RmNoUmZwajRlSzZpai03WTVhajFTRHNXSk9vY0t5OGdKcHlGSDRxeExja3lCVXVwc05QbFBQZ081aXJYU2xVQzRzcUdwcGd1YUNzMmswWWluelJSQXVScktNUU93SGZyYXB1TWhlRzhtd0hqMFRvR2NrUnVoQk4xY0lDTGEtSW56bnZ3aWUyQmt0d2s4elV4enpvb1FRM0tTTW9ZZjMyaEJZelEwcjFnUkdpRU5sRGJQdEVINzNuNGkwNFRrREJMYmtYRHZhSUJwQ29fNFNLUGdPc3FrYTUxS0FoOUVFVlM5NWlkNXNxUFVKTkVibk9keHJMalNPbmprNm5rOVo0SkJs0gGwAkFVX3lxTFBmN1NSV3JoSEJQRE41NHFHS2xIWER2UE9QMTZrd0ZrVkN5Nm80MnhGY2hSZnBqNGVLNmlqLTdZNWFqMVNEc1dKT29jS3k4Z0pweUZINHF4TGNreUJVdXBzTlBsUFBnTzVpclhTbFVDNHNxR3BwZ3VhQ3MyazBZaW56UlJBdVJyS01RT3dIZnJhcHVNaGVHOG13SGowVG9HY2tSdWhCTjFjSUNMYS1JbnpudndpZTJCa3R3azh6VXh6em9vUVEzS1NNb1lmMzJoQll6UTByMWdSR2lFTmxEYlB0RUg3M240aTA0VGtEQkxia1hEdmFJQnBDb180U0tQZ09zcWthNTFLQWg5RUVWUzk1aWQ1c3FQVUpORWJuT2R4ckxqU09uams2bms5WjRKQmw?oc=5",
-          "fecha": "2026-11-30 18:35"
-        },
-        {
-          "titulo": "Ascentage Pharma Completes Phase III AML Trial Enrollment - grafa.com",
-          "fuente": "grafa.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0hVaG4zdlhJWTJQUFFRMENkVGRMNmt2TUlWVnZ0cnRGRDB5ZXoxWDhUcnpGZFo3X21JdEt6NTNuYm52QldHU3ZVcktjeXJET2xDN2hTeUhlX0hXWVd0REhoeG13UVFwSE5qT202MVNmVTNhUXAtZzJ5dFZybUhKRTBVS3h4dFo4REdxcVJ3OE14TzBzYmxsMGhVaGJLMzhp?oc=5",
-          "fecha": "2026-11-30 08:31"
-        },
-        {
-          "titulo": "Ascentage Pharma Completes Enrollment of All Planned Patients in... - Quantisnow",
-          "fuente": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXpDNllXcGZCT1dSbHVVR2Nyc29TVE1xZTRmY1plV1pCcGk1cHpUSXphZHM2VXBHSEUySlF6TXNSbnBnUnh2elByNEhBTjFCNW8tUEpxcllqVGxfRk54c3lKWW5IRWRyRlEyWlFVZXlZSXFmWkVhdFEzN0c0cTFINnRvaUlEbThJcVBocTh1VS15YTFjVndCOTF3Q0FoZnB0Wm5VRnRpVHB0akphbDhj?oc=5",
-          "fecha": "2026-11-30 05:21"
         }
       ],
       "grupo": "biotecnologia"
@@ -84,12 +48,6 @@
           "fuente": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XekE2YU56S2JucUt5dERPdEVJMXh2NzhKSjQ5d21Vcy1YaElFbkFhZXo5U1VTRWhWbkpTNUVVSHY0TUNPR2tVMVJhcjZIWUxzOXdIc1VfTHg2R3M?oc=5",
           "fecha": "2026-12-01 11:08"
-        },
-        {
-          "titulo": "Celcuity Announces Multiple Presentations at the 2026 San Antonio Breast Cancer Symposium - The Manila Times",
-          "fuente": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSjB6OHo3ZkdtSU9TMHd4ZnJCVWJNZ2d6VzZlUnBabUtNYXFRa05rMHdTQjVka1dzUTJnMFVueWFzcURfV3ZzV3JucVc2R1prb2lqUXd5UmxtMS1OcTRINXJrY3NIU25nSk1OZGY4Ykk1VHpvR2t2clV0VTk4aEVwQWhNQ3pENVVfd1dtblU0MnRmOTk4dDZHbW1rVDJHSVExTGk0QVVjNzRWcXV0M1ZBVzdCbXBtV1pDZVV5RHl4NTQ0QkxCQzN1bS1FNWd5OGpSU1I5TF9OaVNsYXUtUTJLRmtkYkNlQzVVZTdsaFJkN2lBYk9Gb1Z3djVhMNIB-wFBVV95cUxOSjB6OHo3ZkdtSU9TMHd4ZnJCVWJNZ2d6VzZlUnBabUtNYXFRa05rMHdTQjVka1dzUTJnMFVueWFzcURfV3ZzV3JucVc2R1prb2lqUXd5UmxtMS1OcTRINXJrY3NIU25nSk1OZGY4Ykk1VHpvR2t2clV0VTk4aEVwQWhNQ3pENVVfd1dtblU0MnRmOTk4dDZHbW1rVDJHSVExTGk0QVVjNzRWcXV0M1ZBVzdCbXBtV1pDZVV5RHl4NTQ0QkxCQzN1bS1FNWd5OGpSU1I5TF9OaVNsYXUtUTJLRmtkYkNlQzVVZTdsaFJkN2lBYk9Gb1Z3djVhMA?oc=5",
-          "fecha": "2026-11-30 08:45"
         }
       ],
       "grupo": "biotecnologia"
@@ -97,21 +55,8 @@
     {
       "clave": "CYTK",
       "nombre": "Cytokinetics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Did FDA Label Update Just Shift Cytokinetics (CYTK) Investment Narrative? - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSDZ5T1JObk03OVBYbEZzRThvWVFta3VKREItWS11N0R2SDNyZmRzTVU5SjR0cURZLTc2T0l2NGZDeG43MVdaT2tHM0RTUVFfQ3BqSXFWYzBVdWhhWEFkZkVnZFloX01sc1l4QUdEazFKYk5lQWhwMk5BQlVxeGdHV1VDZ1FjU0wwaEUyVzB3?oc=5",
-          "fecha": "2026-11-30 18:24"
-        },
-        {
-          "titulo": "Cytokinetics at evercore isi healthconx: launch gains and nHCM push By Investing.com - Investing.com India",
-          "fuente": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYUhvMHdaWk5fZ2lhVV9uQTlSbTlnWlJna3lsclpTSFA1ZkV2UEZZWmY4UERQNTNFSEVUUUhHTlhnQm5LMzFHUkZvSEZIY0QxQy1CRjdtMDFoZHh6NkN1dDF0S2JiRU9mUk84YU9TUlV3TmxlVktON1BmUEt1TUpJQnZUVEQ2dTc0QndweHpDYzVMa21lSEFRNUNKbnRyWnVIMWhaaHN0RjlmaFhRUTRGWlpoaEJ6dVpqSmZNUk1pYmp6OXpMcHc?oc=5",
-          "fecha": "2026-11-30 16:15"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -120,22 +65,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Edgewise Therapeutics at Evercore ISI HealthCONx: cash runway, HCM push By Investing.com - Investing.com Australia",
-          "fuente": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnJmdGdjMUsyeEJyR0ljMFRxdHVweGFuR3RXLUlwb18zZmJQd2MxZ0dMRWloYXJ2TklQVkVyX3hyU3MyYmdCNWg1VGpDclNNczlVa1Juc3YxNzAxZFhYMWMxWEJuSUgzc3haM080MzRoVm5YN0RTRmVaRExBOVBja3M2d0RzdzI4d1B0bnhjSnRLYlIwd20yQjFrSnkyNDlJc011TXZveENMcG5JVjZEZzcwSkx0MFl2cTlDdVJWQ1FjZGZYeXlZRHZn?oc=5",
-          "fecha": "2026-12-01 20:11"
-        },
-        {
-          "titulo": "Edgewise Therapeutics Reports Inducement Grants as permitted by the Nasdaq Listing Rules - PR Newswire",
-          "fuente": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakJyRmZBSzE1SW14dngwYnVtM2R4M3JDYWdiSDloX1gzN0t2bFptVzJfWmxUcUJiZ0FZbU5WRlhnRVlWT0ZkMThTUEJvM3E1SmtkMkpXWW90VnQ1OUkydFIwVjVlTklkZHFBM2trVWtJb1hiVlhhRHBXR3k1alg2RUw1dVZnMWMxZ3EtV3lOVXlRVWZPVUMxNXZUcmV0RXdPTGtucW9VYmZsbVR5czk5QjRaX24zV2Y1TEpBU3dqd0tzbWFjY1kwUHktQ1duTkpEY0VXOFFlRjhmaTdR?oc=5",
-          "fecha": "2026-12-01 08:00"
-        },
-        {
-          "titulo": "Unusual Options Volume Report: SMMT, XIFR, EWTX",
-          "fuente": "Schaeffer's Investment Research",
-          "url": "https://finance.yahoo.com/markets/options/articles/unusual-options-volume-report-smmt-163829176.html",
-          "fecha": "2026-11-30 11:38"
+          "titulo": "Edgewise Therapeutics at Evercore ISI HealthCONx: cash runway, HCM push - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYV9VNVpBUzZCemZfWFN0REVkcEJMVHR6aXM4WDA1bVNRT2xEcGk0Y2tiaTByQkxJdWlvUmxsOHpLZTlOQ2YtdVhPMXZZWGRqYXkyQ2wzeUg4T3c1RjlGdGxvVndxbkJzUTR4MjlIdDhiVjU4MHRjanJiSVZzUjNQQ3RDLXczU2JmMlVVSWFrdXFkOHVhQ0tLQ3Vpd0x4YW1NODd3LW54Y0tSQ0dGSVhoM3NWUDRoU3hoSEFnQXpITzZvS0k?oc=5",
+          "fecha": "2026-12-01 15:59"
         }
       ],
       "grupo": "biotecnologia"
@@ -145,6 +78,12 @@
       "nombre": "Faeth Therapeutics",
       "estado": "con_noticias",
       "noticias": [
+        {
+          "titulo": "Faeth at Evercore ISI HealthCONx: multi-node cancer strategy advances By Investing.com - Investing.com India",
+          "fuente": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkNQNS1KTTRNNW1TVVlLLTd5aWxMZXp0ZWNyQnZ2X0dmT2FhREcyNGstMXhMYVRDQzB1VU9IdlpBcHl0VEpuUUpzV2xqUUdBSlREZF9OZDlxZFZ5THJKelhkX0RSNnI4eFBIc3Q4cHc3SFJRYXdBeElidWdBSEJjemR1M0hQUGg2WXZrSTZWSVZYeS0wTTZwdEFDWmctMjhqUVpXOGNhc0J1cVZwckV5eW5mR1IyQ3NGbVRubEJpajZRY1dZeW9R?oc=5",
+          "fecha": "2026-12-02 09:36"
+        },
         {
           "titulo": "Faeth Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Quantisnow",
           "fuente": "Quantisnow",
@@ -164,48 +103,6 @@
           "fuente": "Stock Traders Daily",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmtVMFd6dEFyOFpLQkdXeWFyUm1KcUlDUmhBUjBHTnlsVWExYlN1X1dKdGRVaHBVZW9IOHJOTUJNa3E5NkdHdXZhaDU3MjZTLUJncWtsWjRWVzlYenA1dnBiNDBZZm9ycHBiN2lBNFBVNDFHQUQwUUJoRFRzbDcwZkljcHZjQWxCRG1peDEzRlNjVGs0aWdHVzY3MlEtNVZVa0xqMi11NUV6UWRuSEdudlRCVVExR1otdVBRUHV1amk4ZHpBUkxnNmVR?oc=5",
           "fecha": "2026-12-01 12:12"
-        },
-        {
-          "titulo": "IDEAYA wins FDA priority review for darovasertib combo in metastatic uveal melanoma - AllSci",
-          "fuente": "AllSci",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNelJ1bU9jeFNaTXZvd2hQYWZDSWU3M1FyYXN3WDdRd2ZxeUM2MUZ2QlVLNUV4bXZwQXRoZXp4T1R4QTZ3STR0N1JnYV9lM0lKOFJKUHFYdUw5eW5ZZmRYUG1sSFJQSW1rY0NOVHZhMVhlMVROaVF3RFNoZ2lhTE41YTlrSQ?oc=5",
-          "fecha": "2026-11-30 14:28"
-        },
-        {
-          "titulo": "Ideaya Biosciences stock target reiterated at $63 by Wedbush on FDA NDA acceptance - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOGNOSW5MNnBmaGRVRzRrUng0Qi1NQzRYRFB3YlotMVgxbGtTc2NJaW9seUZTMGo1ZXkteG5PZHpDOXFGWEhrUnh6Nk1hY1lZMWpQNWdEeEN4ODdWeWRGa0RmSzA5WFkwM2dfb1BxRlBPdWZSbjhrdUxOUFhxc290Q1duUVFpdlpONVp6TDVjQUlPa3JYYkhCQU1RVDZPUWlod2lDeXRFUEphQWNsT1I5OWwzS0N3MnJwU1pkMWhYYUF6eklHWFYyY1JyRzUtUGJVa0g5dzAyYmk?oc=5",
-          "fecha": "2026-11-30 12:19"
-        },
-        {
-          "titulo": "IDEAYA Biosciences gets FDA priority review for darovasertib in metastatic uveal melanoma - Mugglehead Investment Magazine",
-          "fuente": "Mugglehead Investment Magazine",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0lqUTgyb0EwaVRrMV9HM1lBQ3F3cldBRlNBbWEwSkxIbnV2Y2tOcWlYM0Rla1lPdUVQYVJPREFpTDM4dnpCbDVZaGVlVzhobkpVX2NLdzc2TDVXU1hVUkc2czV2ZHVEbnlPcXJBcEozek80VENldUdNdnpjckVHNA?oc=5",
-          "fecha": "2026-11-30 07:46"
-        },
-        {
-          "titulo": "FDA gives IDEAYA's eye-cancer combo priority review, May 30 decision - MLQ.ai",
-          "fuente": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1hJRVZSWTNkTTVUWEc1M1NMOHd0bU9pZGRWbldtV1B5SkVEZVhUU0drS1VvUjBGNC1JRktucVlPWDRIVlQxWTdOb2dKSXRPV0V5eFZqbzFmVUtiMFhCNUp6STJFUTl2VnVJMFh1Z1FvODlNVmhDb1FvSVo0VHJBcTl3bndmYkJicDFrNjczcno?oc=5",
-          "fecha": "2026-11-30 07:27"
-        },
-        {
-          "titulo": "FDA accepts IDEAYA’s NDA for uveal melanoma drug combo - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGpIdXNsMnRieE8taHF6c3F3RXJDYlVuN0prWGRZeURFajVuY3JOUlZFLUFyS2tfYm82Wk92U0dFNlhrLW9mVFhYNFJZaFBBSGUzeFVxcm5UZmNPOTNtNDV3bWphejFIaFh4RVo5c1pWX2lhMktvdHpwMFFJOElHaEItN2kzYnFsS1JlUms1RXpsYWdKa211WHdVU0ZMU2xVaHNTSVd5T0RWMTJ5VDRj?oc=5",
-          "fecha": "2026-11-30 07:00"
-        },
-        {
-          "titulo": "IDEAYA’s Darovasertib Combination Wins FDA Priority Review - Securities.io",
-          "fuente": "Securities.io",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR05PU09EcGJDUEVBc0FlSE1qbkZnOUlkbEFxTUw4aHV5VGVxV2VLSjZhRnFZM0dXNGZkeDZhMEx0ZE1hUGhITXJVNEpQbEEySVFXcGRPelpWUTJmTGtORUFLSVU2SHk2U3BpblZwQVVrOHhqbWV3MzRVQmNxQ2phczdRbU1ockhjWTFNVg?oc=5",
-          "fecha": "2026-11-30 06:15"
-        },
-        {
-          "titulo": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma - PR Newswire",
-          "fuente": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRHg0M3NfMHJ5OE5DYk5WS05lZEdGUlNOTTUwYVdfb2RENEtZUFFubXRSbF9zdmVtZHNRWURYS3dseTZ2SjR5ODNVNEVMMHdGSUpDOVotUUVjYWkybGQ0TFpXZ1hNNnlJazA3ejRRdjRrZENuY00xT0lhQnJDakxxWDc1UW1sWTVRUW5tVEZYQXpkVlR2TV9aMlpLWUJ4VEJrQndRWTZMRjhNaXFyTzZKNk5ndkdIb1dseVNSNVV1Y1BzaWJIeVdFTGRtUkozSS1JdmpxV2EzdzRvcE1FRF9wbm1kOWF3MlhacVJLeW9Gc0tnNlYwUlEzbXFDV2tJX05Rd0M4WlFER3N5THVDQUVSVXFENDBDWkF0UlozWmQzY1hZRW0xdkJ4LUV5UVc2QTFFR0V3SUlYekZadGc?oc=5",
-          "fecha": "2026-11-30 06:00"
         }
       ],
       "grupo": "biotecnologia"
@@ -216,16 +113,34 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Immunome at Evercore ISI HealthCONx: pipeline widens as launch nears By Investing.com - Investing.com Australia",
-          "fuente": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTkxTZENLQ2tjTzc3ZDI5TzJqUUJUSTl5WklhLTZ4VUN0Rng5VV9fUnN4eUxMZXViczBvSVpXM1ZqRTBoQURqZ0I3NmljWGdvN0xOY0RpaWdwWEdPamJRVzl3clM1d1VHUGFBMk9sdFpQY0ZvLU9kcEY1cmMtcF85NnRDZmpWLVRvZ29WejdOZEhpa0lWQmlBcmphVjVzamV3N3R1cXFmdEhwNGd5WW5PY3VxVjUybjlzdFM1OTBBYXc3YUZEZS1B?oc=5",
-          "fecha": "2026-12-01 16:08"
+          "titulo": "Immunome doses first patient in Phase I IM-1340 solid tumour trial - Clinical Trials Arena",
+          "fuente": "Clinical Trials Arena",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDFLLUVxOXphaV9wZXJyZ0pUQ082Nk9fSTdkSUxZWW9LMGh6WTJ6V0tTNUh1c0JzbjBXSlNkWTRFaGdKZG9DY2lCV1hqV2poYy1xeUhpMTFsQjAtaTZuSVAxYVRPOXBqTkY5T3R0VGxkV1R4dWtVZ1hkY2otU28zYVE3R1RIejNfc2tBaGMxMU0?oc=5",
+          "fecha": "2026-12-03 07:11"
         },
         {
-          "titulo": "Trading Systems Reacting to (IMNM) Volatility - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWhqSGFnMnRPemJpQ291RUFHcF9VakxHY21LUDJWbEFRakNKekI3T1M5R2RNVGhiWWNmOGZrWVlaZEtPaE9iM05WZDZGVExodUg1bGt1Yzk5QXQyWWpTNnc0SDZQQUx1ek1yYzN3T3M4OU5mWGpkb0Rqdnc2dE5Xc1NpRW9UY0o5WFE1Y25NZkxTeUFIRzRPbG04bXpSV0JhX29oZlp5MXVzLWFiNTYyZm95YWF5cTV2cUdQY0NHdjM?oc=5",
-          "fecha": "2026-12-01 14:00"
+          "titulo": "What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed? - Kalkine",
+          "fuente": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5",
+          "fecha": "2026-12-03 00:50"
+        },
+        {
+          "titulo": "Immunome stock starts IM-1340 Phase 1 trial with first patient - AD HOC NEWS",
+          "fuente": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSll6S3hhRE5lNEhOT1J0b3ZZMlRTZDh4MEFzTTNEUld4SXZMbkVWaHptZXlQT0FZaEkzOVlxNFB5aFlKUHNTNFRGQWdyQlpaYmNxdGl1Y01Qc2FFZkE1V2xFNVN3dmVybTItWWxvNzM5dmJ6T1lBZXpJcGpjZ2lhTnFYd3BzamZWMzlRZEdqQmNJYkprVnpoTm4yMjBna1lWTkVPVWJhT0xCTlJIS2RCdDJhM0V2Nkd1N0V3SWd3?oc=5",
+          "fecha": "2026-12-02 21:16"
+        },
+        {
+          "titulo": "Immunome Announces First Patient Dosed in Phase 1 Trial Evaluating IM-1340, a Potential First-in-Class ADC, in Patients with Advanced Solid Tumors - Business Wire",
+          "fuente": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMnNEWUd5R0ZnNTI1UGVoYTQ5Y3Y1S09rUWtDY2I2N0gwbGhpd1FWa3RGLWt2UUNaWVAwdmI2OEZONHJFNmZRTXM5SEpTV3ZER0F3bFJ3MFZTaTdFSzB4X2FCZVlvZVFBYUEzd2RnWHFJUXBuTndCdEZudHVwYXVUVkRKdTBUSHp1VTRoNkJ6OEdOMHltbUJCUW5UZHdjX3Q3aUJpZDRQa1NjdW1wNWFQVmNsRDVVTElKRkZlNWFVMjlLRFhLOWJaNmRLMjNOWnZDak1QOXdpTVl3ZUdiSkpmeUprSjVxbVdvYjdPREx4VUt3S3BXYUVRMkpUX3RBWUR2TEZhclozZ1NXSF9IdHhxQXVLenlVeVhoR3dtVjVQQTJiSUxjdDNMUQ?oc=5",
+          "fecha": "2026-12-02 10:30"
+        },
+        {
+          "titulo": "Immunome at Evercore ISI HealthCONx: pipeline widens as launch nears - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNXp5SEEtbEJNTklXTWxNRGlrWnRwa01iOHRPdExpdlYtM2JNbXJ2WUE1aFpEVEw1MF9FelkwejJOaFhpTUdBeV9JRElmMWF6M3FMUTBsUnYzdmFwRTBLV1FCZjZYU2JBVUNTY0pIYlpKajMxa1AyQ2JfYWFVT0xjZ05YY0JyQ0FvM20zYnFQX2o5azFOQjRycnZybTlFY0x1alJnU3BoX3RUTkF6RTFEX29uRU9jZHhkWDRHLVFYVm4?oc=5",
+          "fecha": "2026-12-01 10:04"
         }
       ],
       "grupo": "biotecnologia"
@@ -233,71 +148,15 @@
     {
       "clave": "KARD",
       "nombre": "Kardigan",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Top 5 Decliners Falling Again: Kardigan (NASDAQ:KARD), Dick's Sporting Goods (NYSE:DKS) Lead the Slide, and More - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2hQLXRJbmxoVnRrS1dzR2RKbVN6WE5zS3lLWDRndHpzZG1NRDB2VHUwUHdIMC05b0RTczk4SG5VNS1ZZXh4c1JjR2ducW5UbldiN3BfV085OWw4ZFVmeThhcmk3aWozTkhaOEIyQ0NRWVF4Qm5tUFFidXM4TFVYWDhGZnlTa2FWRjlPUXFCTnhJWUh0MEUxd1lwS3Q3OFFRbjBDMWNma2o1a3B3SmFaeVlkb0hndndVb0hSejVUM2RCQnVvZkdyQ3IyTGJXY0s5OXRuVlByYzg5bWs?oc=5",
-          "fecha": "2026-11-30 14:45"
-        },
-        {
-          "titulo": "Slide of 8% Hits Kardigan (NASDAQ:KARD) Today as $591.4 Million Cash Pile Meets a Run of 2027 Pipeline Readouts - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY3pPa25Sd3hfZjFGRnhQZDkzb2U5WUNyZDNkNkFTd2ttWFFNc3VncXFEYkhMM0RNXzJsbmp2Tkp4RW5Teko2SEZiYW4xdUp5czIwREpHeHdyVEFzclZkYTkzRjFaMEhyZ3JDY1ZxanJlM1BDLUlHSk9uMUFCWThRbXJuMHNfVDJfS3RzdUVRZXB1YXJTZkttUE5iVmdZQ21YbEFZNlhJREZxdEhBblpHTWpfdExyaWZSRU5leVJhUmQ2RlV3cWdWNlAyRW5UUEVLZGo0WjdNa2M0TUw3?oc=5",
-          "fecha": "2026-11-30 14:45"
-        },
-        {
-          "titulo": "What Is Behind Kardigan (NASDAQ:KARD) Dropping 8% Today? Three 2027 Trial Readouts and $591.4 Million in Cash - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa2hYZUVTS1QyVUZ4RkZYVWo1dmNDYkJDbDhzckdXM2RhS3lILTgxTWtLYThxUi1VRGh3RDNCbzRHSld2QzBEWWwteEJybFhHNXJqVTdpWDNRMzB6bHdoTFhUZ29ZWDFGTmRFWVUtRFpGU2d0SDVwTGEtaUxMeXZvSzZHdlh6UlZ1WkkwWXNOQU5pY0lWYU1sTjhOYkZObHlPY1NUbGZrdFk1dktxZFA2OHFRTlkzTEllYzZEclpRZjEtRWM2dlQzaFZJaFkzLUdidGI0?oc=5",
-          "fecha": "2026-11-30 13:33"
-        },
-        {
-          "titulo": "Top 5 Stocks Skidding Lower: Kardigan (NASDAQ:KARD), Dick's Sporting Goods (NYSE:DKS) and More - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEtjWEJER0pva0dHY3FYN3RydTR0V2R0d2RsZHloeG1iUWEzQUlqeU9wdVFXS1hiWUdCc0NxZkxvQjJETXR5WUZ4LUxGakNUeW9MNUxFOHo1dmQzMWFQOExTRjJPZmtyYkRqTHBXZ1dSVEtiNzNNUmNnY19qZzdUYzJ2eXhaOHpJSXQtY2dnZmkwZFJGVzdBdklLRFlPX3VpbzdyOXZnMDBhb2o5NU54cDd3VXBkZHByZVExZi1oUQ?oc=5",
-          "fecha": "2026-11-30 13:32"
-        },
-        {
-          "titulo": "Kardigan (NASDAQ:KARD) and Hemab Therapeutics (NASDAQ:COAG) Lead a Slide Across Healthcare Names Today - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOUppVTdoeUtrSmpDMlptUjU2SEs4cmJMSGVpT0VGdHlPcmhmTXVwYnhRZzZvbHJhd2xVYzdPS1VjUnQ2Uk5DNUJUUUpBS3MyWmZNN2pTSjg4ZXA2RGJXaUhGVE9rTUtWQzFKTUF6ckd0QWJKQzNqUW5XUEZfQVBEZXpWOUJDcVVFT19la1FESURpdU94N2xMeHpRdGpLUFJ0NXRieFh0Ti1MX0JjaDk0d1VTWGRzMDdFUEFrN3pLNkc2N0k0eG9idG1hWmcyUQ?oc=5",
-          "fecha": "2026-11-30 13:32"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
       "clave": "PVLA",
       "nombre": "Palvella Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Analysts Are Bullish on Top Healthcare Stocks: Palvella Therapeutics (PVLA), Vertex Pharmaceuticals (VRTX) - The Globe and Mail",
-          "fuente": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUjQtdmxtS0JfWlBobUFDcy01YTZudmg4eXVpZFNGZlNvZkVldTJZUzNwVTUtazhOMGZBdU9nRXBldTk1TTdHNkF2WEdvcEYwNHBFN3I3c0Z1aDYzYUpTVVZBM3lpT3ROTVJDcDdSOFN0ckZDcnBBT1NQcnBCU0U5QUVaZlUwNDlyNWt5WkNEb0VNemRad3FicDZZTHNBM2JpemI0cXhUUXBYR3VrVDJyMDZVRlE0cnJuRkE4Q1hoLUx6OThqTEYycGw0RVpqZ2l4UjVLTUxITTRvcWZxUkF0d0tOOEpwazN1WEpyMlRpMXI4S3RrV2FVZi1fdW41Um9CZ2tBaGVrbXFaeVVEdTZCRnJsaw?oc=5",
-          "fecha": "2026-12-01 07:29"
-        },
-        {
-          "titulo": "Palvella Therapeutics to ring Nasdaq Opening Be... - Pluang",
-          "fuente": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcllvRV9PaFlCUTJYWGIxZXlsZElGM1piSDFNRllOSGd0eEpXV2FNNlBrREFCaUxCRmsyYmRhei0xTklPdGtsbVY4akxyOE0tSmZpQ3ZmRDhaZEVhMkQ3TzNxQkhsMVpBQy1vblBSUjNycE9yS1oyeXUwN1h4MlVQcVVzNDJXcTdJck1UN21Ia0hlemNNMUFDMGprZWZhV090bHZmSjBhMlZUZ2dHWHBEcw?oc=5",
-          "fecha": "2026-11-30 07:42"
-        },
-        {
-          "titulo": "Palvella Therapeutics to Ring the Nasdaq Opening Bell on December 7, 2026 - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG5MbUplZTZKdFhqMkRpdlpYT215QzFCd1dLbEowV21WLTVVOWpzbkFsR1F0Z0lHQXo5ZkhKV1BnTWg0bjdGTkhiVHQxOEo3cUp6eW1ka3R0VGdIVFRRd2oxOExPWURROTgwTG1QMnVxYkpjMHpUWng1Q1I4Yk41bkdWSDdQM1h3a2hiSjdyUTZmSFQ0RXRSZUZ3dS0tQzZ3eExqXw?oc=5",
-          "fecha": "2026-11-30 07:30"
-        },
-        {
-          "titulo": "Palvella Therapeutics stock backed by H.C. Wainwright after EMPD program diligence - Investing.com Australia",
-          "fuente": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmlNN3RMQkhnbk5RdHNUcGNVaDFhelhId1JNZTZJc3VWTWdZYzNoN050LW4ySkdFeFJwTUtuWV9uOE1icDdVNjRsamtBNVJWeC10bHNOajRmTjVBNGVIR2c4Q2VGZXh0REU5UmRBTHFnZHZYUVg0X3JiS1BYMU1jejlBNzAxZTdqR0JqRG5pU1pZVjVEdkU1VmhGMHU3MUJWWUh6cXg5UW9Kc0VIQmhoMEFuMHpmT1kyeXN5ekM0cFBQZjBkaXN4U1oxWDh2aFZOaFJzTjZZWUM?oc=5",
-          "fecha": "2026-11-30 07:17"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -310,15 +169,59 @@
     {
       "clave": "RVMD",
       "nombre": "Revolution Medicines",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Precision Trading with Revolution Medicines Inc - Ordinary Shares (RVMD) Risk Zones - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQWg0THhDV3ZDb3lNSUx4OHJ6aF9CZGxEWDZzUnU4Q3VsR2VqaXBBRkNMbWFQN1JlYkdsM09mRC05V2hoY2lWb3Q5SjlNQ2NuQWxEdjhoZGI1dkstMFQtTHBMTk5NSHptTTZzSDhDMjA0OUJPbHRKX1kyU0RhbUhhWlVmX21PYTRhS0N2VEsxSFd4WXpUT2daT1B5akhSdmlCaHVoem1UclZZQkpRLW1Bbldsa29kVFpYdm81WDZXUzg4R1lkZlBUOUN4Y1dTUGlHMjd6ZUpYT2pJUDJENHkwNXhqT1NDMUJNZnF1bDhWb054cDQ?oc=5",
+          "fecha": "2026-12-02 23:46"
+        },
+        {
+          "titulo": "Revolution Medicines gains bullish backing in Cramer's stock call segment - Traders Union",
+          "fuente": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0xSdTh1eElLdm9sNDMxMUJNWl95UjVHN3VXR1ZFeEtFREszSEdZX1BUSWcwR2Z1QkM2TGxCeTlhdldScVh2ZTFhRFFfc0Rxd0Fpa3RiWjFMUVpiVWZ6cURCb0pBZnI3cWIwNXExcDJ5NHhvTERGUkNTVVdLUE1tN3MyeXlhTGxlZFJmVHByRzB6LTZKWHc?oc=5",
+          "fecha": "2026-12-02 20:26"
+        },
+        {
+          "titulo": "RVMD vs SGEN stock comparison - side by side - Quantisnow",
+          "fuente": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JQzlfcXdnQ0FyR3pRX21sUXg0OUhCTjlKZENYaUEyRzB4WWdBYlJfTW53TzY5SngzQWdRQU02UFpWV0pjSWYwY0o1akpWbEVqMUs0RF9UbUJGa0k?oc=5",
+          "fecha": "2026-12-02 19:13"
+        },
+        {
+          "titulo": "Cramer's lightning round: Revolution Medicines is worth owning - CNBC",
+          "fuente": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ0JrZDVmV0pCaFhSMEpyME5yVXM0ektvdUs2QXF3WllmYWJyX2RfU3RpbUgtSTdtNmlWOXYwaWRtTmZ3QzBvNVFDQkd0WjFOU3JuSUxpVUhibmJnNFFTSHlGd3pEc2NQck5reVp1dWs0ckxGeFZEd2Q3THA2alNnQnotVlFfV3pobGo4V24yakwxRnBPOTAwQ1V5R2Vkd9IBowFBVV95cUxNLUxSWUFPOEx5SWVRSlJTOVBtaHVNS01yYnZkMWlnTC1OakdQRzYzcE5CSkxzX1FxTERGaFl4NzBsUnNJa09LWFU4T1ZuRW5qeE5nWDhDMG1aeEpJZE1oT0ZVWW5DMWhiOUZyaE1lN0tPU0pNN215YUlSbExoY0U5U1BuWVFFa3J0N2xBY0Y4SnM1eDFTU1A3WHlrNG4wM1pFOFdj?oc=5",
+          "fecha": "2026-12-02 18:51"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
       "clave": "RYTM",
       "nombre": "Rhythm Pharmaceuticals",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Flagship’s Pioneering Medicines enters clinic with Rhythm-like obesity drug - Endpoints News",
+          "fuente": "Endpoints News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFFIUjkwbmIxTGhIQ1pZYnRiMDZiN09YRzZMdm1mMDJ5blFuNmFnLXRGZHdRdUZwQU90czJzSDVwYWdtVjFLZlRwQ1NycTR2YU56ZklWRk1mZTZpamZiWHVpdVBKdHNPVkVPZ1dvc3RtZHRxNEhHTTVKcjg4VndLZ0JXMzFJUGhqQWlrV3YtRXhtcGptSWR2M3A2MnZBMDQ?oc=5",
+          "fecha": "2026-12-03 07:00"
+        },
+        {
+          "titulo": "(RYTM) Movement Within Algorithmic Entry Frameworks - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0FOV01yQ19Edy1fZ2Njd1hwMzk0T0pWeXBRbVpvdnNMQmlYZklKR1R2dlVzN3RuaU5Jd0tvSXh2RkF6MHNUUUVKZWdjOXdWb0FLNVlWTXZ5cExHTWtUb3NMREltbjBCYUw5cUdnRDd1Z2pNZkFvTUZVeS1LQlU4TFJqZ2VHZFRwVWpwVG9PeW84UGotSVFaYlZPNHl5azNDNnZ1WnZXN0x2eG5lTG54WXZNZFhyd3FSSlN4bVNOdmdCTzlJNHMtRnNR?oc=5",
+          "fecha": "2026-12-03 00:14"
+        },
+        {
+          "titulo": "Rhythm Pharmaceuticals (RYTM) Stock Looks Pricey As Its Five Year Run Continues - Yahoo Finance",
+          "fuente": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN1h6eHJoMFBFbExpWkF6clhxd1N5aE9DLXBLbEwyYnJ1QXpZVVRaMGFaQ3hhM2RZa1RGZEdCOFZ2SXVqV19YYW4tUzdOTTNqR2ZyQVhSSkFjVk5oSl9aM0x3N3VSSi1yR09kVTcwVnhUNWhMN3A2d01FQktERm9uN1Fqc2tDRGVIQTFaLWtXR0VYVTU5aTdOUG41X0I5eE9EVWowU0pFUQ?oc=5",
+          "fecha": "2026-12-02 15:15"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -331,8 +234,15 @@
     {
       "clave": "WVE",
       "nombre": "Wave Life Sciences",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Wave at 9th Annual Evercore ISI HealthCONx Conference: pipeline gains - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQVNoc0ZuaHl6c3IwOWJ5emM3YnpvVFFld0tUNWZVN0VRY3g1VTJvaF8ySjQ5N2lOUVdNUVVrdGZQRlVIRjJXdlAxV1Uwa2pQaFhnNVdCUFhIdEZrdkxwUWVSYndLMDNiUFMwSkRGMTRqdGoxZVl0VE1Ed0hlSmxJWnNfczg3eUhnWGRuUERTV09JQmNBOTFzcTN4RG1TbHF3SHl3bkdCdzIxZEV0M3N5WDBWNHVYNDQ5ZjRQZEtjTy03UQ?oc=5",
+          "fecha": "2026-12-02 12:43"
+        }
+      ],
       "grupo": "biotecnologia"
     }
   ]
