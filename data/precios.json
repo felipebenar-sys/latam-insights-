@@ -1,73 +1,73 @@
 {
   "activos": {
     "NU": {
-      "valor": 12.5,
-      "cambio_pct": -3.1,
-      "fecha": "2026-12-02",
+      "valor": 12.16,
+      "cambio_pct": -2.72,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 325.1,
-      "cambio_pct": 0.31,
-      "fecha": "2026-12-02",
+      "valor": 320.95,
+      "cambio_pct": -1.28,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1524.04,
-      "cambio_pct": -1.74,
-      "fecha": "2026-12-02",
+      "valor": 1496.49,
+      "cambio_pct": -1.81,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
     },
     "RMS": {
-      "valor": 1295.5,
-      "cambio_pct": 1.25,
-      "fecha": "2026-12-02",
+      "valor": 1296.5,
+      "cambio_pct": 0.08,
+      "fecha": "2026-12-03",
       "moneda": "EUR",
       "simbolo": "RMS.PA",
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 43.04,
-      "cambio_pct": 3.02,
-      "fecha": "2026-12-02",
+      "valor": 44.03,
+      "cambio_pct": 2.3,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 14900.0,
-      "cambio_pct": -1.46,
-      "fecha": "2026-12-02",
+      "valor": 14660.0,
+      "cambio_pct": -1.61,
+      "fecha": "2026-12-03",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
     },
     "BVC": {
-      "valor": 15880.0,
-      "cambio_pct": 0.0,
-      "fecha": "2026-12-02",
+      "valor": 16100.0,
+      "cambio_pct": 1.39,
+      "fecha": "2026-12-03",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 52.27,
-      "cambio_pct": -1.62,
-      "fecha": "2026-12-02",
+      "valor": 53.67,
+      "cambio_pct": 2.68,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 63.7,
-      "cambio_pct": 0.63,
-      "fecha": "2026-12-02",
+      "valor": 64.37,
+      "cambio_pct": 1.05,
+      "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
