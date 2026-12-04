@@ -9,8 +9,8 @@
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 320.95,
-      "cambio_pct": -1.28,
+      "valor": 320.91,
+      "cambio_pct": -1.29,
       "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "JPM",
@@ -33,16 +33,16 @@
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 44.03,
-      "cambio_pct": 2.3,
+      "valor": 43.99,
+      "cambio_pct": 2.21,
       "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 14660.0,
-      "cambio_pct": -1.61,
+      "valor": 14620.0,
+      "cambio_pct": -1.88,
       "fecha": "2026-12-03",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
@@ -65,13 +65,13 @@
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 64.37,
-      "cambio_pct": 1.05,
+      "valor": 64.39,
+      "cambio_pct": 1.08,
       "fecha": "2026-12-03",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
     }
   },
-  "actualizado": "2026-12-03"
+  "actualizado": "2026-12-04"
 }
