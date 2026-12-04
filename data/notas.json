@@ -1,27 +1,24 @@
 {
-  "actualizado": "3 dic 2026, 7:13 a. m. (hora Bogotá)",
+  "actualizado": "4 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-03-01",
-      "fecha": "2026-12-03",
+      "id": "2026-12-04-01",
+      "fecha": "2026-12-04",
       "categoria": "biotecnologia",
       "formato": "hechos",
-      "empresa": "IMNM",
-      "fecha_noticia": "2026-12-02",
-      "titulo": "Immunome trata al primer paciente en el estudio de Fase 1 de IM-1340, su nuevo ADC contra tumores sólidos",
-      "resumen": "Immunome informó que el primer paciente recibió IM-1340 en un estudio de Fase 1, la primera vez que este medicamento se prueba en personas.",
-      "contexto": "IM-1340 es un conjugado anticuerpo-fármaco (ADC): un anticuerpo que busca una proteína en la superficie del tumor y le lleva una sustancia tóxica. La compañía no ha dicho cuál es esa proteína; solo indicó que es un receptor de transporte presente en varios tumores sólidos. La sustancia que carga es HC74, un inhibidor de topoisomerasa I (TOP1) desarrollado por Immunome. En estudios preclínicos, según la compañía, los tumores se redujeron tras una sola dosis en varios modelos animales.",
-      "que_significa": "El estudio es abierto, en varios centros, y tiene dos partes: primero se suben las dosis poco a poco y luego se amplía a más pacientes. Busca medir la seguridad, cómo el cuerpo procesa el medicamento y las primeras señales de efecto contra el tumor. Se espera incluir pacientes con cáncer colorrectal, cáncer de pulmón de células no pequeñas, cáncer de pulmón de células pequeñas y tumores neuroendocrinos. Es el segundo ADC de Immunome que entra a estudios en personas en 2026, después de IM-1617 en junio, y con él la compañía suma tres ADC en fase clínica. Su medicamento más avanzado sigue siendo varegacestat, que está en revisión de la FDA.",
-      "mirar": "La compañía no dio fechas para los primeros datos de IM-1340; dijo que su prioridad es generar datos clínicos para guiar el desarrollo.",
+      "empresa": "TNGX",
+      "fecha_noticia": "2026-12-03",
+      "titulo": "Tango Therapeutics suma a David Chang, exjefe de Allogene, a su junta directiva",
+      "resumen": "Tango Therapeutics nombró al médico e investigador David Chang como nuevo miembro de su junta directiva. La compañía lo anunció el 3 de diciembre de 2026.",
+      "contexto": "Chang cofundó Allogene Therapeutics y fue su presidente ejecutivo entre abril de 2018 y junio de 2026. Antes fue director médico y vicepresidente ejecutivo de investigación y desarrollo de Kite Pharma, empresa que después compró Gilead Sciences, y ocupó cargos directivos en Amgen. El comunicado no menciona salidas de otros miembros de la junta ni la fecha en que empieza el cargo.",
+      "que_significa": "La junta directiva vigila a la gerencia y aprueba las grandes decisiones de la empresa. Chang tiene más de 20 años de experiencia desarrollando medicamentos contra el cáncer. Tango está concentrada en vopimetostat, una pastilla de una vez al día que bloquea la proteína PRMT5. La compañía dice que ese medicamento avanza hacia una posible etapa avanzada de pruebas en cáncer de páncreas.",
+      "mirar": "Los próximos anuncios de Tango sobre el paso de vopimetostat a una etapa avanzada de pruebas en cáncer de páncreas.",
       "terminos": [
-        "Conjugado anticuerpo-fármaco (ADC)",
-        "Inhibidor de topoisomerasa I (TOP1)",
-        "Fase 1",
-        "Estudio preclínico",
-        "FDA"
+        "Junta directiva",
+        "Inhibidor de PRMT5"
       ],
-      "fuente": "Immunome (comunicado vía Business Wire)",
-      "url": "https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors"
+      "fuente": "Tango Therapeutics (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html"
     }
   ]
 }

@@ -827,6 +827,14 @@
     {
       "termino": "Inhibidor de topoisomerasa I (TOP1)",
       "definicion": "Es un tipo de medicamento que bloquea la topoisomerasa I, una proteína que las células necesitan para copiar su ADN cuando se dividen. Si se bloquea, las células que se dividen rápido, como las del cáncer, se dañan y mueren. Muchos conjugados anticuerpo-fármaco (ADC) usan este tipo de sustancia como la 'carga' que llevan hasta el tumor. Para quien invierte, ayuda a entender con qué tecnología compite una compañía frente a otras que desarrollan ADC."
+    },
+    {
+      "termino": "Junta directiva",
+      "definicion": "Es el grupo de personas que vigila a la gerencia de una empresa en nombre de los accionistas. Aprueba la estrategia, los grandes gastos y el nombramiento o salida del presidente ejecutivo. A quien invierte le importa porque la experiencia de sus miembros influye en las decisiones clave de la compañía."
+    },
+    {
+      "termino": "Inhibidor de PRMT5",
+      "definicion": "Es un medicamento que bloquea la PRMT5, una proteína que algunas células de cáncer necesitan para sobrevivir. Los tumores que perdieron un gen llamado MTAP dependen más de esa proteína, por eso estos medicamentos buscan atacarlos sin dañar tanto las células sanas. Es una línea de investigación en la que compiten varias biotecnológicas."
     }
   ]
 }
