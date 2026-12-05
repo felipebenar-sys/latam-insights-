@@ -1,25 +1,25 @@
 {
   "activos": {
     "NU": {
-      "valor": 12.16,
-      "cambio_pct": -2.72,
-      "fecha": "2026-12-03",
+      "valor": 11.99,
+      "cambio_pct": -1.4,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 320.91,
-      "cambio_pct": -1.29,
-      "fecha": "2026-12-03",
+      "valor": 317.85,
+      "cambio_pct": -0.95,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1496.49,
-      "cambio_pct": -1.81,
-      "fecha": "2026-12-03",
+      "valor": 1479.54,
+      "cambio_pct": -1.13,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
@@ -33,17 +33,17 @@
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 43.99,
-      "cambio_pct": 2.21,
-      "fecha": "2026-12-03",
+      "valor": 43.28,
+      "cambio_pct": -1.61,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 14620.0,
-      "cambio_pct": -1.88,
-      "fecha": "2026-12-03",
+      "valor": 14480.0,
+      "cambio_pct": -0.96,
+      "fecha": "2026-12-04",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
@@ -57,17 +57,17 @@
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 53.67,
-      "cambio_pct": 2.68,
-      "fecha": "2026-12-03",
+      "valor": 49.39,
+      "cambio_pct": -7.97,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 64.39,
-      "cambio_pct": 1.08,
-      "fecha": "2026-12-03",
+      "valor": 63.53,
+      "cambio_pct": -1.34,
+      "fecha": "2026-12-04",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
