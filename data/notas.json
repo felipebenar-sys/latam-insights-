@@ -1,24 +1,25 @@
 {
-  "actualizado": "4 dic 2026, 7:12 a. m. (hora Bogotá)",
+  "actualizado": "7 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-04-01",
-      "fecha": "2026-12-04",
+      "id": "2026-12-07-01",
+      "fecha": "2026-12-07",
       "categoria": "biotecnologia",
       "formato": "hechos",
-      "empresa": "TNGX",
-      "fecha_noticia": "2026-12-03",
-      "titulo": "Tango Therapeutics suma a David Chang, exjefe de Allogene, a su junta directiva",
-      "resumen": "Tango Therapeutics nombró al médico e investigador David Chang como nuevo miembro de su junta directiva. La compañía lo anunció el 3 de diciembre de 2026.",
-      "contexto": "Chang cofundó Allogene Therapeutics y fue su presidente ejecutivo entre abril de 2018 y junio de 2026. Antes fue director médico y vicepresidente ejecutivo de investigación y desarrollo de Kite Pharma, empresa que después compró Gilead Sciences, y ocupó cargos directivos en Amgen. El comunicado no menciona salidas de otros miembros de la junta ni la fecha en que empieza el cargo.",
-      "que_significa": "La junta directiva vigila a la gerencia y aprueba las grandes decisiones de la empresa. Chang tiene más de 20 años de experiencia desarrollando medicamentos contra el cáncer. Tango está concentrada en vopimetostat, una pastilla de una vez al día que bloquea la proteína PRMT5. La compañía dice que ese medicamento avanza hacia una posible etapa avanzada de pruebas en cáncer de páncreas.",
-      "mirar": "Los próximos anuncios de Tango sobre el paso de vopimetostat a una etapa avanzada de pruebas en cáncer de páncreas.",
+      "empresa": "RVMD",
+      "fecha_noticia": "2026-12-04",
+      "titulo": "Revolution Medicines empieza a vender Rasonque en Alemania y Austria",
+      "resumen": "Revolution Medicines informó el 4 de diciembre que su medicamento Rasonque (daraxonrasib) ya está disponible para pacientes en Alemania y Austria. Son los primeros países de la Unión Europea donde se comercializa.",
+      "contexto": "La Comisión Europea autorizó el medicamento el 16 de noviembre para adultos con cáncer de páncreas metastásico que ya recibieron al menos un tratamiento previo. Es una pastilla que se toma una vez al día y sirve para pacientes con o sin una mutación RAS identificada. En Estados Unidos la FDA ya lo había aprobado, con un uso más amplio.",
+      "que_significa": "Rasonque bloquea las proteínas RAS, que funcionan como un interruptor que se queda encendido y hace crecer el cáncer. Tener la autorización europea no basta para vender en toda la región: cada país decide el precio y si su sistema de salud lo paga. Alemania y Austria fueron los primeros en tenerlo disponible, poco más de dos semanas después de la autorización. La compañía dijo que seguirá con esos trámites en los demás países de la Unión Europea.",
+      "mirar": "Los anuncios de precio y reembolso en otros países de la Unión Europea, y los estudios de fase 3 en curso en cáncer de páncreas y de pulmón con mutación RAS.",
       "terminos": [
-        "Junta directiva",
-        "Inhibidor de PRMT5"
+        "Aprobado (FDA)",
+        "Reembolso de medicamentos",
+        "Fase 3"
       ],
-      "fuente": "Tango Therapeutics (GlobeNewswire)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html"
+      "fuente": "Revolution Medicines (comunicado vía GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html"
     }
   ]
 }

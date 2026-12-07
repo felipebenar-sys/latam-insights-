@@ -835,6 +835,10 @@
     {
       "termino": "Inhibidor de PRMT5",
       "definicion": "Es un medicamento que bloquea la PRMT5, una proteína que algunas células de cáncer necesitan para sobrevivir. Los tumores que perdieron un gen llamado MTAP dependen más de esa proteína, por eso estos medicamentos buscan atacarlos sin dañar tanto las células sanas. Es una línea de investigación en la que compiten varias biotecnológicas."
+    },
+    {
+      "termino": "Reembolso de medicamentos",
+      "definicion": "Es la decisión de un sistema de salud o un seguro de pagar total o parcialmente un medicamento a los pacientes. En Europa, cada país negocia el precio y decide si lo cubre después de que el medicamento recibe la autorización de comercialización. Para quien invierte importa porque, sin reembolso, pocas personas pueden comprar el medicamento y las ventas de la compañía en ese país suelen ser bajas."
     }
   ]
 }

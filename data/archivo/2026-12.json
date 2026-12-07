@@ -2,6 +2,25 @@
   "mes": "2026-12",
   "notas": [
     {
+      "id": "2026-12-04-01",
+      "fecha": "2026-12-04",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "TNGX",
+      "fecha_noticia": "2026-12-03",
+      "titulo": "Tango Therapeutics suma a David Chang, exjefe de Allogene, a su junta directiva",
+      "resumen": "Tango Therapeutics nombró al médico e investigador David Chang como nuevo miembro de su junta directiva. La compañía lo anunció el 3 de diciembre de 2026.",
+      "contexto": "Chang cofundó Allogene Therapeutics y fue su presidente ejecutivo entre abril de 2018 y junio de 2026. Antes fue director médico y vicepresidente ejecutivo de investigación y desarrollo de Kite Pharma, empresa que después compró Gilead Sciences, y ocupó cargos directivos en Amgen. El comunicado no menciona salidas de otros miembros de la junta ni la fecha en que empieza el cargo.",
+      "que_significa": "La junta directiva vigila a la gerencia y aprueba las grandes decisiones de la empresa. Chang tiene más de 20 años de experiencia desarrollando medicamentos contra el cáncer. Tango está concentrada en vopimetostat, una pastilla de una vez al día que bloquea la proteína PRMT5. La compañía dice que ese medicamento avanza hacia una posible etapa avanzada de pruebas en cáncer de páncreas.",
+      "mirar": "Los próximos anuncios de Tango sobre el paso de vopimetostat a una etapa avanzada de pruebas en cáncer de páncreas.",
+      "terminos": [
+        "Junta directiva",
+        "Inhibidor de PRMT5"
+      ],
+      "fuente": "Tango Therapeutics (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html"
+    },
+    {
       "id": "2026-12-03-01",
       "fecha": "2026-12-03",
       "categoria": "biotecnologia",
@@ -74,6 +93,7 @@
   ],
   "urls": [
     "https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors",
+    "https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html",
     "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
     "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea0314013-6k_ascentage.htm"
   ]
