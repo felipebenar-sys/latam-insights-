@@ -1,21 +1,14 @@
 {
-  "fecha": "2026-12-07",
-  "generado": "2026-12-07 19:28",
-  "ventana_horas": 96,
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08 17:20",
+  "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
     {
       "clave": "RCUS",
       "nombre": "Arcus Biosciences",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Arcus Biosciences accounting chief sells shares worth $2,984 - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmFWWVhvaUxub0RxRzFjQ0Q0am5POVFOXzljVnlDTVBSTHkzeE40dnJJdUR0MGZSQlZNclF0MENaZVNSXy1KRXQ2UDdpV25sdUpMTjhVNnBRaE1Cbnc4ZWtYMnNPZndicnhlTW44RU5ya0N1ckZJS0VMQjFYX2J3VDQ3VDZVNGJHMFRnVmRLdjVqYzBQY01jX3U0cHRReE1rZ0o0aUNXaE1yX21PQm5hODNwQ2hscnRTcm45ZzVmTGQ?oc=5",
-          "fecha": "2026-12-04 00:54"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -30,10 +23,10 @@
           "fecha": "2026-12-07 18:42"
         },
         {
-          "titulo": "Data of Ascentage Pharma Drug Candidates from Nearly 30 Studies to be Presented at 2026 ASH - GlobeNewswire",
-          "fuente": "GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOR3hOTzBHU3d0aFU1ODg1a3NWaXRNWTEzMUxRN0hoS2FYYzZ3bEZlS0l3Rk9YdGZYM1c5SlNPQ1BTZnY5VF9xTkpCZC13MHhqR3doejUyNThuU2xLd1NvQ2N5SWo2MDA0Tk5hZDFCS3BHTjJaYTZEdS1wRUV4MWdHbVhKTEsxQTFTYUpuUjdtRm1XaTdQZkV1WTNMbEh6RTNuVjlvaUxyQVd5WjFfXzdpd2tleVliWjhNUXAwSGFaTXd3ZE16eTFnMlREM3JRT2JDU0Qxd0Vsc1FEVVlqS29TYV9uaFAybTczTWxYTXN6cFpwdEh6WGc?oc=5",
-          "fecha": "2026-12-07 18:30"
+          "titulo": "Data of Ascentage Pharma Drug Candidates from Nearly 30 Studies to be Presented at 2026 ASH - The Manila Times",
+          "fuente": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZEowMnNLcS1RTVZVLWdHRGhtS0Y4WXFYdVFYZzlOV0gxNlM3N3JONmtoWndtNTZHQnpDSGNydTlDanpvaFlyUElMVHRCdVZZWUVaZU9leDZzZ0pWN3VGX05qTWIyMVpaelhlR09wYWNVVjJjeHdwTGJhdXQ0YmhEOFluN1ktdzhac0ZfSWlVd0NBN1JSdGs1b2RLUnRHTXFNMV9yV0h0N1lNdkNTX09uRWtWMm5VWm04YnBoSklJNXRRbTN4WGl1UnoyeHI2TExtOXdxLVJIZllRbF96R0ROMlRhWVUtUjBGWTVlVUVVY1pDUXBmcWJNRV9ESF9nd9IB_gFBVV95cUxPZEowMnNLcS1RTVZVLWdHRGhtS0Y4WXFYdVFYZzlOV0gxNlM3N3JONmtoWndtNTZHQnpDSGNydTlDanpvaFlyUElMVHRCdVZZWUVaZU9leDZzZ0pWN3VGX05qTWIyMVpaelhlR09wYWNVVjJjeHdwTGJhdXQ0YmhEOFluN1ktdzhac0ZfSWlVd0NBN1JSdGs1b2RLUnRHTXFNMV9yV0h0N1lNdkNTX09uRWtWMm5VWm04YnBoSklJNXRRbTN4WGl1UnoyeHI2TExtOXdxLVJIZllRbF96R0ROMlRhWVUtUjBGWTVlVUVVY1pDUXBmcWJNRV9ESF9ndw?oc=5",
+          "fecha": "2026-12-07 18:33"
         },
         {
           "titulo": "Ascentage Pharma will host investor webcasts on Dec. 17 to discuss key data from the ASH 2026 meeting. - Pluang",
@@ -42,10 +35,10 @@
           "fecha": "2026-12-07 08:14"
         },
         {
-          "titulo": "Ascentage Pharma to Host Webcast Highlighting Key Data from ASH 2026 - The Manila Times",
-          "fuente": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWjdfVm1hb2NIQVJ4Qlp0M09TUFBRbTMtTWVBX0VUMkdvelVqU295bURnb001RzZtTGc3azVaTjJuRkhLbzBQZHdDMWU0SnBCLUxtYzhJbVpLOGZUTUgzQXlmQldqc2FDWVB5Zmo4MjB2bnExVmZXaVJSd2tLTGFlMFo1UV9jSi1UVjUySVlXTlI2V2RxNUZzTHdhc3UwNjlOc3JSb2psdGJSMF9BRTRPTVZ5WG13WWo4OTRZOEVSLXVPRGx0c28wbmlGUXVZaDNPcmsxa1haZFhVTDkxSWdj0gHfAUFVX3lxTE9aN19WbWFvY0hBUnhCWnQzT1NQUFFtMy1NZUFfRVQyR296VWpTb3ltRGdvTTVHNm1MZzdrNVpOMm5GSEtvMFBkd0MxZTRKcEItTG1jOEltWks4ZlRNSDNBeWZCV2pzYUNZUHlmajgyMHZucTFWZldpUlJ3a0tMYWUwWjVRX2NKLVRWNTJJWVdOUjZXZHE1RnNMd2FzdTA2OU5zclJvamx0YlIwX0FFNE9NVnlYbXdZajg5NFk4RVItdU9EbHRzbzBuaUZRdVloM09yazFrWFpkWFVMOTFJZ2M?oc=5",
-          "fecha": "2026-12-07 08:02"
+          "titulo": "Ascentage Pharma to Host Webcast Highlighting Key Data from ASH 2026 - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFN6MjVaazR6WG1FMC1sakZ2ODVROXprM2FEbXMzRmY2Snh3WTZKOExoY2x4bFlVazBpbDhPUm9wZ2xwWmc1UVdleTB4NVZrd2k0dXVSaEVfZ3I4T2xHSENXRk1HNTBXSUlwQk0wVmhsSllxTFJDb2ZHanM0UXc1ZWd6aXBabUpfRlpVVm1tTDA3MVBvamhTYy1oV3FiejF0VkxoZDBlSjFxd3JTM0JTcWc5Y09IZ0ZMUjZBNUZZTHh1U1hYeHNDODY1eWxFcmpGcVRFOWYxaw?oc=5",
+          "fecha": "2026-12-07 08:00"
         }
       ],
       "grupo": "biotecnologia"
@@ -63,22 +56,52 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Cytokinetics (CYTK) Up 14.3% Since Last Earnings Report: Can It Continue? - Nasdaq",
-          "fuente": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJzX1paQjNCSlptQVhvc2hBRUt3cDQ2a3JvSkRiQjJXWGhnTlhZTnJaYVVta0ZCOE1TRnNJYkRNNUdzT0tiLTFyek5CMzNpYlBpRjBNNVpFU3pyWnZmNTRYNGlkelA0QUdNSU5PYXN0bm5sNFV3TXZaZXRwUGpBYklPeUk3eEdXNmEtMTNmVDBaU3lY?oc=5",
-          "fecha": "2026-12-04 10:30"
+          "titulo": "Cytokinetics lands $100M upfront in Medison deal for heart drug MYQORZO - Dealroom",
+          "fuente": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQay1raDM3SWpzWUpXSVZlR1FfQ1dDbkJ2QXpUZkp2bVJjLVFOQ0Q2eEt2ckNEYjMyTEdVLVYwSFNQRWcwRVhRc01oY0t3eXhsVFNldy1hclJwNm9rQXZHaTRGZ0FHZVpkTjdDaFg3M09VXzdHOVNDcUd1RjVHenRNT1BnZHhmWUh1dWR2RUE5dmNqcnNuVnFCNXpSLVlLMXREVlNvRjRBaw?oc=5",
+          "fecha": "2026-12-08 14:32"
         },
         {
-          "titulo": "Cytokinetics (CYTK) Stock Leaves Valuation Questions As Book Value Stays Elusive - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTI4Rjk5aE9CdkNmbVpLUnh5MnBMZWV2TFpqdzFLQ3dMLTVyMEt4S2syYjJIUlhJazNwVnB1NDAxRlBILXJ5djJTZFVzZXJzczFIcF90Z01XaTlnamhsVThhVk9tUzVidmd6YXJacC1kTEJuOXc4NDZtQUhrSkQ0LXpmX1ZQUFNzeExWTXJ6V3hNZllTaGxwaS13VkItMGo1RDFvVDZJdjI?oc=5",
-          "fecha": "2026-12-04 05:15"
+          "titulo": "Top 3 Biotech Drops on December 8: Is 33.92% at Cogent Biosciences (NASDAQ:COGT) the Only One With a Clear Cause, Next to Cytokinetics (NASDAQ:CYTK) and Summit Therapeutics (NASDAQ:SMMT)? - kalkine.ca",
+          "fuente": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMVozVUYyTGM1VG5FZWVVLWRnRFluY3FVQ2ZaME5vM1FpNDNNOXlmYTBMRzRETWRMTXV0czdjalEzUWhicWRYQXlzT0RDSnk4blNQendvZ25jME5DWl9YdENXZEtiOHVmMGdFZ2p5UjNGRW5vcnFQQ3k5RmtQcnM2bEhyQVRhU1VOU3ZLQ0JSLV96QWlhbHMwYko0d050cTZ6N093Mm4wV1pkZGw2MUtFZ3ROalo4ejRCOUlpS2FyaDV6Z0dzVVVZRVpWMVhjUlpRTHkyU2d4bkh4a2YxNjkzME02TEIzOUpZdFh4UVVFd0psWjRJaXNCb1UwMURnc0UtVjd3LXo2VnJPMUZnSDBpb3ljSzRtREZjMElTTlczaUUwMFNDLWFmMzQzbFVjMVBvSWc?oc=5",
+          "fecha": "2026-12-08 11:54"
         },
         {
-          "titulo": "Cytokinetics (CYTK) Could Be 42% Below Fair Value If Myqorzo Growth Holds - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ01tZ2dscmpjX3ZQSHRYWkR2elVEWGwzVW1VX2sxcVRZdXppVG9NYndjLXZuQkRiMFlwMnlnWG5iMDVhcDIzNWlfTkkwdlFGOUNoVzlseDZCUWtpblNzTGhybGhKaEx6RUpwblZTQmdWeWM5TlprOVFUZHZSX0ItVVJaMk9YLUNuNlZIX3prRjBKT0ljOXVrWg?oc=5",
-          "fecha": "2026-12-04 01:17"
+          "titulo": "Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run",
+          "fuente": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/technology/cytokinetics-stock-medison-myqorzo-commercialization-deal/?src=A00220&yptr=yahoo",
+          "fecha": "2026-12-08 11:02"
+        },
+        {
+          "titulo": "Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run - Investor's Business Daily",
+          "fuente": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzRzMU1vdlZ5azN1WTI1WkNjdllGOHFKcDJDWTd0OWtpazMwRUtNbmlNeEY3UGUzdkRtY2xBQ2l6VllqRGptMWZfcUw4NGNPRW9ZaF9GN2F2Y0ZMaEFaY2FTb19zYjJoazNyYUI5VkxCNkFzZDlmanVFT2FrSDZvbDdTMUdQSFNpdWZUdDdJaHE5dDVVMDZFV1dxZWptMWJIeVE?oc=5",
+          "fecha": "2026-12-08 11:02"
+        },
+        {
+          "titulo": "Cytokinetics expands reach of heart drug with international marketing pact - STAT",
+          "fuente": "STAT",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUEyUV9CVkpUN2p3X3lWYUdESlkzTElobmVRT1R4VUpXM0pZMWZ5YUxnc0lRaXRpbGM3ZVBhb3l4NEpGaTluQklXeTh0RGdzMmJjNDVEbFF4NUgtclJNWm0td3pVMy1aNG0xT01YVmdWTnBNZVNSa0MwUnJlYWFOcU84eUl1RllNMms1a1hKTndHSDct?oc=5",
+          "fecha": "2026-12-08 09:46"
+        },
+        {
+          "titulo": "Cytokinetics signs a $585 million licensing deal with Medison for Myqorzo - MLQ.ai",
+          "fuente": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0tnTUx5ZGhxY0tBRHBERHBNOHd3V2llWE42TTFlTE9OalZaOTRhTS1DQm83ZFpoTENjcnI2RWw1OEtzSGUtcWNGQVlQZl94VkRjd1lCYV9JaDN6ZnpCaFJNZENSRVhwcmtOZUxiMmVCUWhMY2Z6VGE0RmNXMXdiQlBBRnJneHRhUEc3cVRJYVdURklTSlZTOG5taFAtZGZ4U1FieW1ieWs?oc=5",
+          "fecha": "2026-12-08 09:32"
+        },
+        {
+          "titulo": "Cytokinetics taps Medison in $585M deal to sell heart drug across new markets - BioSpace",
+          "fuente": "BioSpace",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUxhdkcta21aTHo2U0xTRXk0WVBLbEh6TkNHSU5TSEdVbVdObDE3NGpkSlZuYllyRXB5ZlVxbm15VTlmUGFnUDJXdEc3enpGV2VneUZHdDlaaHcxWmJaUU1PS01ENkItdWs2Ym84RmtnVzFsZVU5UFVFUGxoMHYyTmJSaS1PZnc3cl9DcVU4aHpMS1IyVHBobFFlNllKWjdJakgweXBCdnBRUjg?oc=5",
+          "fecha": "2026-12-08 09:26"
+        },
+        {
+          "titulo": "Israeli distributor Medison to market Cytokinetics heart treatment - Globes - Israel Business News",
+          "fuente": "Globes - Israel Business News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlJEVmVQb2xCWkhjdU5IUmZtWmh3RGtvbGlKa3ZIN1JZQ1ZubnFCY3QwX2dRZzNoNzdEbmRvMTFPQ1pvdTNYWnp4WGFINkg3bE90Wm1welFUekJHeWdSTnpOekx5VEJiRktCQ0haQWhSWjMwTVBUY3BfWFY3S2JuTWsyVy1SbldoSkRR?oc=5",
+          "fecha": "2026-12-08 09:13"
         }
       ],
       "grupo": "biotecnologia"
@@ -96,22 +119,22 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Faeth to present PIKTOR breast cancer data at SABCS 2026 - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0w0RWxNWVF3d3FvOS1TZV95Yk9ZZURUTlZCX2VWd1B5ampNZEJJLVh0WlBkVlk1bGhvUWtZc3ltT0lYLXl5bWN1S3oybFk0bkhWdWR6S1hzWFFUaXhSbVhCRHdlcy1xUUQ4SGYycnRiR0cyakppcGdUMGFCNFBOcGxibnVrXzVucXZmU25nU3FPMTU1VW1JOVNoUkFVMGk1VjFQa2xPbHVmNGZLWnNHWk9KWQ?oc=5",
+          "fecha": "2026-12-08 12:33"
+        },
+        {
+          "titulo": "Faeth to Present Updated Preclinical Data Exploring PIKTOR in Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Yahoo Finance UK",
+          "fuente": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzVwRVl5Q1RXTm9xSk0tRWowVUZTNmFTQ0lwUTNCRHpWM0lQM3RWM3c5TzY4c0dHZjNWcDFfemlpcDhDZHJXeUg3M05Fa1pOMXE3SS0wTG44XzZreUdOeVFHZjZKck82MlpiTnlYYkE5ZmVlYjlqbjI4MmtnRE5IYlMwMWxZWHlHRGNlcGVXYWo?oc=5",
+          "fecha": "2026-12-08 12:00"
+        },
+        {
           "titulo": "FTH options chain - Quantisnow",
           "fuente": "Quantisnow",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43c3M1Q3pEaDJZdFVyWFJwQ2tQYUVjMHV1aGlHelAyUndhOTQtZ3RUMWhucU5IXzhnX0NiS3c1WVY5SFJhVGVabkh1RmtoNkE?oc=5",
           "fecha": "2026-12-07 17:27"
-        },
-        {
-          "titulo": "Live Faeth Therapeutics, Inc. (FTH) Technical Analysis - Traders Union",
-          "fuente": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aTENSRHpvdF91Slh3LVdYcnBrNk5zclZMYWNJWlltWXJFVC16azJKX2RPdlItX3ZEUGZTT01xNU5BUE5QOXhDYTVJbmFLcmJocl9tVUZpaWVaRmtPTjVuWEI4MzRINldvV3U2bnlR?oc=5",
-          "fecha": "2026-12-05 12:36"
-        },
-        {
-          "titulo": "Faeth Therapeutics, Inc. (FTH) Earnings Date, Reports and Estimates - Traders Union",
-          "fuente": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWmhtYzZralRxMjFjZDlpTFBSQlBlazZZM2hSWTV6ckVieGU5VGRDMlRaem8zd0hLQ2FLTzEtUnhReE53QVJZMWNQaC1FbWV3WjNmVUdvcTVWaWtDY2c?oc=5",
-          "fecha": "2026-12-05 10:46"
         }
       ],
       "grupo": "biotecnologia"
@@ -119,35 +142,15 @@
     {
       "clave": "IDYA",
       "nombre": "IDEAYA Biosciences",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma - AIM at Melanoma Foundation",
-          "fuente": "AIM at Melanoma Foundation",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQX09GcnVNa2JNT21HUWlxdnJ1VVRiTnRSbWstUnBUVFNYbnZ1cU5MWTdldGZRd0NRamNoR2MxVDhMQXRXRFdKdmxULS1Jdjl4enVXZGVPSjd2Mk52XzBWUDEwazVPSGFZNGs0cExTUzVTcWF6bUJ5R2kzdGdEOERzbDdSMmlKTlM3a2ZDdlZ5NEY5aERKU1FzcFVfNklDTXVVWTlxOThlVVdOY1RYV3B4Uzhta185ZWtBbVZZUjJmZjZpWWduLUFZbXZoN2NQSjRmZzZadnVGTFNaZXU3WkFTcFFreEQyeHF5dmxBcTMwNTE1dFhhUXFRZXB5THM3ZFJ6YjdSR0JiajBUWklIS2VkalNRb05LNUY0R3c?oc=5",
-          "fecha": "2026-12-04 15:17"
-        },
-        {
-          "titulo": "FDA Reviewing Ideaya’s Darovasertib for Uveal Melanoma - GenomeWeb",
-          "fuente": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWTRjS3Y4MUI5TFVWMUh1N1dkUWp4eEF4SDl2TW1OcGxKY0JlaWEtZXdJYVpYQVZfRWdyWWZvOGs0dGtyb1hMY2t4OE9meHpwdmktZmptXzBGTy1hcnlxVDhSUV9VOWVJQ2V0ckw5ejZOSkJOU3BaRm01ZUJYb1NXSmtrSmVSRFZzVmkzZ0RkNWhxVWs1VUo5YWVLV2xGcXNYcVp1ZzA2bUo?oc=5",
-          "fecha": "2026-12-04 10:30"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
       "clave": "IMNM",
       "nombre": "Immunome",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Immunome Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - December 3, 2026 - BioSpace",
-          "fuente": "BioSpace",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGd3czY0SkFFS0V4Ni1NMFJKWlhOck1BejRmb01GdXl2UUtUbVlCYmJfSDhrSjNFNDRqbUsyTGJhdEZCb25UMEJzT19fb0hwWDdJZU1KVjhhVkVhWjdkdjlwaEJSVGg0UWxQR0N1bjlqNzcwcnZEY1gwdVJXOTlKUUVWNUVjeFFUYU1RZWJ4eTk5QXFNZXlEQWtXcVZMaG9sT2NhN3g2a05RUWdZUDFZeTZTT1BCUWZHbkd3cTRiQWQ?oc=5",
-          "fecha": "2026-12-04 01:46"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -177,6 +180,24 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Relay Therapeutics (NASDAQ:RLAY) Locks In Its Late-Stage Cancer Trial - Kalkine Media",
+          "fuente": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHVPYjl6Wm93Mi1ydFJFeHZQZXhRaDA0a1RFSGV4cEVqdHQxWkF3MFplOEU2ZE1TV0NRdk5nQ0NTaE9TVm9RN2dlakxYUFk1ODhib0R6VERUcDI4dDFLQWtJeVA4RmRPdUQ2TjZtYURqMWJBYmU1X2NPVVl2NkRHQzJ0ZURnS2NTTHV2bDlUNU5jZnBHa2pSN1ZXSERKWjliY2RZOW9kNlRsZ0VDWDY5cGlaR0dEdEhLQmxV?oc=5",
+          "fecha": "2026-12-08 12:37"
+        },
+        {
+          "titulo": "Relay Frames Large U.S. Patient Pools and Pfizer Supply Deal Around Phase 3 Plan for Zovegalisib Triplet - Briefs Finance",
+          "fuente": "Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFg1NDVqODBMeElJWm5xNkNJZFBlQVFTV1lvMllWSE9kVVRxV2J6MXdPeWZiaDd5RjNXQ016aE53ZnlweFpZVVZ1TnNEbms5cmU2V1ZSTkltcjVYUnBnODd3eGlSdlc2RW0yQi1GWVVsdko2bkQzVy14SExJYlNwbzhnVDZwVkI4SERuSnZuOTg?oc=5",
+          "fecha": "2026-12-07 21:36"
+        },
+        {
+          "titulo": "Relay Therapeutics plans Phase 3 breast cancer trial for 2027 By Investing.com - Investing.com India",
+          "fuente": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlN4MU1uZzhtVWY1MlYydkFxelloZDNrcWh0dkNwRTBYSVlKamd0UzlkbVdiNEVTdnZvVUhRM0gwOWREM1FLUnJxQXJLZ1Rzcklxbzk1RWZlV0ZNYl9uUjhFUTlkRGQtMFRUQUVFZzNjY2VnbTFnNHVMbFZGeWdLVURMOG5mRTkwcW1EZDFxMkk0MDF6Q1hrZTgwVm4zYzBmeHJvbUlScTU2RjNJeS1kX2FkZlZwRUxiZGd2WE5fRQ?oc=5",
+          "fecha": "2026-12-07 19:53"
+        },
+        {
           "titulo": "Relay Plans Phase 3 for Zovegalisib in 2027 - Briefs Finance",
           "fuente": "Briefs Finance",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0R3cFJUbTlSR0ZvY3VzOUd6OV9CTUhNT0hSSDdhRXFJUGV2YnhsV0F6RDB5cjhIZDd2a1A5c3lsZS1nNE9ia0ZFU25xcUhuVnRBSHFNRTdWakI4ak1MOXhnZTdibEFaOUwyYVFRQmVqRnFXRHRCdzJoOVFKbVpEZXFILVhCMXloTTBqWjd5YWR6dw?oc=5",
@@ -205,12 +226,6 @@
           "fuente": "Pluang",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1ZfaU90Y0d5TV91WHR6WTdmZkRzYmVrTEJsX2tvVFJzWXJlSFNzY2J3bFJzZXktZXpkU3I4aU05OV83Y2lHeU5IeWwwcjhZRFRxOGwza2RadHctcW5rQjlUQzBQNnk4bjZzdmVfTVZMOGx2Z0w4SFk4V3JXUXZyWVRRSmt3YmJrM0NPMldTWkQ?oc=5",
           "fecha": "2026-12-07 07:13"
-        },
-        {
-          "titulo": "Relay Therapeutics plans Phase 3 breast cancer trial for 2027 By Investing.com - Investing.com UK",
-          "fuente": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVZLSXlBamsyQm11ZkNfdlJIV0tHMWtRRjJ2NjV4UVZTZDd6bko0VG5zekNKdVljek9OZ2dMMEVBOHA2ajhnZXZiakM5VUM3dlE4QzB4Q3AzenR3enRTdU5CVFBUQVAycjFxX0xfTV9nWjNGMFlfS21jaE5iM1ZIMGNua29jOFJtVjZBYktQVmV5XzBaWnhXVjhtVHdaWVZIVnB2Y3ZTMDhISm1KYTMyYV9QcGhHejdTVFk4YWNiZw?oc=5",
-          "fecha": "2026-12-07 07:06"
         }
       ],
       "grupo": "biotecnologia"
@@ -221,52 +236,22 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "RevIMPACT 2026 Celebrates Progress and Patient-Centered Innovation - Revolution Medicines - Oncodaily",
+          "fuente": "Oncodaily",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpeVhUbDhRcDV1QnFKMkdJN1JWM2Q3bEZoRGROWmh0OTFWelVqWEotTFVVTnpqaHlZWHdqeGxBajhmMHhQN1YyWWRWWlZwTjhSZDZ2TC1WWkd3MFBRY3d6RVU0eDk5a0oxTFE?oc=5",
+          "fecha": "2026-12-08 15:12"
+        },
+        {
           "titulo": "Revolution Medicines, Inc. Enters Into Transition and Separation Agreement With Jeffrey Cislini - Nasdaq",
           "fuente": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3YyR1UtTWdsTzBDY2pnanlnLW8zbDFrU1VrR2hEVzJlX25RWlpJVjIzY0NUazl4MUNVZ0F1OEFDVzVRUnJ5blduOE80WjVsNk9LWkxuSWJyWUNPbEhoeUJ3ZzcyOVdzdjh6V21oWnVKMEtrSGNkRUd5aGhlckFVVWdaR0NkUlY4bkhEN3U3clRGR0s2V2l1TmpOeUhNREo2djRYZXBRM1VfMFpMaEowTFFiQXdTUQ?oc=5",
           "fecha": "2026-12-07 17:49"
         },
         {
-          "titulo": "Revolution Medicines announces departure of general counsel Jeffrey Cislini By Investing.com - Investing.com India",
-          "fuente": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLXJ3U2J1aFB3YjVMT0pveS01MDNJY0ZKS3NONEwxQktrUngyVk9qa1pvZWs4cF9qd1AtZ2lKUkhXVTZnWWxBZkoyc2pBeFB2dzFFZjVNdElTN2JzS0F2VXY4clJ4MXk1N3gtUDJJRURSNjlGVWNGRTlRRk9MRXlrLTM0R1NCeVRUTF9rVGk0U2V6dGdvMkgxdkMxazZ0Um9PVC1NUHlPek1Kb1dqbFJ2NTFKLThseEJMSF9PODNMbm5yQkEwT0dzaFVPdFFIRlNDWkE?oc=5",
-          "fecha": "2026-12-07 16:46"
-        },
-        {
-          "titulo": "Form 8K Revolution Medicines Inc For: 7 December By Investing.com - Investing.com UK",
-          "fuente": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3o3YlBnYVpNWVJ0VjBuYWFaU1ZYSDBWdGlwOVo0cFVUMWVHNEV3THE5S0NyZDlya3Zkc1lRVlNTdjM0bWMtdXhzWVJBblhqdGN0dXlqNlF5MVRjZDhnSlBGdjF5MTlPanFuV2lhQUdSSU5TQzBXendUbnZJc2JUUkdqVGFOMFQzdzI0bUdGalo4NE45NkY0ajBkSUFab195MEdLMHpFNXNIUTN6?oc=5",
-          "fecha": "2026-12-07 16:22"
-        },
-        {
-          "titulo": "Daraxonrasib at 100 Days: $198 Million, Three Launches and the $250 Million Revolution Medicines Turned Down - Oncodaily",
-          "fuente": "Oncodaily",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZbVZpZ29KR0dma182UzRQUnNZRm9ydlRtTGtoRENWV29kaUh6RXk4RzFkQ1M1WC1pSmFfRUUycW5OMEg2dkpsVWpxRHBGQTljdFRVWXpQTkxiY0t4UmVIS193?oc=5",
-          "fecha": "2026-12-06 14:14"
-        },
-        {
-          "titulo": "Revolution Medicines launches RASONQUE in Germany and Austria By Investing.com - Investing.com South Africa",
-          "fuente": "Investing.com South Africa",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnpPVkdUNFNWc0pKbkJRd1J3VnVKakw3N1dNSmZVcjJDTVo0ZmRRejR4aTNGMlI4QlRwd1lsQWNkdXRBc0xRSmZpeS1IUkpvbWdMOHJpT2xIcDdrQXdNN19rNy11VTJZMFNQd0FYOG1tVzVlTVRjVGs0bkxPYjIxZC1kdUhnUVRXS3JVT1BWdDN1WnU3WW9EZ2phbkNuUldLMjFTX2VWTl80cHZVZnFuZzFCTEg0YlRrUU5oc2dIcw?oc=5",
-          "fecha": "2026-12-04 23:37"
-        },
-        {
-          "titulo": "Jim Cramer is betting on Revolution Medicines for one big reason",
-          "fuente": "TheStreet",
-          "url": "https://www.thestreet.com/investing/stocks/jim-cramer-is-betting-on-revolution-medicines-for-one-big-reason",
-          "fecha": "2026-12-04 10:17"
-        },
-        {
-          "titulo": "Revolution (RVMD) Begins Commercialization For RASONQUE In Germany & Austria For Pancreatic Cancer - Nasdaq",
-          "fuente": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjVKbThmSjltRXVsYWREc2NtM1AwY0J5cUhucWMyUzVhOF8yRTlPRXVhTGJ6d3daQlZPSF9oZVQ5WDRuc1Q4U3gxajhHR0lZc0M1YTdSYmlJWVJVWnM2VVphY0ZQdThnYXlrVUtnbGJqdlFSSnU3TkNkNHhudExLcEc2UVhCTWo0SnJLejhMNU83dWN0TVVUNVhnLWdBZ21XdWR5cDI2VnpoSVFfR0lETWtSS2lTZw?oc=5",
-          "fecha": "2026-12-04 08:53"
-        },
-        {
-          "titulo": "Revolution Medicines Stock Climbs on Cancer Pill Sales - Wisevoter",
-          "fuente": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzU1Q05CVS0tTFMwUkFGeTZkODBjQThzX09KRmVVOFdjMmpMcTE4M25pUm9GZkd0WFdyYzhGcWVOeERkZk5qUk9nT1I5Y0RHS21DRDlVcjdETUZ2dDRUSURqWGRoWGtPVVRFajBkaDVyMmc0N0habjI0N3FMb2lJVUxGcm43REpSMFJycS1Za1lUQ09yVTBER0ZDYw?oc=5",
-          "fecha": "2026-12-04 08:24"
+          "titulo": "Revolution Medicines announces departure of general counsel Jeffrey Cislini - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0liQ2pnWmtfaFc3Rkp5SzRKVy16TU0tMFJkaXo3Nm1QbWVGZGtPVEp0ejBIaTVJTi11LVZlM09Wa2ZPY2FmbUNWNjNvQ2FNaXVwWkFrY2pKbkVXdHpPbWw2ZWRfbmE1Nm9rbWpBczdpUGwxZ191TWpVeFdEUkFKRVU3VzF2YW9UZk96RmRuTzhoWTNrbl9lanp5MERHUzgxV0wwcFJvaW1aTFZVWDBLWWdkTWlNU3R0ZTRfcVhCMGwtRVZvY2NwbmxuYw?oc=5",
+          "fecha": "2026-12-07 16:45"
         }
       ],
       "grupo": "biotecnologia"
@@ -281,18 +266,6 @@
           "fuente": "ChartMill",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUw4OFBNTzB1MDczSlNXWDEyQ19lT05fTEtsTXRTWXFrUDY4ZDlQMTJxa2d2WEtpbFdUQ3NXdUFIcmp6UE92eWNDVVRaal8taHNMM0lZcWtFNUlkNF9qN2J3YWR1NGlNTHhGN05UNkVCQnhGQUxwZVVXYWtZWkRFSERHOVhRYmJ4STdTVTF0azBrVGpSLThtRU9KZzRzU0hDalNFVXRoSUc0NElNbFBjcVJrWkstQld2WnBhSXRueFBOU2xRNk14SndfcFdiQ3QyVTNQODlVVV9nVTNUT1Vn?oc=5",
           "fecha": "2026-12-07 06:30"
-        },
-        {
-          "titulo": "RHYTHM PHARMACEUTICALS INC (RYTM.MX) Q2 FY2026 earnings call transcript - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1dIQUtCUFl3aEs2UE1rdzB6QnNEWkJpRE1ZZHNPZHFJc2EtX0p4ZVRwYzZzeE5QQmtsRHZ3M2lmcks5elJ0ZzFqMzlxNS1YOTVqS3Bvd01WZVZEQTQ5b180Qnpnc1pRdWNWT3JudWdvbkJEclJrM3dzeFgzRjhpYjNvQUh0UXlxU2UwUzdNNFJnZkdx?oc=5",
-          "fecha": "2026-12-06 17:14"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals stock hits all-time high at 122.24 USD By Investing.com - Investing.com Canada",
-          "fuente": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM3pPOFRXTHJtTk5FM1JidjY5MVNyZDROT0lNU1l3aDhabDY3TVlFeGE2SXlycVJkaEpkRXUwXzdtcC1obDgxakg1eTBvLWtzSnc1cldKb2NtNEgzbDNvSkxseGZJTE5PbDVJUklvZnpaNklrNkZ3Q3dLYUlweGczWUY0SWJBSTNTSEstdmRyMmRMbWRBbnpZVlF0cUZ3NkpleUI4dVhMUFlsTHdtaWdCZ2h6MDNEbjIxeV9tYQ?oc=5",
-          "fecha": "2026-12-04 09:48"
         }
       ],
       "grupo": "biotecnologia"
@@ -303,16 +276,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "How (TNGX) Movements Inform Risk Allocation Models - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR18tbFlnaGVxaG40YktycXhTeEI3ZkNwSGJUSUFRcEtPQWFPVjE2S041SDU5ZzZLa2pjMFYxV0RFWFAtNnloZHNpd0dvQ0FaVVlhRmloR2hpMnNqYlowbEUtMS1tdklfaXFXcE1oMmcxWFBwVjNLZ3ItMHlRdVd4WEVwVGp4U0poc3pSemVJZjRZLUJ3MFU1Q1cxejQxcDVUMmNwbkQ0ZUJqZ3BpdmcwYnUxZ1JvcDJlUEo0VHd4emN2RnlUbmhv?oc=5",
+          "fecha": "2026-12-07 11:42"
+        },
+        {
           "titulo": "Will Board Appointment Change Tango Therapeutics Stock Narrative - Yahoo Finance",
           "fuente": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWZYY3J4U251RnE4MUM4NHI4UEdZcHRLSmY1T0ZzNE5IZmFZemxwb3NhME1FLXFLQkZmT2lKWmRzMDlZdkVNNDUtaS0yTXhBNkJfQ0FJM19lUXk3QWdKc2QyM1hxN1Q0Wm1wY29BZzl6RHRLaWp6TlhQWXlaSDZfZTZmcUs0d1BIWm9SVm5RZXZhVnRhaF9PektNUmxmTXF5eV92TGgtYw?oc=5",
           "fecha": "2026-12-07 11:08"
-        },
-        {
-          "titulo": "Tango Therapeutics, Inc. Appoints David Chang, M.D., Ph.D. as Director - Nasdaq",
-          "fuente": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0o4bWU4d1ZTbXJnTHdBMzR0NkdJSGk4SmJMV01TbmlUb2NNQm9sY1JnRWpOd1hhc2U2M1VlOFFrc0xFQWxjWjg4bFpVTWY4WmFuUE1RNFR3NlJydXlnSTVvaUlzRHVJWTh4WWp5NjVzMzNIaXdwYW9lRnEzWnBhYU9oVzV1LUhSRFdSZWZMSVNfWUV2aUE?oc=5",
-          "fecha": "2026-12-03 19:49"
         }
       ],
       "grupo": "biotecnologia"
@@ -323,10 +296,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "HealthCONx Conference Remarks and Pipeline Catalysts in Focus: Wave Life Sciences (NASDAQ:WVE) Stock Trades on Heavy Volume - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOC1QZjd2OUVIYnlGSVpmMENmV1ZZUWFwNDYwa0pMcVJfcmp5aXVCN2RGRm5Vem9hMm91Z0hRZldGRU9uVHR4NXpnR1I5Tkx0bk5Sd1V2ZUZETkdjbks3em9HbmI2bDJNX0hRN2tHWkpOdlJlcDZpd2tzc1BPdGhRWVBtWXJ3YWVsaXFtT2ZnV2JWQUVtNEM3QVdyYlNHeVo2Y19ZZkZJZWV4NkJqWm1Wbm1KR1U1clp2bGdOcjAzRnJfUTZXejdKWjhWSy1XZjlPcWhicUVWN3dWdWMtM05LR1FzS1UzX3pxd000?oc=5",
-          "fecha": "2026-12-04 08:42"
+          "titulo": "Wave Life Sciences stock loses GSK partner for AATD program - ad-hoc-news.de",
+          "fuente": "ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVpJaU5PUzJ1d2hZd1VydUswTGdBQ1c0dFZJdW5sUFpRcTAxYkFWUWdRVWI5dFJGSzNRM2E1Y1lvRDlVRUo5ZWIzWVVMWEZRX2xnUjNCOEtfVEswMjBUUGlmVVU1bHUwOTNUQ1ZMNG0xWjYxU1pPblRCSnlBQjBqczZTdmhweFcwZm5sV1VqSGtQMktDcWJvdThiS0dJd3doVWZOYjF5WWlJQy02SDdRYzN0S1AyYmlVV2dUZUdzVQ?oc=5",
+          "fecha": "2026-12-08 07:35"
         }
       ],
       "grupo": "biotecnologia"
