@@ -2,6 +2,26 @@
   "mes": "2026-12",
   "notas": [
     {
+      "id": "2026-12-07-01",
+      "fecha": "2026-12-07",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "RVMD",
+      "fecha_noticia": "2026-12-04",
+      "titulo": "Revolution Medicines empieza a vender Rasonque en Alemania y Austria",
+      "resumen": "Revolution Medicines informó el 4 de diciembre que su medicamento Rasonque (daraxonrasib) ya está disponible para pacientes en Alemania y Austria. Son los primeros países de la Unión Europea donde se comercializa.",
+      "contexto": "La Comisión Europea autorizó el medicamento el 16 de noviembre para adultos con cáncer de páncreas metastásico que ya recibieron al menos un tratamiento previo. Es una pastilla que se toma una vez al día y sirve para pacientes con o sin una mutación RAS identificada. En Estados Unidos la FDA ya lo había aprobado, con un uso más amplio.",
+      "que_significa": "Rasonque bloquea las proteínas RAS, que funcionan como un interruptor que se queda encendido y hace crecer el cáncer. Tener la autorización europea no basta para vender en toda la región: cada país decide el precio y si su sistema de salud lo paga. Alemania y Austria fueron los primeros en tenerlo disponible, poco más de dos semanas después de la autorización. La compañía dijo que seguirá con esos trámites en los demás países de la Unión Europea.",
+      "mirar": "Los anuncios de precio y reembolso en otros países de la Unión Europea, y los estudios de fase 3 en curso en cáncer de páncreas y de pulmón con mutación RAS.",
+      "terminos": [
+        "Aprobado (FDA)",
+        "Reembolso de medicamentos",
+        "Fase 3"
+      ],
+      "fuente": "Revolution Medicines (comunicado vía GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html"
+    },
+    {
       "id": "2026-12-04-01",
       "fecha": "2026-12-04",
       "categoria": "biotecnologia",
@@ -94,6 +114,7 @@
   "urls": [
     "https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors",
     "https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html",
+    "https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html",
     "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
     "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea0314013-6k_ascentage.htm"
   ]

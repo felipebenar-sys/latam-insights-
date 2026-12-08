@@ -1,25 +1,46 @@
 {
-  "actualizado": "7 dic 2026, 7:12 a. m. (hora Bogotá)",
+  "actualizado": "8 dic 2026, 7:11 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-07-01",
-      "fecha": "2026-12-07",
+      "id": "2026-12-08-01",
+      "fecha": "2026-12-08",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "RLAY",
+      "fecha_noticia": "2026-12-07",
+      "titulo": "Relay Therapeutics define con la FDA un estudio de fase 3 de zovegalisib en primera línea de cáncer de mama",
+      "resumen": "Relay Therapeutics informó que terminó una reunión con la FDA sobre el diseño de un estudio de fase 3 de zovegalisib combinado con atirmociclib y terapia hormonal, en pacientes con cáncer de mama HR+/HER2- con mutación en PI3Kα que reciben su primer tratamiento. La compañía estima empezar el estudio a comienzos de 2027.",
+      "contexto": "El estudio tendrá dos partes. En la primera, con 640 pacientes cuyo cáncer aún responde a la terapia hormonal, se comparará zovegalisib más atirmociclib y un inhibidor de aromatasa contra un inhibidor de CDK4/6 más un inhibidor de aromatasa. En la segunda, con 360 pacientes cuyo cáncer ya no responde a la terapia hormonal, se comparará zovegalisib más atirmociclib y fulvestrant contra un inhibidor de CDK4/6 más fulvestrant. En ambas, el objetivo principal es la supervivencia libre de progresión y el secundario clave es la supervivencia global; Pfizer acordó suministrar atirmociclib y parte de los medicamentos del grupo de comparación.",
+      "que_significa": "Zovegalisib es el medicamento principal de Relay y ya está en otro estudio de fase 3 (ReDiscover-2) para pacientes que ya recibieron tratamiento. Este nuevo estudio lo probaría más temprano, como primer tratamiento. La fase 3 es la última etapa de pruebas antes de pedir la aprobación a la FDA. La supervivencia libre de progresión mide cuánto tiempo pasa sin que el cáncer avance.",
+      "mirar": "El 14 de diciembre de 2026 Relay presentará en el congreso ASH datos de zovegalisib en anomalías vasculares; además estima completar la inscripción de ReDiscover-2 a mediados de 2027.",
+      "terminos": [
+        "FDA",
+        "Fase 3",
+        "Cáncer de mama HR+/HER2-",
+        "Inhibidor de CDK4/6",
+        "Supervivencia libre de progresión (PFS)",
+        "Supervivencia global (OS)"
+      ],
+      "fuente": "Relay Therapeutics (comunicado en Formulario 8-K, SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526488894/rlay-ex99_1.htm"
+    },
+    {
+      "id": "2026-12-08-02",
+      "fecha": "2026-12-08",
       "categoria": "biotecnologia",
       "formato": "hechos",
       "empresa": "RVMD",
-      "fecha_noticia": "2026-12-04",
-      "titulo": "Revolution Medicines empieza a vender Rasonque en Alemania y Austria",
-      "resumen": "Revolution Medicines informó el 4 de diciembre que su medicamento Rasonque (daraxonrasib) ya está disponible para pacientes en Alemania y Austria. Son los primeros países de la Unión Europea donde se comercializa.",
-      "contexto": "La Comisión Europea autorizó el medicamento el 16 de noviembre para adultos con cáncer de páncreas metastásico que ya recibieron al menos un tratamiento previo. Es una pastilla que se toma una vez al día y sirve para pacientes con o sin una mutación RAS identificada. En Estados Unidos la FDA ya lo había aprobado, con un uso más amplio.",
-      "que_significa": "Rasonque bloquea las proteínas RAS, que funcionan como un interruptor que se queda encendido y hace crecer el cáncer. Tener la autorización europea no basta para vender en toda la región: cada país decide el precio y si su sistema de salud lo paga. Alemania y Austria fueron los primeros en tenerlo disponible, poco más de dos semanas después de la autorización. La compañía dijo que seguirá con esos trámites en los demás países de la Unión Europea.",
-      "mirar": "Los anuncios de precio y reembolso en otros países de la Unión Europea, y los estudios de fase 3 en curso en cáncer de páncreas y de pulmón con mutación RAS.",
+      "fecha_noticia": "2026-12-07",
+      "titulo": "El jefe jurídico de Revolution Medicines dejará la compañía",
+      "resumen": "Revolution Medicines informó que Jeffrey Cislini, vicepresidente sénior, jefe jurídico (General Counsel) y secretario, dejará la compañía. Su salida será el 1 de febrero de 2027 o cuando se nombre a un nuevo jefe jurídico, lo que ocurra primero.",
+      "contexto": "La compañía y Cislini firmaron un acuerdo de transición y salida el 5 de diciembre de 2026, según un Formulario 8-K enviado a la SEC. El acuerdo le da pagos y beneficios de salida iguales a los de su contrato de trabajo ya publicado. Hasta su salida, ayudará a entregar sus funciones. El documento no nombra a un reemplazo.",
+      "que_significa": "El jefe jurídico se encarga de los asuntos legales de la compañía, como contratos, patentes y relación con los reguladores. Revolution Medicines está empezando a vender su medicamento Rasonque (daraxonrasib), por lo que tendrá que buscar a otra persona para ese cargo.",
+      "mirar": "El nombramiento de un nuevo jefe jurídico, a más tardar hacia el 1 de febrero de 2027.",
       "terminos": [
-        "Aprobado (FDA)",
-        "Reembolso de medicamentos",
-        "Fase 3"
+        "Formulario 8-K"
       ],
-      "fuente": "Revolution Medicines (comunicado vía GlobeNewswire)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html"
+      "fuente": "Revolution Medicines (Formulario 8-K, SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001628171/000119312526489708/d124160d8k.htm"
     }
   ]
 }

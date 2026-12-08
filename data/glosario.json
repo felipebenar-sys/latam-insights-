@@ -839,6 +839,14 @@
     {
       "termino": "Reembolso de medicamentos",
       "definicion": "Es la decisión de un sistema de salud o un seguro de pagar total o parcialmente un medicamento a los pacientes. En Europa, cada país negocia el precio y decide si lo cubre después de que el medicamento recibe la autorización de comercialización. Para quien invierte importa porque, sin reembolso, pocas personas pueden comprar el medicamento y las ventas de la compañía en ese país suelen ser bajas."
+    },
+    {
+      "termino": "Inhibidor de CDK4/6",
+      "definicion": "Medicamento que bloquea dos proteínas (CDK4 y CDK6) que las células usan para dividirse. En el cáncer de mama HR+/HER2- es parte del tratamiento estándar junto con la terapia hormonal. Para quien invierte importa porque es el tratamiento contra el que se comparan muchos medicamentos nuevos en estudios de este tipo de cáncer."
+    },
+    {
+      "termino": "Formulario 8-K",
+      "definicion": "Informe que las empresas que cotizan en Estados Unidos deben enviar a la SEC, el regulador del mercado de valores, cuando ocurre un hecho importante, como un cambio de directivos, un acuerdo relevante o un resultado clave. Es una fuente oficial y pública. Para quien invierte es una forma rápida de enterarse de cambios que pueden afectar a la compañía."
     }
   ]
 }
