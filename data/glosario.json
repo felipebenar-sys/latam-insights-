@@ -847,6 +847,10 @@
     {
       "termino": "Formulario 8-K",
       "definicion": "Informe que las empresas que cotizan en Estados Unidos deben enviar a la SEC, el regulador del mercado de valores, cuando ocurre un hecho importante, como un cambio de directivos, un acuerdo relevante o un resultado clave. Es una fuente oficial y pública. Para quien invierte es una forma rápida de enterarse de cambios que pueden afectar a la compañía."
+    },
+    {
+      "termino": "Pago por hitos",
+      "definicion": "Dinero que una compañía recibe de un socio solo cuando se cumple una meta acordada, como la aprobación de un medicamento o un nivel de ventas. Si la meta no se cumple, el pago no llega. Para quien invierte, importa porque son ingresos posibles, no garantizados."
     }
   ]
 }

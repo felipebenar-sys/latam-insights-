@@ -1,46 +1,27 @@
 {
-  "actualizado": "8 dic 2026, 7:11 a. m. (hora Bogotá)",
+  "actualizado": "9 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-08-01",
-      "fecha": "2026-12-08",
+      "id": "2026-12-09-01",
+      "fecha": "2026-12-09",
       "categoria": "biotecnologia",
       "formato": "hechos",
-      "empresa": "RLAY",
-      "fecha_noticia": "2026-12-07",
-      "titulo": "Relay Therapeutics define con la FDA un estudio de fase 3 de zovegalisib en primera línea de cáncer de mama",
-      "resumen": "Relay Therapeutics informó que terminó una reunión con la FDA sobre el diseño de un estudio de fase 3 de zovegalisib combinado con atirmociclib y terapia hormonal, en pacientes con cáncer de mama HR+/HER2- con mutación en PI3Kα que reciben su primer tratamiento. La compañía estima empezar el estudio a comienzos de 2027.",
-      "contexto": "El estudio tendrá dos partes. En la primera, con 640 pacientes cuyo cáncer aún responde a la terapia hormonal, se comparará zovegalisib más atirmociclib y un inhibidor de aromatasa contra un inhibidor de CDK4/6 más un inhibidor de aromatasa. En la segunda, con 360 pacientes cuyo cáncer ya no responde a la terapia hormonal, se comparará zovegalisib más atirmociclib y fulvestrant contra un inhibidor de CDK4/6 más fulvestrant. En ambas, el objetivo principal es la supervivencia libre de progresión y el secundario clave es la supervivencia global; Pfizer acordó suministrar atirmociclib y parte de los medicamentos del grupo de comparación.",
-      "que_significa": "Zovegalisib es el medicamento principal de Relay y ya está en otro estudio de fase 3 (ReDiscover-2) para pacientes que ya recibieron tratamiento. Este nuevo estudio lo probaría más temprano, como primer tratamiento. La fase 3 es la última etapa de pruebas antes de pedir la aprobación a la FDA. La supervivencia libre de progresión mide cuánto tiempo pasa sin que el cáncer avance.",
-      "mirar": "El 14 de diciembre de 2026 Relay presentará en el congreso ASH datos de zovegalisib en anomalías vasculares; además estima completar la inscripción de ReDiscover-2 a mediados de 2027.",
+      "empresa": "CYTK",
+      "fecha_noticia": "2026-12-08",
+      "titulo": "Cytokinetics cede a Medison la venta de Myqorzo en unos 50 países y recibe US$100 millones por adelantado",
+      "resumen": "Cytokinetics firmó un acuerdo con la empresa suiza Medison Pharma Trading para que esta distribuya y venda Myqorzo (aficamten), su medicamento para el corazón, en unos 50 países. Medison le paga US$100 millones al inicio, que no se devuelven.",
+      "contexto": "Myqorzo trata a adultos con miocardiopatía hipertrófica obstructiva, una enfermedad en la que el músculo del corazón se engrosa. El acuerdo se firmó el 2 de diciembre y la compañía lo reportó a la SEC el 8 de diciembre. Cubre países de Europa, Medio Oriente, Israel, América Latina, Canadá, Australia, Nueva Zelanda y Corea del Sur. Quedan por fuera Estados Unidos, Japón, China, Alemania, Francia, Italia, España y el Reino Unido.",
+      "que_significa": "Además del pago inicial, Cytokinetics puede recibir hasta US$100 millones si la FDA y la agencia europea aprueban Myqorzo para la forma no obstructiva de la enfermedad, y hasta US$385 millones según lo que se venda cada año en esos países. También recibirá regalías de alrededor del 30 % de las ventas netas allí. Cytokinetics sigue fabricando el medicamento y Medison debe comprárselo solo a ella. Medison paga los costos de venderlo, y Cytokinetics conserva el desarrollo clínico en todo el mundo y la venta fuera de esos países. El acuerdo dura hasta el 31 de diciembre de 2039 y se renueva solo por periodos de tres años.",
+      "mirar": "El texto completo del acuerdo se publicará como anexo del informe anual 10-K de 2026.",
       "terminos": [
+        "Miocardiopatía hipertrófica",
+        "Pago por hitos",
+        "Regalías",
         "FDA",
-        "Fase 3",
-        "Cáncer de mama HR+/HER2-",
-        "Inhibidor de CDK4/6",
-        "Supervivencia libre de progresión (PFS)",
-        "Supervivencia global (OS)"
-      ],
-      "fuente": "Relay Therapeutics (comunicado en Formulario 8-K, SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526488894/rlay-ex99_1.htm"
-    },
-    {
-      "id": "2026-12-08-02",
-      "fecha": "2026-12-08",
-      "categoria": "biotecnologia",
-      "formato": "hechos",
-      "empresa": "RVMD",
-      "fecha_noticia": "2026-12-07",
-      "titulo": "El jefe jurídico de Revolution Medicines dejará la compañía",
-      "resumen": "Revolution Medicines informó que Jeffrey Cislini, vicepresidente sénior, jefe jurídico (General Counsel) y secretario, dejará la compañía. Su salida será el 1 de febrero de 2027 o cuando se nombre a un nuevo jefe jurídico, lo que ocurra primero.",
-      "contexto": "La compañía y Cislini firmaron un acuerdo de transición y salida el 5 de diciembre de 2026, según un Formulario 8-K enviado a la SEC. El acuerdo le da pagos y beneficios de salida iguales a los de su contrato de trabajo ya publicado. Hasta su salida, ayudará a entregar sus funciones. El documento no nombra a un reemplazo.",
-      "que_significa": "El jefe jurídico se encarga de los asuntos legales de la compañía, como contratos, patentes y relación con los reguladores. Revolution Medicines está empezando a vender su medicamento Rasonque (daraxonrasib), por lo que tendrá que buscar a otra persona para ese cargo.",
-      "mirar": "El nombramiento de un nuevo jefe jurídico, a más tardar hacia el 1 de febrero de 2027.",
-      "terminos": [
         "Formulario 8-K"
       ],
-      "fuente": "Revolution Medicines (Formulario 8-K, SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001628171/000119312526489708/d124160d8k.htm"
+      "fuente": "Cytokinetics (Formulario 8-K ante la SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm"
     }
   ]
 }
