@@ -1,8 +1,8 @@
 {
   "brent": {
-    "valor": 90.7,
-    "cambio_pct": 0.9,
-    "fecha": "2026-12-08",
+    "valor": 88.2,
+    "cambio_pct": -2.81,
+    "fecha": "2026-12-09",
     "fuente": "ICE vía Yahoo Finance"
   },
   "colcap": {
@@ -20,11 +20,11 @@
     "periodo": "oct 2026",
     "fuente": "DANE vía La República"
   },
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "usdcop": {
-    "valor": 3493.07,
-    "cambio_pct": 3.94,
-    "fecha": "2026-12-08",
+    "valor": 3487.88,
+    "cambio_pct": -0.19,
+    "fecha": "2026-12-10",
     "fuente": "Dólar/peso colombiano (mercado) vía Yahoo Finance"
   }
 }
