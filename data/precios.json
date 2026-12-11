@@ -25,9 +25,9 @@
       "fuente": "Yahoo Finance"
     },
     "RMS": {
-      "valor": 1247.0,
-      "cambio_pct": -0.8,
-      "fecha": "2026-12-09",
+      "valor": 1234.5,
+      "cambio_pct": -1.0,
+      "fecha": "2026-12-10",
       "moneda": "EUR",
       "simbolo": "RMS.PA",
       "fuente": "Yahoo Finance"
@@ -51,7 +51,7 @@
     "BVC": {
       "valor": 16560.0,
       "cambio_pct": 0.0,
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
@@ -73,5 +73,5 @@
       "fuente": "Yahoo Finance"
     }
   },
-  "actualizado": "2026-12-10"
+  "actualizado": "2026-12-11"
 }
