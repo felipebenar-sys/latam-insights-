@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-09",
-  "generado": "2026-12-09 20:27",
+  "fecha": "2026-12-10",
+  "generado": "2026-12-10 23:21",
   "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
@@ -10,10 +10,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Three new employees get stock awards tied to 8,200 Arcus shares - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXdLbWFZajF5YXg5Tlp6ZVdpaG9LU3hLb3l1Z1g4M21TRGxFaFVuVU0wTU1vaWUzZnBtbUtfZks5cGZrS2FQZlRfZE1EWmd0UG9nMHlreFRPZXpER0llYVpfQm5PZU81bk1sdWQ0MXZVUGRkRTZiaW9Pa25wYmtudnJNSXFEOEdtZlV6M1ZZLU1xbWpDS2JVcWRuam5xdDNZb2lORE94bmFCcGRy?oc=5",
-          "fecha": "2026-12-09 16:35"
+          "titulo": "Arcus Biosciences Announces New Employment Inducement Grants - Lelezard",
+          "fuente": "Lelezard",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb21LbzBHcExfMGV6MnQtdGxJZ3AwXzZka0dDR3cxZlJfZG8wU0g4RWw0SlMyODhHeGIyNWZFNERodlp6dHFsaTFNLXhjYU9SZl96eTN3NzFyTi1xQzZtbGVKV0pja2JsTFBId3JBYjltdnVpM1Bhc2tDV0VvVFVySnRpVEZUTUt0WG5NNGxsejBoRWFzcW9QaUNBeTVteVNnNk1RcUU1c1ExcTA?oc=5",
+          "fecha": "2026-12-09 18:56"
         }
       ],
       "grupo": "biotecnologia"
@@ -28,8 +28,51 @@
     {
       "clave": "CELC",
       "nombre": "Celcuity",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Celcuity reports that extended VIKTORIA-1 safet... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUU9sUkpONjB6VU1MYjRhS1RWMVpVSElNN1pjOHdSejY1WXlZOTMteVUzOEtVbEVuaWVra0xSY1BuYWV6TXU2a0FoUTc2OVVIbUcyMF9kQktBbjVwajRsS2dySzVwT2lHMzlFZURQdFMzZDVLeE1yRFI1YW1GcFctWk41VHlSMXR2bGZ4WThDYjB3TWQ4U2c?oc=5",
+          "fecha": "2026-12-10 18:13"
+        },
+        {
+          "titulo": "Celcuity presents gedatolisib safety data at breast cancer symposium By Investing.com - Investing.com Canada",
+          "fuente": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc1FQaGV6MEF5bWtLM2d2YjRmSm93Wll3cG5YQ3FfZkp1MUdwdnRiZThvVnJNTDRRc3VITHd1N2RBdTFfclVZWFNjUDJ4WmxHVHF2SWU1TUdwQUl2Y1lrRW5RcXZmdU5UQmxvNFFPT1RqZU1ORmtSdlFGWm9fNlZPaVRJS2p6S2RXempvaHZUMmN3dGZOMU81eXVsbTVsN0tBMk9BVmtnN1VadGk0cks2WTZPd05Zb3VTc2VsTTNTWE9kSUV2NF8zWg?oc=5",
+          "fecha": "2026-12-10 18:07"
+        },
+        {
+          "titulo": "Celcuity Presents Additional Safety Analysis from the Phase - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMW5KNHdjZnZhNTFfRGdiTl9iVHFiNmFadzIteXVTNGxRNjU5MFQtNE04blg3THpXNlViQkFPdHVLWWZLOHJZeHA3dVBoX0gzaE9vZm9qRTNRUld3SmZyMXRIOHA4R3o5TkVONG5pV3lMX1VtdUtib3ptOXJ6a3BuckkxM3dpWFdKQ3JDYnBzbHBRemozOGF1eXYwdFZ2QVlybTVPbEhJX1NTN0Z3ZEFXcHU3ZzRSd1IxVGJnTG05S2pIeWtUWThuSF9Tb3FmZ1FGY2dsT2tBaU0wWFBWb3V2MXNoa2V3T290b2VBWF9KeEdSMDJiWFhoVTYwNUFNTEZMQWhtMGp1Mnh6Zm1sYWVjNGlFYTRkZEEwdFMxOE1yY0V4QmlC?oc=5",
+          "fecha": "2026-12-10 18:00"
+        },
+        {
+          "titulo": "Celcuity Presents Gedatolisib Triplet Comparison Data at 2026 San Antonio Breast Cancer Symposium - Wisevoter",
+          "fuente": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFhUN1VrdGZITm9UTEVpaTBMS0RyZ2N6S1luS0tpMUF6SlJlVlk3V3BVZm03eUpsTUFLNFktbngwRlZ1X3U2a180SnVteVhxR2xCVVpwYmZXOGJUQ2c2aGZCYVRjbEQyVmhpV2pld1U1QjhiNmpCWThkVHRyV2lYalJPNl9DU0VGLWdST0ZPQXRWQ3ZYVnEw?oc=5",
+          "fecha": "2026-12-10 09:00"
+        },
+        {
+          "titulo": "Celcuity presents gedatolisib comparison data at breast cancer symposium - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGFpeU96akdZWHM0WGJsZ3BRbDlwXy1WWXFNUXdZanhLU3VtcmZGOWN3VldkNW1SZ0cyaVpHRDJEdVNMakhoYUFBdGNnNUFGQXNEeXM0cUQtSkNyQUtkNzBjR09Tc0tYbE1DRG5lUVRpUGdMTGJOZXVUR0dzaWs4clRwOHJXdFRZaXBBWmYydWk0QVhYQ3pGc0JHTlo4YWhwZFptZmhNd3RURThQelM2c1RtVGY1aUhuaGs3TXdyUzI5MU9XMjVxaQ?oc=5",
+          "fecha": "2026-12-10 08:45"
+        },
+        {
+          "titulo": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - The Manila Times",
+          "fuente": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNa19zNFFfUGU2X2dFenlCV0pDR0dGVUVCX3FyeTZpMEpsZ0xQREhDOW9jTEd5aDI5cDZNZGxockZrdVNJOHVYVkFqVjQ5X1BuSFppSUkxeUEtOHNXYmVaUTR2WHdLWi1Rb1E3OVpYaEJpQV9uUnl4QjZRMWlGdVNtSmNWbF80YXhEalM5QkI3X3Z6Y2V1aTZoSmFReTlUVFdmTkZ3YkRUY0t6STh6YWN3VzlFNkxrYWUwbE1qSE9rQnVJM0trUmg4TXB4dXNTYkl0TnQxMUtfdWpNVUx5X3Y1QXpGbnRFV1BZdHlWNDF2TGVMRnhMTEdNYkh6aEJWajhyUnh2a1cwbEFpS084QmZxY0ZlTkRJNGZLaXFZZUIxZDJsVWNGbTREY21ZRWNPVjV1c2dKem9SeWwyT0ZFazUtT09JTXBQY3AxMVh0YTdiU0JxTnMwdXAxU3c5dTV5b09vb3B3NFkzalZIWE5JcUZxUkszY2VQRFVxT25jNWhzUkRkdGlIR0E1SXRnTkxJRExORldwOE9EeTVpQmJtQzVpMmtVOENzcGxSbmhqN9IBsgNBVV95cUxQT3VyNWpBM0hTSlhSSnVROThhTTh6dldrOExaU096Nkc0NkVLVUZiTC12bEdpS29MaGRSMmxEVXBwTHJvSmJpUUc2MVo0eVB6eTlkYXF4UFU2TGNlSno4d1NHOWdCMkJUOWIyVGJlMWFwRDc4b19LV1ZINDJhTll4Q1ZnVzJGX1o1b1Z3QXExX21xWTBkVldJZjdMbXVZWDctSEppMDBlWDhpUElNZEpOYTNtVDhEZDBVcmFoSGtCeWY5QU42LW1sSUl5aGZlQ2JBbDNqR3htWWRkSm41N1FGZGYwNFBYenl5TFZRSDZqcTI1b0pFSzdYVVhZOHVnU3hqTHFsYWFSU2NDalBGekNxQ3dMd0VZSUg2ck81NVREVWlfNmFsTVBjWUdwYUxScVFEekY3cGp0NGZXVHU5UzBkU1p1bXY4bnJOOVJIODhLQzNRbXJ3OHI1WFF3dnJBclJuZGQybmd0MU1wWnpEWXA1THVmY2lYekY0TkpKUTVBNmtYcTFTNGxFbXQ5aDdTTXQ3RlljMHNDV3dxZFlQUUVoMnIweEwtT1pVdkhUSDM0SHh5UQ?oc=5",
+          "fecha": "2026-12-10 08:07"
+        },
+        {
+          "titulo": "(CELC) Price Dynamics and Execution-Aware Positioning - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHU0c2NGMUF5UWItUWt0MlpmZUNiWk8tMEtvalEtMDRJaTJPN0RYWnpRN0lBSmIwdWlzWjdLai00cGxrdTdZTkxuREEydUtabXpBVHNRNlJwRmZUQThRZUgtZkl0cDFaRU5fc3lkeThEdmFtenV0ckkzYVQxWVlLOWN1bHlGQ0FGNUhsdEVUWndVTURYcWlOYkdOUlYwYWZhQ2FOd2xmbE1DR3JoOHpYZ2lyV2xNYjRJT1BRSjFjby04M2o0TDdlTEJB?oc=5",
+          "fecha": "2026-12-09 22:02"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -37,6 +80,24 @@
       "nombre": "Cytokinetics",
       "estado": "con_noticias",
       "noticias": [
+        {
+          "titulo": "Armistice Capital Among Funds Holding Cytokinetics as MYQORZO Label Adds Beta-Blocker Data - Easy Reader",
+          "fuente": "Easy Reader",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXRrcTRJY1dpeExCbU43c1lGa0VBQWVGdHROMlRLcXoyTmZfMGNVYmZPdnlNTFpsMUU0QnBEVmMtR1VvNWVOZTVuRWlxYlNtc241Vk5rOHRYWlc4UEZMbHNSU0RBVl82V29zYU4xZ1lfQkF5UW1FVTN0MTlDakVSUlAwTDlpclRJbzBXRHlUTnF3dXJaTTc5dkl6elBENHQ3R3o1OUxIQWk2MFV6d0ZUYkFyTWlTRFFN?oc=5",
+          "fecha": "2026-12-10 12:20"
+        },
+        {
+          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal - Yahoo Finance",
+          "fuente": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHRMS3ZpczV3UG5rRnZMNEdZWktSVUs1MVd4ek01WlRndlpDUmEydjlDeU9BaFJrVnBBSmwtZTdELU9Sb09ZNzRoUTBpOVpBRDlwZ3dYVTJieTI5UnJhX0owRzFoWWNFMnpRa0hyQVgya3hYeDk5eUF2OUlpckE1ekJnYkhTSGdKVExkYnhpMjE4QU91OTZnZGx6RmQ3bG8yLWlUbWhzTVJBdw?oc=5",
+          "fecha": "2026-12-10 08:52"
+        },
+        {
+          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "fuente": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+          "fecha": "2026-12-10 08:52"
+        },
         {
           "titulo": "Cytokinetics and Medison collaborate on Myqorzo marketing - The Pharma Letter",
           "fuente": "The Pharma Letter",
@@ -54,36 +115,6 @@
           "fuente": "Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHhSa2x6UVdoZGVLZVhrTXIwMG9ZTUR0TG85R2NtbGhtRklyVlFJcEdyVTlxMWt1amNldzJKT0l0aDJLT1djOUhVa1F5ZFRKUzA1QnNyUVc0WW5ZWEk5ZlRBOENUMksweGYxdVJFcjhJYlVid19walQxVXZkY01nc3hrQWF5VUhWdnRITDM4RmJXQTY1dGRTeGJVaw?oc=5",
           "fecha": "2026-12-09 04:28"
-        },
-        {
-          "titulo": "Medison pays $100M upfront to market Cytokinetics' Myqorzo in global deal - FirstWord PHARMA",
-          "fuente": "FirstWord PHARMA",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85UkF6Q2U1RFR3a0s0OFVtSG5rUjVQMHBIQzY3ZVZma2J1ZVBFQ0NNckNnWVJzaGVlUjVCeUdPcU5Ib1ZBYjMzZFhfdzhLU3JyRTRV?oc=5",
-          "fecha": "2026-12-08 17:38"
-        },
-        {
-          "titulo": "Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run",
-          "fuente": "Investor's Business Daily",
-          "url": "https://www.investors.com/news/technology/cytokinetics-stock-medison-myqorzo-commercialization-deal/?src=A00220&yptr=yahoo",
-          "fecha": "2026-12-08 17:16"
-        },
-        {
-          "titulo": "Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run - Investor's Business Daily",
-          "fuente": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzRzMU1vdlZ5azN1WTI1WkNjdllGOHFKcDJDWTd0OWtpazMwRUtNbmlNeEY3UGUzdkRtY2xBQ2l6VllqRGptMWZfcUw4NGNPRW9ZaF9GN2F2Y0ZMaEFaY2FTb19zYjJoazNyYUI5VkxCNkFzZDlmanVFT2FrSDZvbDdTMUdQSFNpdWZUdDdJaHE5dDVVMDZFV1dxZWptMWJIeVE?oc=5",
-          "fecha": "2026-12-08 17:16"
-        },
-        {
-          "titulo": "Cytokinetics signs deal worth up to $585 million to take heart drug to most of the world - San Francisco Business Times - The Business Journals",
-          "fuente": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGsxajNYV1RMbEJlR0NjMm13aExPeTlUNnFkaWl0SUtkQ1o3Z09TLWZrb0FSOWRjbFV4RndqN2E2Um5VWTN1dk1YRXdJREFMN18teUgzbUttT2tWYWZvMEpWNnl0RC0zT0NwQ0RUcVg0NzNydm4yRDk3TG5mT3NDWlZyZGpTZ2I2ekFpaGJwbEJCZmpuY01jWmdNamhtTGc2dkpEdHY5c3k?oc=5",
-          "fecha": "2026-12-08 17:07"
-        },
-        {
-          "titulo": "Cytokinetics lands $100M upfront in Medison deal for heart drug MYQORZO - Dealroom",
-          "fuente": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQay1raDM3SWpzWUpXSVZlR1FfQ1dDbkJ2QXpUZkp2bVJjLVFOQ0Q2eEt2ckNEYjMyTEdVLVYwSFNQRWcwRVhRc01oY0t3eXhsVFNldy1hclJwNm9rQXZHaTRGZ0FHZVpkTjdDaFg3M09VXzdHOVNDcUd1RjVHenRNT1BnZHhmWUh1dWR2RUE5dmNqcnNuVnFCNXpSLVlLMXREVlNvRjRBaw?oc=5",
-          "fecha": "2026-12-08 14:32"
         }
       ],
       "grupo": "biotecnologia"
@@ -91,54 +122,50 @@
     {
       "clave": "EWTX",
       "nombre": "Edgewise Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
-      "grupo": "biotecnologia"
-    },
-    {
-      "clave": "FTH",
-      "nombre": "Faeth Therapeutics",
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Faeth Therapeutics (FTH) Stock Chart & Technical Analysis - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WeXltSzBCa1NtQVUxeXBuMEZLODFhYnVGQmFpQnRDN1dndGtwTmlVeWE5QVU1ajBDQXpQT0d5WlkxUGxzQV9BRFBWc2lGV1k?oc=5",
-          "fecha": "2026-12-08 21:31"
-        },
-        {
-          "titulo": "Faeth to present PIKTOR breast cancer data at SABCS 2026 - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0w0RWxNWVF3d3FvOS1TZV95Yk9ZZURUTlZCX2VWd1B5ampNZEJJLVh0WlBkVlk1bGhvUWtZc3ltT0lYLXl5bWN1S3oybFk0bkhWdWR6S1hzWFFUaXhSbVhCRHdlcy1xUUQ4SGYycnRiR0cyakppcGdUMGFCNFBOcGxibnVrXzVucXZmU25nU3FPMTU1VW1JOVNoUkFVMGk1VjFQa2xPbHVmNGZLWnNHWk9KWQ?oc=5",
-          "fecha": "2026-12-08 12:33"
-        },
-        {
-          "titulo": "Faeth to Present Updated Preclinical Data Exploring PIKTOR in Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Business Wire",
-          "fuente": "Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPLWprZktPMGpDc2N2NGJMb3REOGlXUFVyQTBQQVB5RVY0YkJSLWRaOUlYVkdwbU04TWUyelpmWGUtZmVyLWtNOUhRSFplcHA5ZjNfRkIzTkdqZURYTDhYOUdncHY4QVVIMVk4NXNhTWsxdXVQZEQ4eVVnbHhodjNabEF2eEJiQ0ZKVVVnZnpXVndhUXJPbnlVZ0t4TE05a1FZWk1mTTNZZktndHVqVVhVTFhVV2hCS1FqekFCTGRzLWl3SkVnNDVCMlJvdzhxcE8zRWExYXNtVTFlZlhhU1BFclNVcEFBeFE0UHM2S2NkVlNzTmZ1RG9IaEo2SVhiOV91VjUxWDhRMzNPT2k5?oc=5",
-          "fecha": "2026-12-08 12:00"
-        },
-        {
-          "titulo": "Faeth Therapeutics, Inc. (FTH) Earnings Date, Reports and Estimates - Traders Union",
-          "fuente": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWmhtYzZralRxMjFjZDlpTFBSQlBlazZZM2hSWTV6ckVieGU5VGRDMlRaem8zd0hLQ2FLTzEtUnhReE53QVJZMWNQaC1FbWV3WjNmVUdvcTVWaWtDY2c?oc=5",
-          "fecha": "2026-12-08 09:06"
+          "titulo": "Why (EWTX) Price Action Is Critical for Tactical Trading - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW9DQk9PZFVSbWxPeW12VGVlc0hXWWlFQ0FVQkRGR3NQbU9UZ193c09OMm43SnlURVdoV1pSa2psVHVvN3ZWa0VISTd3TnZuYnVvQmVnQlplY3lnMDFPYWVHX2lscS1LU19fTlBPNVA1M3BZTWlIMGI4b1RuUE5sbGp5S2JPVk9qcHFZWlNnb3dvZG1NeDU0N0pYVVdEaF9hcGY4UElIZU4ybkxaNHNjcFlXcEFiQXBuNmV5Mk5VYy1VS1FwZ0EwOXAyR01ZUQ?oc=5",
+          "fecha": "2026-12-10 14:48"
         }
       ],
       "grupo": "biotecnologia"
     },
     {
-      "clave": "IDYA",
-      "nombre": "IDEAYA Biosciences",
+      "clave": "FTH",
+      "nombre": "Faeth Therapeutics",
       "estado": "sin_noticias",
       "noticias": [],
       "grupo": "biotecnologia"
     },
     {
+      "clave": "IDYA",
+      "nombre": "IDEAYA Biosciences",
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "FDA grants priority review to IDEAYA's darovasertib NDA in uveal melanoma - Glance by Eyes On Eyecare",
+          "fuente": "Glance by Eyes On Eyecare",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFJ6YWdSbHRtR3ZlSTlmRmVwWmlqRFNPNU4xT09uQ3FSOE9iUC1yZHRpX3E4ekl6bmlaenRjaTZjQlBqRTg4RXZ0ckVMMlZTY2JHVG1IbktpRnk2bnFET0ZtTEtkTFdFS2RZd1JPbHQ3RTQ1aWNlNDZRLW83OGNQTy1WbVpaaUtPdU1JZXBCNmt0a2VURVFmX014cy0tWHRhWl81aFgxQjYwMlZRYzNsTTkySkE5OFoxVlN6VW44d192cUtj?oc=5",
+          "fecha": "2026-12-10 07:19"
+        }
+      ],
+      "grupo": "biotecnologia"
+    },
+    {
       "clave": "IMNM",
       "nombre": "Immunome",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "SELLAS Life Sciences Group, Immunome, Iovance Biotherapeutics, Corvus Pharmaceuticals, and Erasca shares skyrocket, what you need to know - StockStory",
+          "fuente": "StockStory",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQaklSWmI4NVRzaklQN0N5dFZfb3pQM1hlQmx4OXJPTEhWbzV2LTVsa1pocDR3VVRGUU1pOEczTGlMWUlCMVRweFhVS096MXFvMHlSRHdwOUpNd2x1QmtMRHVFNWZxamJXMHZWWm52V1NmOWRMRnRtMkQzRTVUcjM0ZWF5LVF5TzdpcnRobUhHTUpweVZxcGxqZ2x2QV83YkVvUEJoaW1VMVNBTkdvUkNsdnRGTTdVRzhmdEhtRG95eHg1Z0gtSGhpdHJKdmlyN2lsUnMyMUEyWjlOY0RpMXdhSHNrMm9KX3pRV3NBVzFDUTIzNWI5S19ncGxfRHVrM1doTUhtYnljeElNajhyRUV5VzB5NXpHdlY3aGJUSlNR?oc=5",
+          "fecha": "2026-12-10 00:36"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -154,6 +181,36 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Palvella stock keeps Strong Buy at Raymond James on pipeline expansion - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRlpxLW9weHpKaDdYMm9BQm1IVU4xLXZQNGplZHQ5TU81WHhIYTJPTkhaN1JwNUxzaW1kNkdoOFRlNFB6T2w3QVk5QXhTdVhWM25ONkJVV0dKUS1LVFJpSTItVFA1RGJTRmJkQmQ5U1k3Y2psbU1POUpVSFJqOTdEQVRwaG1Nbkp6UjY2Ymk2cFVsZVd1UzJ0cldUMlRxUlFMTDlEWHlDVzBkMVdXTHF5dzU3VUs0czVveV84LVM5SmkzUnFYS29mQzJ3?oc=5",
+          "fecha": "2026-12-10 13:44"
+        },
+        {
+          "titulo": "Form 8K Palvella Therapeutics Inc For: 10 December By Investing.com - Investing.com Canada",
+          "fuente": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0YzWmpEZTFqZGhhS216OWs3aG80eG5sN09lRkl2clBsajFYSzh5cjl5OEs2R0luYTBNWlY0Qk1Ia1FnV1VaNTVVWjgxc1lkUkhtMndXUjU5QWxKR0RMV2h0RDhtcnc4bVMtUnppaXBwVWlueU9WVHpXU0hYazFFZTg4M0cwdlZMYmNfd0ZCVHZUbVRTMllYNmpxSTNjTVRueWJXUGM1eGpsS1VpRDRV?oc=5",
+          "fecha": "2026-12-10 08:07"
+        },
+        {
+          "titulo": "Palvella plans a Phase 2 study of QTORIN rapamy... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWERrc3RYY0N2aXVObGJzeUhkVXA5cldnME5yRFdyMUtpNTNaa0FPNUxneHFITzA3WjVtNnFQV2dDeThhWkRybkstMW4taEdKY0IzLVhwRk5qZVljR1NlNGIzYTliLWxzTXlfY1AxZ1hYNVBIWVNhRXZDd2ZyNXBvTS01cjlrbUltVVFRZFYwWE8wTEc4YVgtbw?oc=5",
+          "fecha": "2026-12-10 07:44"
+        },
+        {
+          "titulo": "Palvella Therapeutics Unveils QTORIN Rapamycin for Epidermal Nevi - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWtBaTFzaVdMajdoNDZBZG5SaFI5azJ3ZjA1MWZHdF9JdktJX3FNYVFDcnV0QjNOT3hTdXpzMVVRb25mNHY2TG5mMEtZMTBRU2dmVGtOYXN2QmtNWm1ZeGpvaU90RmdJdmJ6YjRpZ1VBa2Uxak1WaEQwMEw5OVduSG9Sa24tTjYxeTR3SFE4QTV3WXB5Zm5ickxXbzFuTVJ4ZmxoeVBQVQ?oc=5",
+          "fecha": "2026-12-10 07:40"
+        },
+        {
+          "titulo": "Palvella Therapeutics Expands Development of QTORIN™ Rapamycin into mTOR-Driven Epidermal Nevi - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjFET016bFprYlp1VUpOYXF5WkZTR0VUamZwQk5yVXFTZVVYNTV0SFNqZWRIeEM3VTcwRkIxbHlmc1Rjd2Z0M2ZXem5Ya2J0WjA3VVpFZTJYZThrWDJpUk9sWjdaTVJWaFR6WkxEbzJpUDRyY2dkWjlZTlZzcmdGMnNQeEZSU2hlNFA1QnZtMTUtRGtNWU85QjUyMkRJVTZmOVllLUxBbGwtQ2tPVnV5cEJSMVI1RDR4eDFYZWlKbGRuMi1RX3Z3UTdnSWRfM3BiS2xjQ2pvUHV3UUJ3c2IzSTJtellRS01aVUp0ZE1MVHBJeVJndnZKMA?oc=5",
+          "fecha": "2026-12-10 07:30"
+        },
+        {
           "titulo": "Palvella will host a webcast tomorrow to announ... - Pluang",
           "fuente": "Pluang",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDgzQnVzaG50LWpFYUF3d2VrTWlieDlQckQ2azRoLWpVeTI5MlF5UnFYMW5EcFJWQmVlQngteTVYejJpZnFLU1IzREU3X05ac0ZSTGpaUl9ndUVCM3BlcS1oXzROMERidVVSTEZCM00xUFBaMDYtb2pNTmpJdEVENFoxbC1nblMxZDJoWFdSVVB2b2RWbHpR?oc=5",
@@ -164,6 +221,12 @@
           "fuente": "GlobeNewswire",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONTg2cU9SZU1LU2RBNHhWR1RPbHFFQ1cyeVpmZHN0Rm1LdDl0U193eUtCeHhvX0Utc1VnQWVqb21rTmtxdHZUS3dhUDBFWk1qZy1xWEN4eEw2eGNnWXU1MGVjTGJGUHp3NkZQQ05rZlg3UWhyX0dYVGFNSHpvM2tLa2tRUVBTcF9DdGVuTVN4N3pGS3k5cm9sVXdhNngwLUlCeDZDa1hxWnFOS0dLZDEzOWJNM2hraTJfY1BSS0ctSlhZLUtZdXREcUJNSEhHZHd6d2hiVlppWGZHcUR6NHE5eHgzVXFSbExMd19VOF93NA?oc=5",
           "fecha": "2026-12-09 17:00"
+        },
+        {
+          "titulo": "Palvella (PVLA) science chief Martini exercised options and sold shares at weighted averages of $152.69 to $162.34. - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzRvZDVBaHQ2cmtlX0RGQy1DZ2NOMEJwbXRvYXdGY0p4UVJvMEFDRWJOZTJJYzFfZl9TVTZhUGtBSzZmLVY2WFpVNzVpdk56TXRySEx1akdOLXpiVG9XakpEX1g4SUttSGY3cVVLVTc4Z1U0U2JCNDBqTnpmTUJEaHRWN2RScEJIMTlSMVNXazVSUGNFNVBXYVp5dUxCLWktS2FKWVV6MTNzMlFuSXRjUzlJVEdUaXNqRkln?oc=5",
+          "fecha": "2026-12-09 16:06"
         }
       ],
       "grupo": "biotecnologia"
@@ -171,21 +234,8 @@
     {
       "clave": "RLAY",
       "nombre": "Relay Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Relay Therapeutics (NASDAQ:RLAY) Locks In Its Late-Stage Cancer Trial - Kalkine Media",
-          "fuente": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHVPYjl6Wm93Mi1ydFJFeHZQZXhRaDA0a1RFSGV4cEVqdHQxWkF3MFplOEU2ZE1TV0NRdk5nQ0NTaE9TVm9RN2dlakxYUFk1ODhib0R6VERUcDI4dDFLQWtJeVA4RmRPdUQ2TjZtYURqMWJBYmU1X2NPVVl2NkRHQzJ0ZURnS2NTTHV2bDlUNU5jZnBHa2pSN1ZXSERKWjliY2RZOW9kNlRsZ0VDWDY5cGlaR0dEdEhLQmxV?oc=5",
-          "fecha": "2026-12-08 12:37"
-        },
-        {
-          "titulo": "Relay Frames Large U.S. Patient Pools and Pfizer Supply Deal Around Phase 3 Plan for Zovegalisib Triplet - Briefs Finance",
-          "fuente": "Briefs Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFg1NDVqODBMeElJWm5xNkNJZFBlQVFTV1lvMllWSE9kVVRxV2J6MXdPeWZiaDd5RjNXQ016aE53ZnlweFpZVVZ1TnNEbms5cmU2V1ZSTkltcjVYUnBnODd3eGlSdlc2RW0yQi1GWVVsdko2bkQzVy14SExJYlNwbzhnVDZwVkI4SERuSnZuOTg?oc=5",
-          "fecha": "2026-12-07 21:36"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -194,10 +244,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "RevIMPACT 2026 Celebrates Progress and Patient-Centered Innovation - Revolution Medicines - Oncodaily",
-          "fuente": "Oncodaily",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpeVhUbDhRcDV1QnFKMkdJN1JWM2Q3bEZoRGROWmh0OTFWelVqWEotTFVVTnpqaHlZWHdqeGxBajhmMHhQN1YyWWRWWlZwTjhSZDZ2TC1WWkd3MFBRY3d6RVU0eDk5a0oxTFE?oc=5",
-          "fecha": "2026-12-08 15:12"
+          "titulo": "Why Is Revolution Medicines Stock Going Up?",
+          "fuente": "Trefis",
+          "url": "https://www.trefis.com/stock/rvmd/articles/633724/why-is-revolution-medicines-stock-going-up/2026-12-10",
+          "fecha": "2026-12-10 10:43"
+        },
+        {
+          "titulo": "Revolution Medicines Requests Joint Nordic Assessment for Rasonque - NAVLIN DAILY",
+          "fuente": "NAVLIN DAILY",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWpkb3cyZERTQm9SV2VuSzZoakpBc3BBeEl0aXZaQlZxaHF3Wm40b2RvNWNrSnI0Um0xUlZuczlnNlFvNlh5YzMzRTlLX0FqekZONE55NFIweHJRaGpEV3VSdGN3VXFPN3NFQjc5M2M1V05PMTBYYzhhQnk5a2FtcG9CRzNSWWROOF9GYlNsVERhb2NqTGFUSExXYmE4TTg0emp2ektzOXFvYUhr?oc=5",
+          "fecha": "2026-12-10 03:33"
         }
       ],
       "grupo": "biotecnologia"
@@ -211,7 +267,7 @@
           "titulo": "RHYTHM PHARMACEUTICALS INC (RYTM.MX) Q2 FY2026 earnings call transcript - Yahoo Finance",
           "fuente": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1dIQUtCUFl3aEs2UE1rdzB6QnNEWkJpRE1ZZHNPZHFJc2EtX0p4ZVRwYzZzeE5QQmtsRHZ3M2lmcks5elJ0ZzFqMzlxNS1YOTVqS3Bvd01WZVZEQTQ5b180Qnpnc1pRdWNWT3JudWdvbkJEclJrM3dzeFgzRjhpYjNvQUh0UXlxU2UwUzdNNFJnZkdx?oc=5",
-          "fecha": "2026-12-09 00:48"
+          "fecha": "2026-12-09 11:22"
         }
       ],
       "grupo": "biotecnologia"
@@ -245,15 +301,8 @@
     {
       "clave": "WVE",
       "nombre": "Wave Life Sciences",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Wave Life Sciences stock loses GSK partner for AATD program - ad-hoc-news.de",
-          "fuente": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVpJaU5PUzJ1d2hZd1VydUswTGdBQ1c0dFZJdW5sUFpRcTAxYkFWUWdRVWI5dFJGSzNRM2E1Y1lvRDlVRUo5ZWIzWVVMWEZRX2xnUjNCOEtfVEswMjBUUGlmVVU1bHUwOTNUQ1ZMNG0xWjYxU1pPblRCSnlBQjBqczZTdmhweFcwZm5sV1VqSGtQMktDcWJvdThiS0dJd3doVWZOYjF5WWlJQy02SDdRYzN0S1AyYmlVV2dUZUdzVQ?oc=5",
-          "fecha": "2026-12-08 07:35"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     }
   ]
