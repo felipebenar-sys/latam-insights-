@@ -851,6 +851,22 @@
     {
       "termino": "Pago por hitos",
       "definicion": "Dinero que una compañía recibe de un socio solo cuando se cumple una meta acordada, como la aprobación de un medicamento o un nivel de ventas. Si la meta no se cumple, el pago no llega. Para quien invierte, importa porque son ingresos posibles, no garantizados."
+    },
+    {
+      "termino": "Comparación indirecta ajustada (MAIC)",
+      "definicion": "Método estadístico para comparar dos tratamientos que nunca se probaron juntos en el mismo estudio. Se toman los pacientes de un estudio y se les da más o menos peso para que se parezcan a los del otro. Sirve para generar hipótesis, pero no reemplaza un estudio que compare los dos tratamientos directamente, por eso sus resultados se toman con cautela."
+    },
+    {
+      "termino": "Simposio de Cáncer de Mama de San Antonio (SABCS)",
+      "definicion": "Congreso médico que se hace cada diciembre en San Antonio (Texas) y es uno de los más importantes del mundo sobre cáncer de mama. Allí las compañías y los investigadores presentan resultados de estudios. Para quien invierte, es una fecha en la que suelen salir datos nuevos de medicamentos contra este cáncer."
+    },
+    {
+      "termino": "Nevo epidérmico",
+      "definicion": "Lesión de la piel que aparece al nacer o en la niñez, causada por un cambio genético en parte de las células de la piel. Suele verse como una mancha gruesa o abultada que puede crecer con la edad y causar picazón, grietas o sangrado. Hoy se trata sobre todo con cirugía o láser."
+    },
+    {
+      "termino": "Estomatitis",
+      "definicion": "Inflamación de la boca, con llagas o dolor, que aparece como efecto secundario de algunos medicamentos contra el cáncer. Importa porque, si es fuerte, puede obligar a bajar la dosis o suspender el tratamiento."
     }
   ]
 }

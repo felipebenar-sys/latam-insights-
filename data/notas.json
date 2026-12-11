@@ -1,27 +1,76 @@
 {
-  "actualizado": "9 dic 2026, 7:12 a. m. (hora Bogotá)",
+  "actualizado": "11 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-09-01",
-      "fecha": "2026-12-09",
+      "id": "2026-12-11-01",
+      "fecha": "2026-12-11",
       "categoria": "biotecnologia",
       "formato": "hechos",
-      "empresa": "CYTK",
-      "fecha_noticia": "2026-12-08",
-      "titulo": "Cytokinetics cede a Medison la venta de Myqorzo en unos 50 países y recibe US$100 millones por adelantado",
-      "resumen": "Cytokinetics firmó un acuerdo con la empresa suiza Medison Pharma Trading para que esta distribuya y venda Myqorzo (aficamten), su medicamento para el corazón, en unos 50 países. Medison le paga US$100 millones al inicio, que no se devuelven.",
-      "contexto": "Myqorzo trata a adultos con miocardiopatía hipertrófica obstructiva, una enfermedad en la que el músculo del corazón se engrosa. El acuerdo se firmó el 2 de diciembre y la compañía lo reportó a la SEC el 8 de diciembre. Cubre países de Europa, Medio Oriente, Israel, América Latina, Canadá, Australia, Nueva Zelanda y Corea del Sur. Quedan por fuera Estados Unidos, Japón, China, Alemania, Francia, Italia, España y el Reino Unido.",
-      "que_significa": "Además del pago inicial, Cytokinetics puede recibir hasta US$100 millones si la FDA y la agencia europea aprueban Myqorzo para la forma no obstructiva de la enfermedad, y hasta US$385 millones según lo que se venda cada año en esos países. También recibirá regalías de alrededor del 30 % de las ventas netas allí. Cytokinetics sigue fabricando el medicamento y Medison debe comprárselo solo a ella. Medison paga los costos de venderlo, y Cytokinetics conserva el desarrollo clínico en todo el mundo y la venta fuera de esos países. El acuerdo dura hasta el 31 de diciembre de 2039 y se renueva solo por periodos de tres años.",
-      "mirar": "El texto completo del acuerdo se publicará como anexo del informe anual 10-K de 2026.",
+      "empresa": "CELC",
+      "fecha_noticia": "2026-12-10",
+      "titulo": "Celcuity compara en San Antonio su combinación con gedatolisib frente a otros tratamientos para cáncer de mama",
+      "resumen": "Celcuity presentó en el Simposio de Cáncer de Mama de San Antonio un análisis que compara de forma indirecta su combinación de tres medicamentos con gedatolisib frente a giredestrant más everolimus, de otra compañía. En ese análisis, el riesgo de que la enfermedad avanzara o de morir fue cerca de 27 % menor con la combinación de Celcuity.",
+      "contexto": "La combinación usa gedatolisib junto con palbociclib y fulvestrant en pacientes con cáncer de mama HR+/HER2- avanzado. Los datos de Celcuity salen del estudio de fase 3 VIKTORIA-1 (242 pacientes, con y sin mutación PIK3CA) y los del otro tratamiento, del estudio evERA (183 pacientes). Los dos tratamientos nunca se probaron juntos en un mismo estudio, así que se usó una comparación indirecta ajustada por cinco características de los pacientes. Celcuity también mostró un segundo análisis, que reúne cinco estudios, para pacientes con mutación PIK3CA que ya habían recibido un inhibidor de CDK4/6.",
+      "que_significa": "En la comparación con giredestrant más everolimus, la combinación de Celcuity tuvo una razón de riesgo de 0,729 para la supervivencia libre de progresión y unas dos veces más probabilidad de que el tumor se encogiera. En el segundo análisis, la supervivencia libre de progresión con la combinación fue más larga que con imlunestrant más abemaciclib y que con capivasertib más fulvestrant (razón de riesgo de 0,53 en ambos casos). La propia compañía aclara que estos análisis solo generan hipótesis y no prueban que su tratamiento sea mejor ni más seguro, porque no comparan los medicamentos cara a cara.",
+      "mirar": "La FDA tiene como fecha límite el 25 de junio de 2027 para decidir si aprueba gedatolisib también para pacientes con mutación PIK3CA.",
       "terminos": [
-        "Miocardiopatía hipertrófica",
-        "Pago por hitos",
-        "Regalías",
-        "FDA",
-        "Formulario 8-K"
+        "Simposio de Cáncer de Mama de San Antonio (SABCS)",
+        "Comparación indirecta ajustada (MAIC)",
+        "Cáncer de mama HR+/HER2-",
+        "Mutación PIK3CA",
+        "Supervivencia libre de progresión (PFS)",
+        "Inhibidor de CDK4/6",
+        "Fase 3"
       ],
-      "fuente": "Cytokinetics (Formulario 8-K ante la SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm"
+      "fuente": "Celcuity (comunicado en GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419043/0/en/celcuity-announces-presentation-of-results-of-a-matching-adjusted-indirect-comparison-of-gedatolisib-regimens-versus-giredestrant-plus-everolimus-in-hr-her2-advanced-breast-cancer-.html"
+    },
+    {
+      "id": "2026-12-11-02",
+      "fecha": "2026-12-11",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "CELC",
+      "fecha_noticia": "2026-12-10",
+      "titulo": "Celcuity muestra más datos de seguridad de gedatolisib en pacientes con mutación PIK3CA",
+      "resumen": "Celcuity presentó en el Simposio de Cáncer de Mama de San Antonio un análisis ampliado de los efectos secundarios de gedatolisib en el grupo de pacientes con mutación PIK3CA del estudio de fase 3 VIKTORIA-1. Solo el 5,2 % de quienes recibieron la combinación de tres medicamentos y el 3,8 % de quienes recibieron la de dos dejaron el tratamiento por efectos secundarios.",
+      "contexto": "En este grupo participaron 362 pacientes con cáncer de mama HR+/HER2- avanzado y mutación PIK3CA, repartidos entre la combinación de tres medicamentos con gedatolisib, alpelisib más fulvestrant, y la combinación de dos medicamentos con gedatolisib. Gedatolisib, con el nombre comercial Revtorpyk, ya fue aprobado por la FDA el 14 de julio de 2026 para pacientes sin mutación PIK3CA. Para los pacientes con la mutación, la FDA está revisando una solicitud suplementaria.",
+      "que_significa": "La compañía reporta que la llaga en la boca (estomatitis) apareció sobre todo en las dos primeras semanas y que el 99 % de los casos de grado 3 bajaron de nivel, con una mediana de 8 a 9 días. Todos los casos de sarpullido de grado 3 mejoraron, con una mediana de 9 a 14 días. Los problemas digestivos, como diarrea, náuseas y vómito, fueron casi todos leves o moderados (grado 1 o 2). Según la compañía, la tasa de abandono por efectos secundarios fue menor que en el grupo sin mutación y los datos son consistentes con los análisis anteriores.",
+      "mirar": "La FDA tiene como fecha límite el 25 de junio de 2027 para decidir sobre la solicitud para pacientes con mutación PIK3CA.",
+      "terminos": [
+        "Simposio de Cáncer de Mama de San Antonio (SABCS)",
+        "Estomatitis",
+        "Mutación PIK3CA",
+        "Cáncer de mama HR+/HER2-",
+        "Fase 3",
+        "Solicitud suplementaria (sNDA)",
+        "Fecha PDUFA"
+      ],
+      "fuente": "Celcuity (comunicado en GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-additional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san-antonio-breast-cancer-symposium.html"
+    },
+    {
+      "id": "2026-12-11-03",
+      "fecha": "2026-12-11",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "PVLA",
+      "fecha_noticia": "2026-12-10",
+      "titulo": "Palvella llevará su gel de rapamicina a una nueva enfermedad de la piel: los nevos epidérmicos",
+      "resumen": "Palvella Therapeutics anunció que desarrollará QTORIN rapamicina, su gel para la piel, para tratar nevos epidérmicos causados por una sobreactivación de la vía mTOR. Planea iniciar un estudio de fase 2 a mediados de 2027.",
+      "contexto": "Los nevos epidérmicos son lesiones de la piel que aparecen al nacer o en la niñez, se engrosan y se extienden con la edad, y pueden causar picazón, grietas y sangrado. Según la compañía, afectan a más de 30.000 personas en Estados Unidos y no hay tratamientos aprobados por la FDA; hoy se usan cirugía y láser. En una parte de los pacientes, la causa es un cambio genético que activa de más la vía PI3K/mTOR, que es justo la que bloquea la rapamicina.",
+      "que_significa": "Con esto, la compañía dice que su plataforma QTORIN ya suma seis programas en desarrollo. Palvella planea usar la vía 505(b)(2) y presentar una solicitud suplementaria para esta enfermedad, pero eso depende de que la FDA apruebe antes QTORIN rapamicina para otra enfermedad. El gel todavía no está aprobado para ningún uso.",
+      "mirar": "El inicio del estudio de fase 2 en nevos epidérmicos, previsto para mediados de 2027.",
+      "terminos": [
+        "Nevo epidérmico",
+        "Vía PI3K/AKT/mTOR",
+        "Fase 2",
+        "Vía 505(b)(2)",
+        "Solicitud suplementaria (sNDA)",
+        "FDA"
+      ],
+      "fuente": "Palvella Therapeutics (comunicado vía BioSpace)",
+      "url": "https://www.biospace.com/press-releases/palvella-therapeutics-expands-development-of-qtorin-rapamycin-into-mtor-driven-epidermal-nevi"
     }
   ]
 }
