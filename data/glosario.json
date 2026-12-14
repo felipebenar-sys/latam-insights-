@@ -867,6 +867,26 @@
     {
       "termino": "Estomatitis",
       "definicion": "Inflamación de la boca, con llagas o dolor, que aparece como efecto secundario de algunos medicamentos contra el cáncer. Importa porque, si es fuerte, puede obligar a bajar la dosis o suspender el tratamiento."
+    },
+    {
+      "termino": "Congreso ASH",
+      "definicion": "Es la reunión anual de la Sociedad Estadounidense de Hematología (ASH), el principal congreso del mundo sobre cánceres de la sangre y otras enfermedades de la sangre. Allí las compañías presentan resultados de sus estudios ante médicos e investigadores. Para quien invierte, los datos que se muestran en este congreso suelen ser seguidos de cerca porque pueden cambiar las expectativas sobre un medicamento."
+    },
+    {
+      "termino": "Leucemia linfoblástica aguda Ph+ (LLA Ph+)",
+      "definicion": "Es un cáncer de la sangre que avanza rápido y afecta a los glóbulos blancos inmaduros. 'Ph+' significa que las células tienen el cromosoma Filadelfia, un cambio genético que crea una proteína anormal llamada BCR-ABL. Existen medicamentos que bloquean esa proteína, por eso este tipo de leucemia se trata distinto a otras."
+    },
+    {
+      "termino": "Enfermedad mínima residual (EMR)",
+      "definicion": "Es la pequeña cantidad de células de cáncer que puede quedar en el cuerpo después del tratamiento, tan pequeña que no se ve con las pruebas normales. Se mide con pruebas muy sensibles. Que un paciente sea 'EMR negativo' significa que esas pruebas no encontraron células de cáncer, algo que los médicos usan como señal de una respuesta profunda al tratamiento."
+    },
+    {
+      "termino": "Remisión completa",
+      "definicion": "Es cuando, después de un tratamiento, las pruebas ya no muestran señales visibles del cáncer. No siempre significa curación, porque el cáncer puede volver. En los estudios clínicos, el porcentaje de pacientes con remisión completa es una de las medidas más usadas para ver si un medicamento funciona."
+    },
+    {
+      "termino": "Linfoma de células T",
+      "definicion": "Es un grupo de cánceres que nacen en los linfocitos T, unas células del sistema de defensa del cuerpo. Son menos comunes que los linfomas de células B y hay pocos tratamientos para los pacientes cuya enfermedad vuelve o no responde. Por eso los nuevos medicamentos para este cáncer reciben atención."
     }
   ]
 }
