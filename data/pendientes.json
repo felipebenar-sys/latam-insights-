@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-11",
-  "generado": "2026-12-11 23:08",
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15 03:34",
   "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
@@ -17,10 +17,52 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Ascentage Pharma Group Int. R (36X.F) H2 FY2025 earnings call transcript - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1otUmlaVHFPX2h6RlcxNnhvQmVRdy1lRkhZT2FZS21PME9jUl85NXkwS0M2aFJfVHdPR0lzcGZnS0lJZFFwVVJucXg4enp1RkpfdC02Sm1pZU5vNEZEVW5BR0FKV0lNaE1Wd1ZGcHlEOS1uRXhMeFF4STdmQXpreWtWRGdMVlJ1cHVhUTFjbw?oc=5",
-          "fecha": "2026-12-10 13:13"
+          "titulo": "Ascentage Pharma reports 100% remission in pediatric leukemia study - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5",
+          "fecha": "2026-12-15 03:15"
+        },
+        {
+          "titulo": "Ascentage Pharma reports AML response rates of 30% and 33.3% - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkdyYWFScTQ4V0h1OTVPbEZ0RllPOXhmWXlncV9YdlNDOHFDMlFfZHN1Q3ZDZF9RMXdOTV8zdkRUMFYwRTg0M2c4N09FV2sxSV81ekJGS2N1Y3NjUGdGUUgwRVIwMWNRWG9TZUNYLVdrVzFYaXpQa1Y3T0tDQ2xTeWZWUm1WcVpScXFsWEc2UFoxOUFFTHhFNGpNYw?oc=5",
+          "fecha": "2026-12-15 03:10"
+        },
+        {
+          "titulo": "Ascentage reports 100% combined remission rates... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmdjRXB1TkgtSEJMZ0dxWUlHbWhZelNtZXVBVDlKdW5OVTF5MFlVU2xBTGJNUzNDUlVQaVJwX2RGbWNydjNHWU9GbjBLWjVfcE5IRjRGUjBYa0N4QlV5ZUlUc2xxbGZXQjc1UFZIVHhYTEJGS1pvZjE1RnNjUDVPcE91UzhkamRqTnp3Qm14Zw?oc=5",
+          "fecha": "2026-12-14 18:44"
+        },
+        {
+          "titulo": "ASH2026 | Ascentage Pharma Reports Positive Results of - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNUVJENUdXVUF5Z1hhdF9HZERlZFg1czBHQ0hfY1RRWWxvV3YwYmdCd1M4X0sxcGd2UlNmZXdHbEpGZ3lEUGxfU3o5bG5ueC1xaW8wZjVXYnpOX1FLS3UxRGp5SmZyN3Z2X2toUlQzSGczN0ZGblJsZE1seUtoQmtsWHE0dWdiMzh0TnJVVExDcEJ3c1llLVRoRXVocFlka1pISDhZcjBXRUtPYXRVcGF2Sjc5bXRRVEl2aFlXYlRaTjhISFlNdEdSX1FaeWFUQ08tMkdnTDBTcllDVU1ZRnA5SHM0UWljUm9tZmcyWjF0X3FKaXRfRVNoMTE3RkVWbjZzclRQdDlabW5mbVNub2NQVDg1YUhucGoweE5CVWc0cGtaZEtYLTZQOVp3?oc=5",
+          "fecha": "2026-12-14 18:30"
+        },
+        {
+          "titulo": "ASH2026 | Ascentage Pharma’s Olverembatinib-Based Regimen - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQLUIxcDV1MDV2X0QxdS1xYy1rbkEydTFmVF9IRWJFb2NaVDIxZTFSNS1wRzBFbE5aMGs5T0t1ZU9Kd0I3WW9tOVlDZi1FeWNwMk0xcFFZV25ZUVdEVkpoTkY5WTFSa0FfQ2VnYy1iMnNiSGdsd1VsRXVYeEw4amc5RFh3NFNja1lFNHY4YWQ5NEk5enM1RnNfTTh6R1FaTHBIN3I2UmlnZUtiV1hReTRsZzYybV9KbHZ6REFMY3RQQjFDVF9uSFRwdUliZUoxNHJYLTVmS1hFMEhraE5EUDFkdE9PdlJndE9MZGJfZkUyM1AxcUUwaFR3RzFUTXFRSDZLN1RiRXFXdmNYTks1SE5oSFVvVXJmTkk1Y2tHQXZnakxNaDBUc0M3R3lB?oc=5",
+          "fecha": "2026-12-14 18:30"
+        },
+        {
+          "titulo": "Ascentage Pharma reports 62.5% APG-5918 response rate - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaTVldC1adExVcktfMUlSTVE4SGxBVGVXeG5wMmY2M01sQm9VSzVxcHhuTlNKTTFkRGZaOWJka1BUbnlybDNjN3lodlhpdjhGdHZfVDhjNFIyUWFfc0FiZTBVYmFGelJyMkNobmxJOTRFdFdscU92WFpEdmRHS1BoVnpIS3VOUWxxNzVSRllFNXpFM2hNZjJ1ZHEwZ09wQQ?oc=5",
+          "fecha": "2026-12-14 08:01"
+        },
+        {
+          "titulo": "Ascentage reported higher remission and MRD-neg... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rOENUT0dpcEtyamZlRHFBZWFiR0x6Z3hicFhpd2hLYUtMdzlQekJPNVFoVTRUQm9WYTRMZ19NYVpTbW5lMGs2UHZHSzg5RGpZU3hwYWhpZ2pLdlA5ZG1icXBFTFAtbHlPOUdGaWxLb2lPTWNudUE4SkZWYmE?oc=5",
+          "fecha": "2026-12-13 20:57"
+        },
+        {
+          "titulo": "ASH 2026 | Ascentage Pharma Presents Early Potential for - GlobeNewswire",
+          "fuente": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxORkxsMjdvWlFqUm56WklVcXBZVkJHS19UTndaS01Ud2hzYS1McVhtRDdYM3JIbmhKNC1QMGZZN01JOE1uRjJ1RTE5YnFwMkw3cFg4dUVZczZ5Y0lzU0tlVGlKNXlubXJTWXltbGw3YjFkYzNSMjZZMFItT1Q3TE10V3JJMkoyX284SEh6aVdrTGlIdlhaSng2VFFWM1dGUW5Hcm92TUx6aXN4ZUFrSE9Dc3k4b3dERVUyc25yM0JqWnppVjZjUVo4U3Jvc09iMXE5eHI0bE5HREcxNVROTHo4MERzd08zM0R3TUQzTEhGYW42MzBuTkJlQTVoMG1neklCVmtTeG1xWHFGMmgyRktIT212bWdsanVZeTNkbGVlSmFDSm1kekd2N1pqMmlCNFVkOUtmQUJ3Y3AxUQ?oc=5",
+          "fecha": "2026-12-13 20:40"
         }
       ],
       "grupo": "biotecnologia"
@@ -28,51 +70,8 @@
     {
       "clave": "CELC",
       "nombre": "Celcuity",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Celcuity reports extended safety results for REVTORPYK - grafa.com",
-          "fuente": "grafa.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGxEMU8xMGhaSjZrQVJOemQ1OWVjUWRhV1ZZQnB0WGtnQXJDY09oRzI2SkN2NG1EVkZmUF85cnExRVE2dGlvbExWRVB1VVlNTEVLbDVnWllCT2lkYnFQUUc2SHFEQTJqMG1wd3dwcVRiQ0NhOHJ4R1hGeXBaQ2RZcUVBbVc5ODFKWUZGTDIzLVhhM2tkSGlDcHJBSQ?oc=5",
-          "fecha": "2026-12-11 08:56"
-        },
-        {
-          "titulo": "Celcuity reports that extended VIKTORIA-1 safet... - Pluang",
-          "fuente": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUU9sUkpONjB6VU1MYjRhS1RWMVpVSElNN1pjOHdSejY1WXlZOTMteVUzOEtVbEVuaWVra0xSY1BuYWV6TXU2a0FoUTc2OVVIbUcyMF9kQktBbjVwajRsS2dySzVwT2lHMzlFZURQdFMzZDVLeE1yRFI1YW1GcFctWk41VHlSMXR2bGZ4WThDYjB3TWQ4U2c?oc=5",
-          "fecha": "2026-12-10 18:13"
-        },
-        {
-          "titulo": "Celcuity presents gedatolisib safety data at breast cancer symposium By Investing.com - Investing.com UK",
-          "fuente": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck14bHVlV2lQWFRkTGNzTDYzUi1memlLSkxQaGN4dVVoUjl2WTE0R3JiMF9xQWtzQUdyenl2QXB4Ukljd2FqRWFBM1dRMVVDeUdjRzd5RnlLNmJJNFRKVzJoOWtoODVqWVZsMTljTDZLWnNlTGg4WjVybjNWWWhySXdQX1NBSVhsbkhLbmpLY1l6eklZcW1ZMkM1LWdoT1dYUWxzTGpjaGtfMlNRRkczWEN4LVptVDJ0RGxUc2J4SERVYjNxX3U0bQ?oc=5",
-          "fecha": "2026-12-10 18:06"
-        },
-        {
-          "titulo": "Celcuity Presents Additional Safety Analysis from the Phase - GlobeNewswire",
-          "fuente": "GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMW5KNHdjZnZhNTFfRGdiTl9iVHFiNmFadzIteXVTNGxRNjU5MFQtNE04blg3THpXNlViQkFPdHVLWWZLOHJZeHA3dVBoX0gzaE9vZm9qRTNRUld3SmZyMXRIOHA4R3o5TkVONG5pV3lMX1VtdUtib3ptOXJ6a3BuckkxM3dpWFdKQ3JDYnBzbHBRemozOGF1eXYwdFZ2QVlybTVPbEhJX1NTN0Z3ZEFXcHU3ZzRSd1IxVGJnTG05S2pIeWtUWThuSF9Tb3FmZ1FGY2dsT2tBaU0wWFBWb3V2MXNoa2V3T290b2VBWF9KeEdSMDJiWFhoVTYwNUFNTEZMQWhtMGp1Mnh6Zm1sYWVjNGlFYTRkZEEwdFMxOE1yY0V4QmlC?oc=5",
-          "fecha": "2026-12-10 18:00"
-        },
-        {
-          "titulo": "Celcuity Presents Gedatolisib Triplet Comparison Data at 2026 San Antonio Breast Cancer Symposium - Wisevoter",
-          "fuente": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFhUN1VrdGZITm9UTEVpaTBMS0RyZ2N6S1luS0tpMUF6SlJlVlk3V3BVZm03eUpsTUFLNFktbngwRlZ1X3U2a180SnVteVhxR2xCVVpwYmZXOGJUQ2c2aGZCYVRjbEQyVmhpV2pld1U1QjhiNmpCWThkVHRyV2lYalJPNl9DU0VGLWdST0ZPQXRWQ3ZYVnEw?oc=5",
-          "fecha": "2026-12-10 09:00"
-        },
-        {
-          "titulo": "Celcuity presents gedatolisib comparison data at breast cancer symposium - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGFpeU96akdZWHM0WGJsZ3BRbDlwXy1WWXFNUXdZanhLU3VtcmZGOWN3VldkNW1SZ0cyaVpHRDJEdVNMakhoYUFBdGNnNUFGQXNEeXM0cUQtSkNyQUtkNzBjR09Tc0tYbE1DRG5lUVRpUGdMTGJOZXVUR0dzaWs4clRwOHJXdFRZaXBBWmYydWk0QVhYQ3pGc0JHTlo4YWhwZFptZmhNd3RURThQelM2c1RtVGY1aUhuaGs3TXdyUzI5MU9XMjVxaQ?oc=5",
-          "fecha": "2026-12-10 08:45"
-        },
-        {
-          "titulo": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - The Manila Times",
-          "fuente": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNa19zNFFfUGU2X2dFenlCV0pDR0dGVUVCX3FyeTZpMEpsZ0xQREhDOW9jTEd5aDI5cDZNZGxockZrdVNJOHVYVkFqVjQ5X1BuSFppSUkxeUEtOHNXYmVaUTR2WHdLWi1Rb1E3OVpYaEJpQV9uUnl4QjZRMWlGdVNtSmNWbF80YXhEalM5QkI3X3Z6Y2V1aTZoSmFReTlUVFdmTkZ3YkRUY0t6STh6YWN3VzlFNkxrYWUwbE1qSE9rQnVJM0trUmg4TXB4dXNTYkl0TnQxMUtfdWpNVUx5X3Y1QXpGbnRFV1BZdHlWNDF2TGVMRnhMTEdNYkh6aEJWajhyUnh2a1cwbEFpS084QmZxY0ZlTkRJNGZLaXFZZUIxZDJsVWNGbTREY21ZRWNPVjV1c2dKem9SeWwyT0ZFazUtT09JTXBQY3AxMVh0YTdiU0JxTnMwdXAxU3c5dTV5b09vb3B3NFkzalZIWE5JcUZxUkszY2VQRFVxT25jNWhzUkRkdGlIR0E1SXRnTkxJRExORldwOE9EeTVpQmJtQzVpMmtVOENzcGxSbmhqN9IBsgNBVV95cUxQT3VyNWpBM0hTSlhSSnVROThhTTh6dldrOExaU096Nkc0NkVLVUZiTC12bEdpS29MaGRSMmxEVXBwTHJvSmJpUUc2MVo0eVB6eTlkYXF4UFU2TGNlSno4d1NHOWdCMkJUOWIyVGJlMWFwRDc4b19LV1ZINDJhTll4Q1ZnVzJGX1o1b1Z3QXExX21xWTBkVldJZjdMbXVZWDctSEppMDBlWDhpUElNZEpOYTNtVDhEZDBVcmFoSGtCeWY5QU42LW1sSUl5aGZlQ2JBbDNqR3htWWRkSm41N1FGZGYwNFBYenl5TFZRSDZqcTI1b0pFSzdYVVhZOHVnU3hqTHFsYWFSU2NDalBGekNxQ3dMd0VZSUg2ck81NVREVWlfNmFsTVBjWUdwYUxScVFEekY3cGp0NGZXVHU5UzBkU1p1bXY4bnJOOVJIODhLQzNRbXJ3OHI1WFF3dnJBclJuZGQybmd0MU1wWnpEWXA1THVmY2lYekY0TkpKUTVBNmtYcTFTNGxFbXQ5aDdTTXQ3RlljMHNDV3dxZFlQUUVoMnIweEwtT1pVdkhUSDM0SHh5UQ?oc=5",
-          "fecha": "2026-12-10 08:07"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -81,22 +80,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Cytokinetics stock hits 52-week low at 50.24 USD By Investing.com - Investing.com India",
-          "fuente": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXhpZVlnOEVVa2pPTlFMY19GamdkS3JiZ2ZEQWR6MTAwMU9Tc01ieG9BaXd5NzFwSzlDLVhSbHVBVm5XbV84bnZfekkzNFdFQnBNNEN3WEozQUd6NFpaOHJOb20tNk9yYnNzXzlZV2s2UjFWOTg5a2ExbzNOWVItcjJaclRjSXZLQ2ljV25DaFR4Nk96a3VKVWtEZ2N2V0JHS3FNeTM4Y25vdlE?oc=5",
-          "fecha": "2026-12-11 11:03"
-        },
-        {
-          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal - Yahoo Finance",
+          "titulo": "What Cytokinetics (CYTK)'s MYQORZO Commercialization Deal Means For Shareholders - Yahoo Finance",
           "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHRMS3ZpczV3UG5rRnZMNEdZWktSVUs1MVd4ek01WlRndlpDUmEydjlDeU9BaFJrVnBBSmwtZTdELU9Sb09ZNzRoUTBpOVpBRDlwZ3dYVTJieTI5UnJhX0owRzFoWWNFMnpRa0hyQVgya3hYeDk5eUF2OUlpckE1ekJnYkhTSGdKVExkYnhpMjE4QU91OTZnZGx6RmQ3bG8yLWlUbWhzTVJBdw?oc=5",
-          "fecha": "2026-12-10 08:52"
-        },
-        {
-          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
-          "fuente": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-          "fecha": "2026-12-10 08:52"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT243OXN5aXpoUk1mQUNLZUs4WTZKbVBUMDIwOEN0djRQakxmXzBOeHFwUHpYTUZzSUhiTk0waHRTdXFScW1QOWFIalg5ZUpoaEZYTUowR0xVVU02OWtqUmx3TU5KOFhEU2NLajFKeEhSUVUycjQ1dFdPUy1jbVhIRU1PQ1QxU3U2UExHbTlDTTB0czh3UnR0T3dmc0FpSV9CQVY1bUphS0x2TzU3aUE?oc=5",
+          "fecha": "2026-12-14 19:13"
         }
       ],
       "grupo": "biotecnologia"
@@ -107,10 +94,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Why (EWTX) Price Action Is Critical for Tactical Trading - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW9DQk9PZFVSbWxPeW12VGVlc0hXWWlFQ0FVQkRGR3NQbU9UZ193c09OMm43SnlURVdoV1pSa2psVHVvN3ZWa0VISTd3TnZuYnVvQmVnQlplY3lnMDFPYWVHX2lscS1LU19fTlBPNVA1M3BZTWlIMGI4b1RuUE5sbGp5S2JPVk9qcHFZWlNnb3dvZG1NeDU0N0pYVVdEaF9hcGY4UElIZU4ybkxaNHNjcFlXcEFiQXBuNmV5Mk5VYy1VS1FwZ0EwOXAyR01ZUQ?oc=5",
-          "fecha": "2026-12-10 14:48"
+          "titulo": "Edris Badreddin Gifts 4,400 Edgewise Shares to Donor-Advised Fund - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3RaWGRnOHlMdkJGVWg5ZlhYV28xWmFSYmVZTEJhTkMyeS1MWV9NcmpBNGlQYnVTMk9uQ21zVWhKN3M5WXFWUmtGRHQ5VGIxMllGSF9GeHBPN3BJUjdrSkxwX0V3d0FJRGQzM1RjNzkxRFRVNU1hNndsSzdWcFlLTkVpSlhGVkdRbFpRekZPS21WaUxVakp1TldMVUR3U1F6VGFsYXhB?oc=5",
+          "fecha": "2026-12-14 18:59"
+        },
+        {
+          "titulo": "Edgewise Therapeutics: Badreddin’s Trust Gifts 4,400 Shares - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYXhwbkF6LS12SmJqdzlqd29aSUoxN3VxYTVXM19Gekp4d1pwOW5FUk5jblVyUENHS0hMNlUyak5CbXotUEU4c1duOVUwc2xvekNHOW1BeTJmcXU4U0xzVktIbmlZWHM0cks4MkNueDRkV295cTYxcTBXamc2XzdORjFVeFhTTDdSUnVJRTB6VzI4a3EycXdocHZYYXAtLWpxMDB2ek11ZWcxcWctT2dUcEc2XzlLOWFYN1ZF?oc=5",
+          "fecha": "2026-12-14 18:55"
         }
       ],
       "grupo": "biotecnologia"
@@ -125,21 +118,8 @@
     {
       "clave": "IDYA",
       "nombre": "IDEAYA Biosciences",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Avoiding Lag: Real-Time Signals in (IDYA) Movement - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1M4cGxPbFE1RzZLcTJoOEF5dks0SVkwTzNiV1JnSGJzdzJCN1dic2Y0OFRUVDFjS2szNEZIcUFodUg5dnlvRFp6SlhQb1FiTUF5Y0ZIQVpzR2tQM3g3SjBFYnFDMUFWMTBhaWFkRjJIeE9FSWZoemxNZ0VpWktNSW1WdDVnR0xubm9Wd19uWjNvOFFkZWxTWS1iQkZDcHYxZVZLcDJvMnR4Yy1Od19YU28tTXBxNTQteTZKWVd1SkJkM1RGb184?oc=5",
-          "fecha": "2026-12-11 09:28"
-        },
-        {
-          "titulo": "FDA grants priority review to IDEAYA's darovasertib NDA in uveal melanoma - Glance by Eyes On Eyecare",
-          "fuente": "Glance by Eyes On Eyecare",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFJ6YWdSbHRtR3ZlSTlmRmVwWmlqRFNPNU4xT09uQ3FSOE9iUC1yZHRpX3E4ekl6bmlaenRjaTZjQlBqRTg4RXZ0ckVMMlZTY2JHVG1IbktpRnk2bnFET0ZtTEtkTFdFS2RZd1JPbHQ3RTQ1aWNlNDZRLW83OGNQTy1WbVpaaUtPdU1JZXBCNmt0a2VURVFmX014cy0tWHRhWl81aFgxQjYwMlZRYzNsTTkySkE5OFoxVlN6VW44d192cUtj?oc=5",
-          "fecha": "2026-12-10 07:19"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -148,16 +128,22 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5",
-          "fecha": "2026-12-11 11:14"
+          "titulo": "Why Did Immunome Drop 10.09% to 14.76 on Monday After Its First Lymphoma Data, and What Does It Mean for Immunome (NASDAQ:IMNM)? - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakw4N2w3eWMycDR0WHR4X0RSNEJLX2FnZmNvMndpalRiMnNRR2NjZ2FGM0ljcUcwUmFNZXAzRld3dlBMdThmdkhwVVdJeXAwb2FaaFlSWEVlNTNHdjVneTdaSGdWbGxFaFdiRlVGTktTNGxhU3gwSE1rU0ZHTHdjSU5yX0I4NDl1VE5CNEhzWGprcnpzUlIyV19vWTZXVUl4Q1k2VEp4TElVaHNaeG8yblhaaGVLSE1OQ0FIcllGMnR0R3hzTVVoYktKYlVKa3RENTZUN0N0aENXaE03R0g2WWItMjNaWmw4dDN0bA?oc=5",
+          "fecha": "2026-12-14 14:30"
         },
         {
-          "titulo": "SELLAS Life Sciences Group, Immunome, Iovance Biotherapeutics, Corvus Pharmaceuticals, and Erasca shares skyrocket, what you need to know - StockStory",
-          "fuente": "StockStory",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQaklSWmI4NVRzaklQN0N5dFZfb3pQM1hlQmx4OXJPTEhWbzV2LTVsa1pocDR3VVRGUU1pOEczTGlMWUlCMVRweFhVS096MXFvMHlSRHdwOUpNd2x1QmtMRHVFNWZxamJXMHZWWm52V1NmOWRMRnRtMkQzRTVUcjM0ZWF5LVF5TzdpcnRobUhHTUpweVZxcGxqZ2x2QV83YkVvUEJoaW1VMVNBTkdvUkNsdnRGTTdVRzhmdEhtRG95eHg1Z0gtSGhpdHJKdmlyN2lsUnMyMUEyWjlOY0RpMXdhSHNrMm9KX3pRV3NBVzFDUTIzNWI5S19ncGxfRHVrM1doTUhtYnljeElNajhyRUV5VzB5NXpHdlY3aGJUSlNR?oc=5",
-          "fecha": "2026-12-10 00:36"
+          "titulo": "Immunome stock hits 52-week low at 15.41 USD By Investing.com - Investing.com Canada",
+          "fuente": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0R5YlM3c0lpaEVNYm95S3RDVk0tY2p1MlZ6ZFc4SXlDRllhZEhpNDFOVjJ0Qlhjd0FOYi0zQzNSMFltMnhNQjNJQTJuRF9HQmJzaGF3YmgzdHVEMHNlZUpsTktpalZKai01Y0lfY0dsVGc3QkozMDRoSlYtdjlKb041ZHE2Tkc1aHJiR21YeUtDcmhLTGhYR2ZNMkYzODVxMFhUUEdR?oc=5",
+          "fecha": "2026-12-14 11:12"
+        },
+        {
+          "titulo": "Immunome Presents Initial First-in-Human Clinical Data for IM-1021 in Advanced B-Cell Lymphomas at ASH 2026 - Business Wire",
+          "fuente": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVh2WXpGLTJXUE5hY1VLOGg3eUdXYndyWTJRNkRHUFZpZmFQQkFyRlNkaF9lQVdxU2k0QlJhd1JPYXZLV2d4R0NXWjJjcmplU0tscE44T2RRMmJkdENVeUZsMFBmZnVLZzNLMVM5T0dPVGN5TUlXY2dQdldYVHdwLTVJYjdrclUyb1hySFNPbmJxZmROME5tYV9wV1NOa29rcnEteDJ3dEJ4RlVjZWRYN0hRXzJrelU1Sl80UEdtR3AydUJrSG9HaTFXU0hnalo0d0loT3NPRnY2dTRGdExhRWxXaDNtY0VlWFpydENqUkplQnN0V2s0?oc=5",
+          "fecha": "2026-12-14 09:01"
         }
       ],
       "grupo": "biotecnologia"
@@ -172,46 +158,58 @@
     {
       "clave": "PVLA",
       "nombre": "Palvella Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Palvella stock keeps Strong Buy at Raymond James on pipeline expansion - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRlpxLW9weHpKaDdYMm9BQm1IVU4xLXZQNGplZHQ5TU81WHhIYTJPTkhaN1JwNUxzaW1kNkdoOFRlNFB6T2w3QVk5QXhTdVhWM25ONkJVV0dKUS1LVFJpSTItVFA1RGJTRmJkQmQ5U1k3Y2psbU1POUpVSFJqOTdEQVRwaG1Nbkp6UjY2Ymk2cFVsZVd1UzJ0cldUMlRxUlFMTDlEWHlDVzBkMVdXTHF5dzU3VUs0czVveV84LVM5SmkzUnFYS29mQzJ3?oc=5",
-          "fecha": "2026-12-10 13:44"
-        },
-        {
-          "titulo": "Form 8K Palvella Therapeutics Inc For: 10 December By Investing.com - Investing.com Canada",
-          "fuente": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0YzWmpEZTFqZGhhS216OWs3aG80eG5sN09lRkl2clBsajFYSzh5cjl5OEs2R0luYTBNWlY0Qk1Ia1FnV1VaNTVVWjgxc1lkUkhtMndXUjU5QWxKR0RMV2h0RDhtcnc4bVMtUnppaXBwVWlueU9WVHpXU0hYazFFZTg4M0cwdlZMYmNfd0ZCVHZUbVRTMllYNmpxSTNjTVRueWJXUGM1eGpsS1VpRDRV?oc=5",
-          "fecha": "2026-12-10 08:07"
-        },
-        {
-          "titulo": "Palvella plans a Phase 2 study of QTORIN rapamy... - Pluang",
-          "fuente": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWERrc3RYY0N2aXVObGJzeUhkVXA5cldnME5yRFdyMUtpNTNaa0FPNUxneHFITzA3WjVtNnFQV2dDeThhWkRybkstMW4taEdKY0IzLVhwRk5qZVljR1NlNGIzYTliLWxzTXlfY1AxZ1hYNVBIWVNhRXZDd2ZyNXBvTS01cjlrbUltVVFRZFYwWE8wTEc4YVgtbw?oc=5",
-          "fecha": "2026-12-10 07:44"
-        },
-        {
-          "titulo": "Palvella Therapeutics Unveils QTORIN Rapamycin for Epidermal Nevi - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWtBaTFzaVdMajdoNDZBZG5SaFI5azJ3ZjA1MWZHdF9JdktJX3FNYVFDcnV0QjNOT3hTdXpzMVVRb25mNHY2TG5mMEtZMTBRU2dmVGtOYXN2QmtNWm1ZeGpvaU90RmdJdmJ6YjRpZ1VBa2Uxak1WaEQwMEw5OVduSG9Sa24tTjYxeTR3SFE4QTV3WXB5Zm5ickxXbzFuTVJ4ZmxoeVBQVQ?oc=5",
-          "fecha": "2026-12-10 07:40"
-        },
-        {
-          "titulo": "Palvella Therapeutics Expands Development of QTORIN™ Rapamycin into mTOR-Driven Epidermal Nevi - GlobeNewswire",
-          "fuente": "GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjFET016bFprYlp1VUpOYXF5WkZTR0VUamZwQk5yVXFTZVVYNTV0SFNqZWRIeEM3VTcwRkIxbHlmc1Rjd2Z0M2ZXem5Ya2J0WjA3VVpFZTJYZThrWDJpUk9sWjdaTVJWaFR6WkxEbzJpUDRyY2dkWjlZTlZzcmdGMnNQeEZSU2hlNFA1QnZtMTUtRGtNWU85QjUyMkRJVTZmOVllLUxBbGwtQ2tPVnV5cEJSMVI1RDR4eDFYZWlKbGRuMi1RX3Z3UTdnSWRfM3BiS2xjQ2pvUHV3UUJ3c2IzSTJtellRS01aVUp0ZE1MVHBJeVJndnZKMA?oc=5",
-          "fecha": "2026-12-10 07:30"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
       "clave": "RLAY",
       "nombre": "Relay Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting - Nasdaq",
+          "fuente": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE9WdmhhM3JJTWNxNjNEa2FjYzFaNFVNQVpPd1BmTFYxckIzd3E1NnJKQi1leFoyQXpRZzJRUlBuZktqYmFVQTFvTVdqYVRFcFBiYVlFRmdzNnhoUUJOTmVvN0FTNkFYTHRIWDZwcVNJQVQ3SDdqcGFIdUU0dF9ZS1c4TTlhYlNFWGEyM2FDeTFNQ2h1Y08xNmlKNGN4Q05sTkdGMVp6ZC1VMjFEUzlnMHpRSWVPU3JGaUE?oc=5",
+          "fecha": "2026-12-14 22:48"
+        },
+        {
+          "titulo": "Relay Therapeutics Announces Updated Interim Clinical Data for... - Quantisnow",
+          "fuente": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemVJQ0d0S1Vkc1JkRXlWT2hRSHgtLTdIRlhUSDlzTTZTOGNwT0dCMHVPN25LS211NmdUU0V6WVhFNzhCa2FTNEI3TERXVWlROFdlQUlDVjJ3elQ0NE12bFdVTzk3NUU0R0VIVWdlMkRUeW12aXVZZDBhcFM0ZVphVklsODNRS0o1RDNTZG5uTEpqNDgyU3BITE5DMUdTNmhROGw4YTNLbnhiV01adS14T003LWtBa3pCVUhzQw?oc=5",
+          "fecha": "2026-12-14 22:45"
+        },
+        {
+          "titulo": "Why is Relay Therapeutics stock surging today? - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWtNeFhNdFBtSmJSWGtsWDdMejBFSWZ1Zm8weTBNZUx5ZENwcTNpZV9qM0J3QjJzazZJVmo5VHVaMVFxTDRNaFRINGlud2wwZnlmQy1qNmJTal9KR0k3RTZ5LTFscDItNXdac3Z4MTJ2aVF3MGhXN2p1bjU5LTdSMzhxN2kyVndkQTM1SGFIWUNtRldIU3ktbTA2UkNhYmJuSm95MU15Q3FWbUk?oc=5",
+          "fecha": "2026-12-14 17:12"
+        },
+        {
+          "titulo": "Relay Therapeutics Shares Rise 10% After-Hours on Zovegalisib Data - TOKENPOST",
+          "fuente": "TOKENPOST",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kOGJWN1lJaFRLcHo3bkFjT2lXSGtmcTlqdGxzRWxNeWxSckV1LWkyQWRlN3ZNY0NQMU02MDhMci1aWHlZRkVOcFdpS0hMaEx6eE5hdndtaTI?oc=5",
+          "fecha": "2026-12-14 16:33"
+        },
+        {
+          "titulo": "Relay Therapeutics Sees 75% Response With Zovegalisib - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3JHZWFjU0Uwa0lRTFNxdldWM1VqbWN0THFKMGwyUDF3Z3VBeWtWOXY1X1pWUDR1WjlPdVFYUmVfcHBVMU5IWXZLcU5neTNwMkhNZUxxSk1NWHhsdW1IZXV4eHhnckNpVnpPYXVLMDY4OUdVeUViTGxjRVFILUJXTGN4NXZsUEZabGJBVmNITDAySHdOcHBjVDFiSjFVeE0zaUd0Y2txS3VkQWJNY0tFZg?oc=5",
+          "fecha": "2026-12-14 16:06"
+        },
+        {
+          "titulo": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder - STAT",
+          "fuente": "STAT",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2hrYUtwUmRTNUZ5R190c2JNZGVRXzNTX2JaclZ4M3k4OGxQM3U5UFVjOWpUclloN3d4dWllWG5EYXo3X1BtUXhRcEd2U0Rvckw0MENlbXpPTkc3UE95bE1TbEpBYW5Nb0VyQWJjYUlCa0JaUVFWLTZyeEM2akw0cHhseHZlblFQWXhXWkRsY3RscldTeEV5TmtZeEJKQkxHdkd0TzA2MA?oc=5",
+          "fecha": "2026-12-14 16:01"
+        },
+        {
+          "titulo": "Relay touts plan for accelerated approval of vascular anomalies drug, shares data update - Endpoints News",
+          "fuente": "Endpoints News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2U3ckdWMl9vTS10enk1cl9PX3dnYzRtblB0Z2tYUjhuRHZfdlZiYzZ1azBNNkc2Zk9kWGZNWnRhUllkeV9YeTNyZVh4LUhzVjktUXhUZzNCRW5zUmJiMmRnZS1pSGhCcGdnN1EwRlNGOWtBLXo3S0pGWjdwcXp5bkRVSW9kMWxCTTRGLThkQ1ZYUDcwcl93SGVyS2NVeU0?oc=5",
+          "fecha": "2026-12-14 16:00"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -220,16 +218,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Why Is Revolution Medicines Stock Going Up?",
-          "fuente": "Trefis",
-          "url": "https://www.trefis.com/stock/rvmd/articles/633724/why-is-revolution-medicines-stock-going-up/2026-12-10",
-          "fecha": "2026-12-10 10:43"
-        },
-        {
-          "titulo": "Revolution Medicines Requests Joint Nordic Assessment for Rasonque - NAVLIN DAILY",
-          "fuente": "NAVLIN DAILY",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWpkb3cyZERTQm9SV2VuSzZoakpBc3BBeEl0aXZaQlZxaHF3Wm40b2RvNWNrSnI0Um0xUlZuczlnNlFvNlh5YzMzRTlLX0FqekZONE55NFIweHJRaGpEV3VSdGN3VXFPN3NFQjc5M2M1V05PMTBYYzhhQnk5a2FtcG9CRzNSWWROOF9GYlNsVERhb2NqTGFUSExXYmE4TTg0emp2ektzOXFvYUhr?oc=5",
-          "fecha": "2026-12-10 02:59"
+          "titulo": "Revolution Medicines Director Anderson Plans 5,073-Share Sale - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3pXSXh1eld4elBxWHl4V0o3NzdFeVZUcTZkSkxFUW4wbDBJMUNJelNSQU1UMzlXM002UVlUSXlzSkZrT0VnZnBJN3p1RTZCSnk1OFlrMDljODdIbFlkMldyMUtDaGg0YVktTHdYUDdHU1B4NTJwNzVmSElTcXBtNVRWNEZLT3VZNGNKM3F5YVJVSmFLZGlnSHJfV2ZWMGll?oc=5",
+          "fecha": "2026-12-14 16:53"
         }
       ],
       "grupo": "biotecnologia"
@@ -240,10 +232,52 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Rhythm Pharmaceuticals stock hits all-time high at 125.0 USD - Investing.com",
+          "titulo": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal - The Guardian",
+          "fuente": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnhwLWNEU3RtZ2ZOQUMzci0zaGxXcnBEN01iXzI2OHhMM0RKTHU1eFMzYzQyU0ljNVJVS3MyMWdVN05xVjRYWmJaQVhNOV9jaWgxWkg2SUt1NXMwVktaRk1GV2ZUOEZBb0V3Ui1CVkxSYmtIU2IyV3lKTnFNYzU0cWx6R3BrZ2JmUTlUTC05SzZJMWJWQWxoSlZDY0RmbDU0NEtjRXlRZzZGbG5T?oc=5",
+          "fecha": "2026-12-15 03:25"
+        },
+        {
+          "titulo": "AstraZeneca agrees $11.2bn Rhythm Pharmaceuticals deal - Business Live",
+          "fuente": "Business Live",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0NEZ0NtcW4zNnJhWXAwdXVKWXpnVVhXSFZoWEwwWlNpOWRaUDZnRUNQWjZBRldDVTI2Ty1mMUc2QVlSeUNQVXNVNXNtR04ycFJsaDRfS3RjSkFJU1Jfems1dnoxSXRNZDdpbGYzU3NZXy1jZEZucWhEbFdWcDdaMjRRLV95SXJtYi0tUmV0bHBSTU5WbU92emFKa0tXRC1ET3RISNIBqgFBVV95cUxQVVRLdlM1WkNCSGwtLUZKTE9LUjNnSHdOaWd0Qm5tTW5iOHVmSTBWa01ITzdUTGdBbV9KNWxhVkswaFBTeVlxWXVCOGkxRlVDUXFQRlFUWXZsRzRDQmtfV0ZJeHpIb1ppdlh5M2tYZTVxYVJWbEFmazRaTDhwbUZHc1RfNnlWODFZa1BkbEN4aFh0Y2lZRGxsaGlkaWVfZ09TZjVqQkNCcjJEZw?oc=5",
+          "fecha": "2026-12-15 03:23"
+        },
+        {
+          "titulo": "AstraZeneca agrees to acquire Rhythm Pharmaceut... - Pluang",
+          "fuente": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2NPX0FjYktKdnFFTjZfZW1WbnRKcmd2THZ1b2sxTGpxYzBYV3p4ZUJ4a1FvYXNUVWhwdzZUa1NQM1BiVUwzVnhmYVpHeldvWmFqWXZCZlJ4YUVwQVVDX011NHdOSzI4am91bGVEZnpjZTR2XzViR05fMG1MbE1jcFBkd0VER25naTdEaXFVRlU0cmJNanBadEw4a3Z0UQ?oc=5",
+          "fecha": "2026-12-15 03:21"
+        },
+        {
+          "titulo": "AstraZeneca to acquire rare-disease drugmaker Rhythm for $11.2 bln",
           "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUVQTGVQZG5MYUFyOHJyc1ljd0lXZEdKcU5kX3hTLWRGOXpickVYbjQ5MFE3QURvSjFOQWlSWDlpOVN0V1ZBWWdFb3lZbHNXZi0wZHlrTDJ2bDdyOW44MDJGdW45ME5wQ05XSUs3RzRLZmFUWUFmdkxVM1hUU2NYaThxbDhrdjc4V09sdDJIb3ZiSXptWDhBY3pZTWx1Y3ZhZjZqa3FHYmRaQ2pJRE81a1pNSExVdw?oc=5",
-          "fecha": "2026-12-11 15:59"
+          "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-acquire-rare-disease-drugmaker-081400419.html",
+          "fecha": "2026-12-15 03:14"
+        },
+        {
+          "titulo": "AstraZeneca Plc Agrees $10.1bn Acquisition Of Rhythm Pharmaceuticals - DirectorsTalk Interviews",
+          "fuente": "DirectorsTalk Interviews",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVcxYno1RjRka1c0RmotY1FtQVo0UzBBTWlUcjFxd2tKNDF2b1JjQl84a0dkLTQxOGpZcWlCTDhod1NMOHFNS1FYSjNPcnNVX3JIR2Q2ZXZ1Y0xUaFF4aEF1bmU5NndSWW55bVBielhOQ29oaGg4dmotVFA1NVdvYVN4R0tWejJaVi1qazJvcWotcDZxeU1uMVNCaUtkRmgwcm5oaWQ5NDJRYklnUjJSNFgxYWw?oc=5",
+          "fecha": "2026-12-15 03:02"
+        },
+        {
+          "titulo": "AstraZeneca to acquire Rhythm in $11.2 billion deal - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkJheHBWT2UzMklBcEdXNzFtRUF0TTR4MTRFdk5KMlpZQXlsWUJ2QVJSa0YyNk1QOHRFU0lRVnE0YjNFZi16S09fZ2VrUTMybzZ6a1BWelYzdkdrR0gzYXJOODlNaVNjTmlESm8xeDZRdlZnN2lUSzZlX2p3UGNtUUJkdkc1bVpvVkZ4bzZ4VURNcVdYSWN3MVd3eU8?oc=5",
+          "fecha": "2026-12-15 02:50"
+        },
+        {
+          "titulo": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for US$11.2bil - Free Malaysia Today",
+          "fuente": "Free Malaysia Today",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdDVwZVdkS3hkWDVPblBYelZiMHpTRkNxaDJRZ3pYTE1NOERlVVNHdmMxRkJPU29fOEs4bzNneGU4ck5kX1BHaHgzdDJlM3Rvd19CRGt1NXk1b25pUGY5Vm9CUi1xd28xSk05bldJR1ZOXzhYeVRsNkFFaWdZcDUwbDlsanlHM2tTYjF3dFRiWGJUUnRWMzNZemZzdGVTVTg5d3A0SlZvQ0xwR3R6S3hnM3hPVVpENll1Wjg3NF9lSGFobmxob0gwM29OdGU?oc=5",
+          "fecha": "2026-12-15 02:45"
+        },
+        {
+          "titulo": "AstraZeneca to Buy Rhythm for Up to $11.2 Billion",
+          "fuente": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?siteid=yhoof2&yptr=yahoo",
+          "fecha": "2026-12-15 02:42"
         }
       ],
       "grupo": "biotecnologia"
@@ -254,10 +288,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Tango Therapeutics Director Ketchum Sells 3,785 Shares - StockTitan",
+          "titulo": "Form 8K Tango Therapeutics Inc For: 14 December By Investing.com - Investing.com Canada",
+          "fuente": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHJ0cnFyY1dXc0pqVFRPM0RDSXlEZmVTSTlvbGgzUjVfYjNGb2VGaWM2cDZxSE85d3V4czhlZ05wRnA4c2hPREMzM1VZMml6NjhFVndJaVF3ZWNHT19NY29BT1lITjA3TE5TQ2xaZFR1NVhKR1dSTHM1elVIOEZGUGxQTm5VRS1YcnBVRm1EUmU4SEczVFg0NXZDWGxGUV9FbzlzWUI2Z0NkRXc?oc=5",
+          "fecha": "2026-12-14 17:29"
+        },
+        {
+          "titulo": "Tango Therapeutics Names David Chang Committee Chair - StockTitan",
           "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0lhTDYyZXY0THlCNUh3R0wyU1lUOTVxcDBESVNyZHBYN0R3M2xZUXlaUWE5em50S2NGVnB3NUtFRkktR0RDUzhLMTVwWlhYOW4zcV80Q3ZJU3lpWk5fYXYtaU5TS0tjNVh3Rnp0TXZlYnRmRVk1ZHFRdUFZU3NPT0RpVFh3TVlRc0doZi1WQnlZVkd5NzF2Ym4xMHpONl82anltR29yNUpUb0xfNUhhb0RBbjNMREU?oc=5",
-          "fecha": "2026-12-11 17:03"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS0p1RGdQcUlPRmxRMWU1OUJkZkNaY3dJUUZvWXlNVXY2MHdCemNXcVR4ZFZoRUw1XzJDTVE2U2EybXAxUjc2d01HRjdIR1pwcldfX2lwX1BuRkQ0MFdYdEFuLXIzWWRncTVGS2NkNTN2c2tUdEw2SjVNX2J5blo4dlhmLWNyRlprdTJSa29mNk5ja2xrb1R4dnI3T2lmd2xFOGc4N0d6OGJBVHFFSHp1VXBUNmRfc3dwTGRF?oc=5",
+          "fecha": "2026-12-14 17:07"
         }
       ],
       "grupo": "biotecnologia"
