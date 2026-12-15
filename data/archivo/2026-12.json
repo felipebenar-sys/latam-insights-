@@ -2,6 +2,53 @@
   "mes": "2026-12",
   "notas": [
     {
+      "id": "2026-12-14-02",
+      "fecha": "2026-12-14",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "AAPG",
+      "fecha_noticia": "2026-12-13",
+      "titulo": "Ascentage Pharma presenta en ASH resultados de APG-5918 en linfoma de células T",
+      "resumen": "Ascentage Pharma presentó en una ponencia oral del congreso ASH 2026 datos del estudio de Fase 1 de APG-5918, una pastilla diaria, en pacientes con linfoma de células T que volvió o no respondió a tratamientos previos. En los 59 pacientes evaluables, la tasa de respuesta objetiva fue de 49,2%; con la dosis de 600 mg (32 pacientes) fue de 62,5%.",
+      "contexto": "El estudio se hace en Estados Unidos y China e incluyó 76 pacientes en el análisis de seguridad, con una mediana de dos tratamientos previos. Con la dosis de 600 mg, la respuesta duró una mediana de 17,4 meses y la supervivencia libre de progresión fue de 19,1 meses; la compañía dice que los datos de supervivencia aún no están maduros. No hubo toxicidades que limitaran la dosis hasta 800 mg; los efectos adversos de grado 3 o más fueron sobre todo bajas en glóbulos blancos, neutrófilos y plaquetas, y el 12,2% de los pacientes con 600 mg dejó el tratamiento por efectos adversos.",
+      "que_significa": "APG-5918 bloquea PRC2/EED, un grupo de proteínas que actúa como un interruptor que apaga genes dentro de la célula; en algunos linfomas ese interruptor ayuda al cáncer a crecer. Una Fase 1 sirve sobre todo para encontrar la dosis y revisar la seguridad, y estos resultados vienen de un grupo pequeño de pacientes sin comparación con otro tratamiento. El medicamento está en investigación y no está aprobado por la FDA.",
+      "mirar": "Qué dosis elige Ascentage para la siguiente fase de APG-5918 en linfoma de células T.",
+      "terminos": [
+        "Congreso ASH",
+        "Linfoma de células T",
+        "Fase 1",
+        "Tasa de respuesta objetiva (ORR)",
+        "Supervivencia libre de progresión (PFS)",
+        "Ponencia",
+        "FDA"
+      ],
+      "fuente": "Ascentage Pharma (comunicado vía GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html"
+    },
+    {
+      "id": "2026-12-14-01",
+      "fecha": "2026-12-14",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "AAPG",
+      "fecha_noticia": "2026-12-13",
+      "titulo": "Ascentage Pharma muestra en ASH datos de su combinación de dos medicamentos en niños con leucemia Ph+",
+      "resumen": "Ascentage Pharma presentó en el congreso ASH 2026 los primeros datos de un estudio de Fase 1b que combina olverembatinib y lisaftoclax en 18 niños y adolescentes con leucemia linfoblástica aguda Ph+ que volvió o no respondió a tratamientos previos. En los pacientes evaluados, la tasa de remisión completa pasó de 60% (6 de 10) con olverembatinib solo a 90% (9 de 10) al sumar lisaftoclax.",
+      "contexto": "Los pacientes tenían entre 9 y 17 años (mediana de 13) y ya habían tenido resistencia o intolerancia a al menos un medicamento del tipo inhibidor de tirosina quinasa. Primero recibieron olverembatinib durante 14 días y luego se agregó lisaftoclax. La proporción de pacientes sin enfermedad mínima residual detectable subió de 30,8% (4 de 13) a 69,2% (9 de 13). El 94,4% tuvo efectos adversos relacionados con el tratamiento, el 61,1% de grado 3 o más; dos pacientes dejaron uno o ambos medicamentos y no hubo muertes relacionadas con el tratamiento.",
+      "que_significa": "Olverembatinib bloquea la proteína anormal BCR-ABL que impulsa este tipo de leucemia, y lisaftoclax bloquea Bcl-2, una proteína que ayuda a las células de cáncer a no morir. El estudio prueba si usar los dos juntos logra respuestas más profundas en niños con pocas opciones. La compañía llama a estos datos preliminares: son pocos pacientes y aún no hay comparación con otro tratamiento. Ninguno de los dos medicamentos está aprobado por la FDA en Estados Unidos; ambos están aprobados en China para otros usos en adultos.",
+      "mirar": "Si Ascentage anuncia un estudio más grande de esta combinación en niños con leucemia Ph+.",
+      "terminos": [
+        "Congreso ASH",
+        "Leucemia linfoblástica aguda Ph+ (LLA Ph+)",
+        "Remisión completa",
+        "Enfermedad mínima residual (EMR)",
+        "Inhibidor de Bcl-2",
+        "FDA"
+      ],
+      "fuente": "Ascentage Pharma (comunicado vía GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html"
+    },
+    {
       "id": "2026-12-11-03",
       "fecha": "2026-12-11",
       "categoria": "biotecnologia",
@@ -252,6 +299,8 @@
     "https://www.globenewswire.com/news-release/2026/12/04/3415489/0/en/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-.html",
     "https://www.globenewswire.com/news-release/2026/12/10/3419043/0/en/celcuity-announces-presentation-of-results-of-a-matching-adjusted-indirect-comparison-of-gedatolisib-regimens-versus-giredestrant-plus-everolimus-in-hr-her2-advanced-breast-cancer-.html",
     "https://www.globenewswire.com/news-release/2026/12/10/3419698/0/en/celcuity-presents-additional-safety-analysis-from-the-phase-3-viktoria-1-study-at-the-2026-san-antonio-breast-cancer-symposium.html",
+    "https://www.globenewswire.com/news-release/2026/12/14/3420398/0/en/ash-2026-ascentage-pharma-presents-early-potential-for-deep-remissions-with-olverembatinib-and-lisaftoclax-combination-in-pediatric-r-r-ph-all.html",
+    "https://www.globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html",
     "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
     "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm",
     "https://www.sec.gov/Archives/edgar/data/0001628171/000119312526489708/d124160d8k.htm",

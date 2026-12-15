@@ -887,6 +887,30 @@
     {
       "termino": "Linfoma de células T",
       "definicion": "Es un grupo de cánceres que nacen en los linfocitos T, unas células del sistema de defensa del cuerpo. Son menos comunes que los linfomas de células B y hay pocos tratamientos para los pacientes cuya enfermedad vuelve o no responde. Por eso los nuevos medicamentos para este cáncer reciben atención."
+    },
+    {
+      "termino": "Derecho de valor contingente (CVR)",
+      "definicion": "Es un derecho que algunas compras de empresas le dan al accionista además del pago inicial: cobra un dinero extra solo si ocurre algo específico en el futuro, como la aprobación de un medicamento. Si eso no pasa antes de la fecha límite, no se paga nada. Para quien invierte, importa porque el precio total de la compra no está garantizado: una parte depende de ese resultado."
+    },
+    {
+      "termino": "Aprobación acelerada",
+      "definicion": "Es una vía de la FDA para autorizar antes los medicamentos contra enfermedades graves con pocas opciones. La decisión se basa en una señal temprana, como que una lesión se encoja, en lugar de esperar todos los resultados a largo plazo. A cambio, la compañía normalmente debe hacer más estudios que confirmen el beneficio; si no lo confirman, la FDA puede retirar la autorización."
+    },
+    {
+      "termino": "Linfoma difuso de células B grandes (LDCBG)",
+      "definicion": "Es un cáncer de la sangre que empieza en los linfocitos B, células de defensa del cuerpo, y crece rápido, casi siempre en los ganglios. Es el tipo más común de linfoma no Hodgkin. Muchos pacientes responden al primer tratamiento, pero en otros la enfermedad vuelve, y por eso varias compañías desarrollan medicamentos para esos casos."
+    },
+    {
+      "termino": "Terapia CAR-T",
+      "definicion": "Es un tratamiento que toma células de defensa (linfocitos T) del propio paciente, las modifica en un laboratorio para que reconozcan el cáncer y se las devuelve al cuerpo. Se usa sobre todo en cánceres de la sangre. Importa porque los estudios de medicamentos nuevos suelen indicar cuántos pacientes ya la habían recibido, lo que muestra qué tan avanzada estaba su enfermedad."
+    },
+    {
+      "termino": "Anomalías vasculares por PIK3CA",
+      "definicion": "Son enfermedades raras en las que los vasos sanguíneos o linfáticos y los tejidos cercanos crecen de forma anormal por un cambio en el gen PIK3CA. Pueden causar dolor, hinchazón, sangrado y dificultad para moverse. Incluyen el espectro de sobrecrecimiento conocido como PROS y algunas malformaciones linfáticas y venosas."
+    },
+    {
+      "termino": "Síndrome de Prader-Willi",
+      "definicion": "Es una enfermedad genética rara que afecta el apetito, el crecimiento y el desarrollo. Uno de sus síntomas más conocidos es la hiperfagia: un hambre muy intensa que no se calma al comer y puede llevar a obesidad. Varias compañías estudian medicamentos para reducir esa hambre."
     }
   ]
 }
