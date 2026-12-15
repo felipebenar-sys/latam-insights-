@@ -25,9 +25,9 @@
       "fuente": "Yahoo Finance"
     },
     "RMS": {
-      "valor": 1230.0,
-      "cambio_pct": -0.36,
-      "fecha": "2026-12-11",
+      "valor": 1224.0,
+      "cambio_pct": -0.49,
+      "fecha": "2026-12-14",
       "moneda": "EUR",
       "simbolo": "RMS.PA",
       "fuente": "Yahoo Finance"
@@ -41,17 +41,17 @@
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 14980.0,
-      "cambio_pct": 1.22,
-      "fecha": "2026-12-11",
+      "valor": 15260.0,
+      "cambio_pct": 1.87,
+      "fecha": "2026-12-14",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
     },
     "BVC": {
-      "valor": 16020.0,
-      "cambio_pct": -3.26,
-      "fecha": "2026-12-11",
+      "valor": 15820.0,
+      "cambio_pct": -1.25,
+      "fecha": "2026-12-14",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
