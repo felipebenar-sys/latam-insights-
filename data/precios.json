@@ -2,24 +2,24 @@
   "activos": {
     "NU": {
       "valor": 12.54,
-      "cambio_pct": -0.63,
-      "fecha": "2026-12-14",
+      "cambio_pct": 0.0,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 294.09,
-      "cambio_pct": -2.91,
-      "fecha": "2026-12-14",
+      "valor": 290.41,
+      "cambio_pct": -1.25,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1424.0,
-      "cambio_pct": -2.22,
-      "fecha": "2026-12-14",
+      "valor": 1394.98,
+      "cambio_pct": -2.04,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
@@ -33,9 +33,9 @@
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 40.21,
-      "cambio_pct": -3.39,
-      "fecha": "2026-12-14",
+      "valor": 40.28,
+      "cambio_pct": 0.17,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
@@ -57,17 +57,17 @@
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 44.06,
-      "cambio_pct": -4.05,
-      "fecha": "2026-12-14",
+      "valor": 42.94,
+      "cambio_pct": -2.54,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 58.6,
-      "cambio_pct": -3.92,
-      "fecha": "2026-12-14",
+      "valor": 58.48,
+      "cambio_pct": -0.2,
+      "fecha": "2026-12-15",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
