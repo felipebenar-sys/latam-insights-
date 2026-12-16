@@ -911,6 +911,18 @@
     {
       "termino": "Síndrome de Prader-Willi",
       "definicion": "Es una enfermedad genética rara que afecta el apetito, el crecimiento y el desarrollo. Uno de sus síntomas más conocidos es la hiperfagia: un hambre muy intensa que no se calma al comer y puede llevar a obesidad. Varias compañías estudian medicamentos para reducir esa hambre."
+    },
+    {
+      "termino": "Malformaciones venosas cutáneas",
+      "definicion": "Son grupos de venas anormales y dilatadas que afectan la piel. Están presentes desde el nacimiento y no desaparecen solas; pueden causar dolor, sangrado, hinchazón o coágulos. A quien invierte le sirve conocerlas porque varias compañías de biotecnología desarrollan medicamentos para enfermedades poco comunes como esta."
+    },
+    {
+      "termino": "Leucemia mieloide crónica (LMC)",
+      "definicion": "Es un cáncer de la sangre que suele avanzar despacio y que nace de un cambio genético llamado cromosoma Filadelfia. Si empeora, puede pasar a una etapa agresiva llamada crisis blástica; cuando las células de esa etapa se parecen a los linfocitos, se llama fase blástica linfoide. Se trata con pastillas que bloquean la proteína anormal que produce ese cambio, un mercado en el que compiten varias farmacéuticas."
+    },
+    {
+      "termino": "Respuesta molecular mayor (RMM)",
+      "definicion": "Es una medida de qué tan poco cáncer queda en la sangre de una persona con ciertas leucemias, según una prueba genética muy sensible. Significa que la señal genética de la enfermedad bajó a un nivel muy pequeño. Los estudios de medicamentos contra la leucemia la reportan porque detecta restos de la enfermedad que no se ven en el microscopio."
     }
   ]
 }
