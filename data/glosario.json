@@ -923,6 +923,14 @@
     {
       "termino": "Respuesta molecular mayor (RMM)",
       "definicion": "Es una medida de qué tan poco cáncer queda en la sangre de una persona con ciertas leucemias, según una prueba genética muy sensible. Significa que la señal genética de la enfermedad bajó a un nivel muy pequeño. Los estudios de medicamentos contra la leucemia la reportan porque detecta restos de la enfermedad que no se ven en el microscopio."
+    },
+    {
+      "termino": "Venta en bloque",
+      "definicion": "Venta de una cantidad muy grande de acciones en una sola operación, normalmente con la ayuda de un banco, en lugar de venderlas poco a poco en la bolsa. La usan accionistas grandes para salir de parte de su inversión con rapidez y a un precio acordado. A quien invierte le muestra que un accionista importante cambió el tamaño de su participación."
+    },
+    {
+      "termino": "Formulario 13D",
+      "definicion": "Documento que debe presentar ante la SEC, el regulador del mercado de valores de Estados Unidos, quien tiene más del 5% de las acciones de una compañía y puede influir en ella. Si su participación cambia de forma importante, debe actualizarlo. Sirve para saber quiénes son los accionistas grandes y cuánto tienen."
     }
   ]
 }

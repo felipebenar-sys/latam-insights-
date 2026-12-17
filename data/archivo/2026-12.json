@@ -2,6 +2,51 @@
   "mes": "2026-12",
   "notas": [
     {
+      "id": "2026-12-16-02",
+      "fecha": "2026-12-16",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "AAPG",
+      "fecha_noticia": "2026-12-15",
+      "titulo": "Ascentage Pharma presenta datos de olverembatinib con blinatumomab en dos leucemias avanzadas",
+      "resumen": "Ascentage Pharma presentó en el congreso ASH datos actualizados de olverembatinib combinado con blinatumomab, sin quimioterapia, en 17 pacientes con leucemia avanzada. De los 13 pacientes en los que se pudo medir, 11 (84,6%) lograron una remisión completa.",
+      "contexto": "De los 17 pacientes, 16 tenían leucemia linfoblástica aguda Ph+ y uno tenía leucemia mieloide crónica en fase blástica linfoide. Diez ya habían recibido blinatumomab antes. La enfermedad mínima residual dejó de detectarse en 10 de 12 pacientes evaluables (83,3%), y 12 de 15 (80%) alcanzaron una respuesta molecular mayor. La mediana de seguimiento fue de 40,9 semanas, con datos hasta el 21 de julio de 2026.",
+      "que_significa": "Olverembatinib es una pastilla que bloquea la proteína anormal que hace crecer estas leucemias. Blinatumomab es un medicamento que ayuda a las defensas del cuerpo a encontrar y atacar las células enfermas. Remisión completa quiere decir que los exámenes ya no muestran señales de la leucemia, aunque no es lo mismo que estar curado. El 76,5% de los pacientes tuvo efectos adversos de grado 3 o más, es decir, graves; el más común fue la baja de un tipo de glóbulos blancos (23,5%). Es un grupo pequeño, y la compañía dice que hacen falta más estudios para confirmar la eficacia y la seguridad a largo plazo.",
+      "mirar": "Siguen en curso tres estudios de Fase 3 de olverembatinib, entre ellos POLARIS-1, en pacientes recién diagnosticados con leucemia linfoblástica aguda Ph+; el medicamento está aprobado en China, pero no en Estados Unidos.",
+      "terminos": [
+        "Leucemia linfoblástica aguda Ph+ (LLA Ph+)",
+        "Leucemia mieloide crónica (LMC)",
+        "Remisión completa",
+        "Enfermedad mínima residual (EMR)",
+        "Respuesta molecular mayor (RMM)",
+        "Congreso ASH"
+      ],
+      "fuente": "Ascentage Pharma (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html"
+    },
+    {
+      "id": "2026-12-16-01",
+      "fecha": "2026-12-16",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "PVLA",
+      "fecha_noticia": "2026-12-15",
+      "titulo": "Palvella trata al primer paciente de su estudio de Fase 3 en malformaciones venosas de la piel",
+      "resumen": "Palvella Therapeutics informó que el primer paciente ya recibió QTORIN rapamicina, su gel para la piel, en el estudio de Fase 3 llamado VIRTA. El estudio prueba el gel en personas con malformaciones venosas cutáneas.",
+      "contexto": "VIRTA incluirá a unas 40 personas de 3 años o más, que se aplicarán el gel una vez al día durante 24 semanas. En el estudio anterior, de Fase 2 y con 15 participantes, 11 (73%) mejoraron a la semana 12 según la evaluación del médico, y la compañía no reportó efectos adversos graves relacionados con el medicamento. La FDA ya le dio la designación Fast Track para las malformaciones venosas. Según Palvella, en Estados Unidos hay más de 75.000 pacientes diagnosticados y ningún tratamiento aprobado por la FDA.",
+      "que_significa": "Las malformaciones venosas cutáneas son grupos de venas dilatadas que afectan la piel, están desde el nacimiento y no desaparecen solas. La mayoría aparece por cambios genéticos que dejan encendida una señal de crecimiento de las células; la rapamicina busca bajar esa señal. En VIRTA no hay un grupo con placebo: cada paciente se compara consigo mismo, es decir, cómo estaba su piel el primer día y cómo está en la semana 24. El médico califica ese cambio en una escala de siete puntos, y ese es el objetivo principal del estudio. La Fase 3 es la etapa que suele servir de base para pedir la aprobación de un medicamento.",
+      "mirar": "El 28 de febrero de 2027 es la fecha límite de la FDA para decidir sobre el mismo gel en otra enfermedad, las malformaciones linfáticas microquísticas; la compañía no dio fecha para los resultados de VIRTA.",
+      "terminos": [
+        "Malformaciones venosas cutáneas",
+        "Fase 3",
+        "Designación Fast Track",
+        "Fecha PDUFA",
+        "FDA"
+      ],
+      "fuente": "Palvella Therapeutics (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html"
+    },
+    {
       "id": "2026-12-15-05",
       "fecha": "2026-12-15",
       "categoria": "biotecnologia",
@@ -423,6 +468,8 @@
     "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html",
     "https://www.globenewswire.com/news-release/2026/12/14/3421242/0/en/ash2026-ascentage-pharma-reports-positive-results-of-lisaftoclax-plus-olverembatinib-in-patients-with-venetoclax-resistant-r-r-aml.html",
     "https://www.globenewswire.com/news-release/2026/12/14/3421243/0/en/ash2026-ascentage-pharma-s-olverembatinib-based-regimen-shows-promising-efficacy-in-pediatric-patients-with-newly-diagnosed-ph-all.html",
+    "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html",
+    "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html",
     "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
     "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm",
     "https://www.sec.gov/Archives/edgar/data/0001628171/000119312526489708/d124160d8k.htm",
