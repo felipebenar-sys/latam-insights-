@@ -1,25 +1,25 @@
 {
   "activos": {
     "NU": {
-      "valor": 12.64,
-      "cambio_pct": 2.6,
-      "fecha": "2026-12-17",
+      "valor": 12.76,
+      "cambio_pct": 0.95,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 300.9,
-      "cambio_pct": 3.04,
-      "fecha": "2026-12-17",
+      "valor": 304.23,
+      "cambio_pct": 1.11,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1445.32,
-      "cambio_pct": 1.9,
-      "fecha": "2026-12-17",
+      "valor": 1456.64,
+      "cambio_pct": 0.78,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
@@ -33,41 +33,41 @@
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 40.94,
-      "cambio_pct": 1.36,
-      "fecha": "2026-12-17",
+      "valor": 41.35,
+      "cambio_pct": 1.0,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 15500.0,
-      "cambio_pct": 1.31,
-      "fecha": "2026-12-17",
+      "valor": 14900.0,
+      "cambio_pct": -3.87,
+      "fecha": "2026-12-18",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
     },
     "BVC": {
-      "valor": 16000.0,
-      "cambio_pct": -0.5,
-      "fecha": "2026-12-17",
+      "valor": 16940.0,
+      "cambio_pct": 5.88,
+      "fecha": "2026-12-18",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 51.51,
-      "cambio_pct": 13.33,
-      "fecha": "2026-12-17",
+      "valor": 53.88,
+      "cambio_pct": 4.6,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 61.39,
-      "cambio_pct": 4.4,
-      "fecha": "2026-12-17",
+      "valor": 60.99,
+      "cambio_pct": -0.65,
+      "fecha": "2026-12-18",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
