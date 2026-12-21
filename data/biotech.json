@@ -1,5 +1,5 @@
 {
-  "actualizado": "Dec 14, 2026",
+  "actualizado": "Dec 21, 2026",
   "fases": {
     "Phase 1": "First test of a drug in people, usually in a small group. The question it tries to answer: is it safe, and what dose can be given without causing serious harm? It does not yet try to prove that the drug works.",
     "Phase 1/2": "A study that joins two stages into one. First it answers the phase 1 question (is it safe, and what dose should be used?) and then, with the chosen dose, it starts answering the phase 2 question (are there signs that it works?).",
@@ -12,7 +12,7 @@
     "Approved (China)": "China's drug regulator has authorized selling it there, but it is not yet approved in the U.S. The remaining question is whether it can be approved in other countries, and for that the company keeps running studies, usually phase 3."
   },
   "panorama": {
-    "actualizado": "Dec 14, 2026",
+    "actualizado": "Dec 21, 2026",
     "companias": [
       {
         "nombre": "Arcus Biosciences",
@@ -90,9 +90,9 @@
         "medicamento": "Varegacestat",
         "fase": "Under FDA review",
         "enfermedad": "Desmoid tumors",
-        "hito": "First data in people on IM-1021, another of its drugs, in B-cell lymphomas at the ASH congress",
-        "hito_fecha": "Dec 14, 2026",
-        "fuente_url": "https://finviz.com/news/429055/immunome-announces-first-patient-dosed-in-phase-1-trial-evaluating-im-1340-a-potential-first-in-class-adc-in-patients-with-advanced-solid-tumors"
+        "hito": "FDA deadline to decide on varegacestat",
+        "hito_fecha": "Apr 28, 2027",
+        "fuente_url": "https://www.biospace.com/press-releases/immunome-presents-initial-first-in-human-clinical-data-for-im-1021-in-advanced-b-cell-lymphomas-at-ash-2026"
       },
       {
         "nombre": "Kardigan",
@@ -110,9 +110,9 @@
         "medicamento": "QTORIN rapamycin",
         "fase": "Under FDA review",
         "enfermedad": "Microcystic lymphatic malformations",
-        "hito": "Start of a phase 3 study of QTORIN rapamycin in cutaneous venous malformations",
-        "hito_fecha": "Q4 2026",
-        "fuente_url": "https://www.globenewswire.com/news-release/2026/11/05/3396310/0/en/palvella-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+        "hito": "FDA deadline to decide on QTORIN rapamycin",
+        "hito_fecha": "Feb 28, 2027",
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html"
       },
       {
         "nombre": "Relay Therapeutics",
@@ -120,9 +120,9 @@
         "medicamento": "Zovegalisib",
         "fase": "Phase 3",
         "enfermedad": "Breast cancer",
-        "hito": "Data and regulatory update in vascular malformations at the ASH congress",
-        "hito_fecha": "Dec 14, 2026",
-        "fuente_url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-completes-fda-meeting-design-phase-3-trial"
+        "hito": "Start of the first-line phase 3 study, with atirmociclib",
+        "hito_fecha": "Early 2027",
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html"
       },
       {
         "nombre": "Revolution Medicines",
@@ -169,7 +169,7 @@
   "calendario": {
     "mes": "2026-12",
     "mes_texto": "December 2026",
-    "actualizado": "Dec 14, 2026",
+    "actualizado": "Dec 21, 2026",
     "eventos": [
       {
         "fecha": "2026-12-01",
@@ -220,6 +220,14 @@
         "fuente_url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-completes-fda-meeting-design-phase-3-trial"
       },
       {
+        "fecha": "2026-12-09",
+        "ticker": "CYTK",
+        "tipo": "Other",
+        "evento": "Gave Medison the rights to sell MYQORZO in about 50 countries, in exchange for $100 million upfront.",
+        "confirmada": true,
+        "fuente_url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm"
+      },
+      {
         "fecha": "2026-12-10",
         "ticker": "CELC",
         "tipo": "Conference",
@@ -247,17 +255,41 @@
         "fecha": "2026-12-14",
         "ticker": "IMNM",
         "tipo": "Conference",
-        "evento": "Poster with the first data in people on IM-1021 in B-cell lymphomas at the ASH congress.",
+        "evento": "Presented the first data in people on IM-1021 at the ASH congress: the tumor shrank or cleared in 52% of 25 evaluated patients with diffuse large B-cell lymphoma.",
         "confirmada": true,
-        "fuente_url": "https://finviz.com/news/415515/immunome-to-present-initial-first-in-human-clinical-data-for-im-1021-in-advanced-b-cell-lymphomas-at-ash-2026"
+        "fuente_url": "https://www.biospace.com/press-releases/immunome-presents-initial-first-in-human-clinical-data-for-im-1021-in-advanced-b-cell-lymphomas-at-ash-2026"
       },
       {
         "fecha": "2026-12-14",
         "ticker": "RLAY",
         "tipo": "Conference",
-        "evento": "Oral presentation of updated zovegalisib data in vascular anomalies at the ASH congress, followed by a call with a regulatory update.",
+        "evento": "Presented updated zovegalisib data in vascular anomalies at the ASH congress (lesions shrank in 75% of 32 patients) and said the FDA confirmed a single study could support accelerated approval.",
         "confirmada": true,
-        "fuente_url": "https://biospace.com/press-releases/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates"
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html"
+      },
+      {
+        "fecha": "2026-12-15",
+        "ticker": "AAPG",
+        "tipo": "Conference",
+        "evento": "Presented at the ASH congress data on olverembatinib with blinatumomab in advanced Ph+ leukemia: 11 of 13 evaluable patients reached complete remission.",
+        "confirmada": true,
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html"
+      },
+      {
+        "fecha": "2026-12-15",
+        "ticker": "PVLA",
+        "tipo": "Other",
+        "evento": "Gave the first dose in VIRTA, its phase 3 study of QTORIN rapamycin in cutaneous venous malformations.",
+        "confirmada": true,
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html"
+      },
+      {
+        "fecha": "2026-12-15",
+        "ticker": "RYTM",
+        "tipo": "Other",
+        "evento": "AstraZeneca agreed to buy Rhythm for $128 per share in cash, plus up to $14 more per share if a regulatory goal is met; closing is expected in the first half of 2027.",
+        "confirmada": true,
+        "fuente_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
       }
     ]
   },
@@ -504,18 +536,14 @@
         "enfermedad": "Desmoid tumors"
       },
       "que_hace": "Develops cancer treatments. Varegacestat is a pill for desmoid tumors, which do not spread to other organs but grow and invade nearby tissue.",
-      "estado": "The FDA accepted the application for review in July 2026, and in October the European agency (EMA) validated the application for Europe. In the phase 3 study RINGSIDE it cut the risk of the disease getting worse by 84%, compared with placebo; in December 2026 it gave the first dose of IM-1340, another drug, in a phase 1 study.",
+      "estado": "The FDA accepted the application for review in July 2026, and in October the European agency (EMA) validated it; in the phase 3 study RINGSIDE it cut the risk of the disease getting worse by 84%, compared with placebo. At the ASH congress in December 2026, its drug IM-1021 shrank or cleared the tumor in 52% of 25 evaluated patients with diffuse large B-cell lymphoma, in a phase 1 study.",
       "hitos": [
-        {
-          "texto": "First data in people on IM-1021, another of its drugs, in B-cell lymphomas at the ASH congress",
-          "fecha": "Dec 14, 2026"
-        },
         {
           "texto": "FDA deadline to decide on varegacestat",
           "fecha": "Apr 28, 2027"
         }
       ],
-      "fuente_url": "https://finviz.com/news/429055/immunome-announces-first-patient-dosed-in-phase-1-trial-evaluating-im-1340-a-potential-first-in-class-adc-in-patients-with-advanced-solid-tumors",
+      "fuente_url": "https://www.biospace.com/press-releases/immunome-presents-initial-first-in-human-clinical-data-for-im-1021-in-advanced-b-cell-lymphomas-at-ash-2026",
       "endpoints": {
         "estudio": "RINGSIDE (phase 3)",
         "items": [
@@ -572,12 +600,8 @@
         "enfermedad": "Microcystic lymphatic malformations"
       },
       "que_hace": "Develops gels for rare diseases of the skin and blood vessels. QTORIN rapamycin is applied to the skin in microcystic lymphatic malformations, birth lesions that currently have no FDA-approved treatment.",
-      "estado": "In October 2026 the FDA accepted the application and granted priority review. It has breakthrough therapy, Fast Track and orphan drug designations; in its phase 3 study SELVA it met all six efficacy goals.",
+      "estado": "In October 2026 the FDA accepted the application and granted priority review; it has breakthrough therapy, Fast Track and orphan drug designations, and in its phase 3 study SELVA it met all six efficacy goals. In December 2026 the first patient received the gel in VIRTA, a phase 3 study of about 40 people with cutaneous venous malformations.",
       "hitos": [
-        {
-          "texto": "Start of a phase 3 study of QTORIN rapamycin in cutaneous venous malformations",
-          "fecha": "Q4 2026"
-        },
         {
           "texto": "FDA deadline to decide on QTORIN rapamycin",
           "fecha": "Feb 28, 2027"
@@ -595,7 +619,7 @@
           "fecha": "Mid-2027"
         }
       ],
-      "fuente_url": "https://www.globenewswire.com/news-release/2026/11/05/3396310/0/en/palvella-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+      "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html",
       "endpoints": {
         "estudio": "SELVA (phase 3)",
         "items": [
@@ -614,12 +638,8 @@
         "enfermedad": "Breast cancer"
       },
       "que_hace": "Develops zovegalisib (RLY-2608), a pill designed to block only the mutated version of the PI3Kα protein, present in many breast cancers; it is also studying it in vascular malformations.",
-      "estado": "Not approved yet. It has FDA breakthrough therapy designation; in December 2026 it completed a meeting with the FDA on the design of a first-line phase 3 study of zovegalisib with atirmociclib and hormone therapy, with PFS as the main goal.",
+      "estado": "Not approved yet. It has FDA breakthrough therapy designation and agreed with the FDA on the design of a first-line phase 3 study in breast cancer. At the ASH congress in December 2026, lesions shrank at least 20% in 24 of 32 patients (75%) with PIK3CA-driven vascular anomalies, and the FDA confirmed that a single study could support an accelerated approval request.",
       "hitos": [
-        {
-          "texto": "Data and regulatory update in vascular malformations at the ASH congress",
-          "fecha": "Dec 14, 2026"
-        },
         {
           "texto": "Start of the first-line phase 3 study, with atirmociclib",
           "fecha": "Early 2027"
@@ -631,9 +651,13 @@
         {
           "texto": "Data update from the triplet groups of the phase 1/2 study ReDiscover",
           "fecha": "2027"
+        },
+        {
+          "texto": "Main data from about 60 patients with PIK3CA-driven vascular anomalies, to support an FDA application",
+          "fecha": "End of 2027"
         }
       ],
-      "fuente_url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-completes-fda-meeting-design-phase-3-trial",
+      "fuente_url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html",
       "endpoints": {
         "estudio": "ReDiscover-2 (phase 3)",
         "items": [
@@ -683,18 +707,22 @@
         "enfermedad": "Acquired hypothalamic obesity"
       },
       "que_hace": "Develops drugs for rare diseases that cause extreme hunger and obesity due to failures in the MC4R pathway, the brain circuit that regulates appetite. Setmelanotide (brand name IMCIVREE) is an injection that activates that pathway.",
-      "estado": "In the U.S. it has been approved for this disease since March 2026, and before that for several genetic obesities; it is also authorized in Europe and the United Kingdom, and went on sale in Japan in October 2026. At ObesityWeek in November 2026, patients who took it for two years had lowered their BMI by 18.8% on average.",
+      "estado": "In the U.S. it has been approved for this disease since March 2026, and before that for several genetic obesities; it is also authorized in Europe, the United Kingdom and Japan. On Dec 15, 2026, AstraZeneca agreed to buy Rhythm for $128 per share in cash (about $10.1 billion), plus up to $14 more per share if a regulatory goal is met.",
       "hitos": [
         {
           "texto": "Start of the phase 3 study of bivamelagon, another drug acting on the same pathway",
           "fecha": "Before end of 2026"
         },
         {
+          "texto": "AstraZeneca expects to close its purchase of Rhythm, after shareholder and regulatory approvals",
+          "fecha": "H1 2027"
+        },
+        {
           "texto": "Launch in Europe, starting with Germany",
           "fecha": "2027"
         }
       ],
-      "fuente_url": "https://www.sec.gov/Archives/edgar/data/0001649904/000162828026069106/q32026earningspr.htm",
+      "fuente_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
       "endpoints": {
         "estudio": "TRANSCEND (phase 3)",
         "items": [
