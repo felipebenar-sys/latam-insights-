@@ -1,25 +1,25 @@
 {
   "activos": {
     "NU": {
-      "valor": 12.76,
-      "cambio_pct": 0.95,
-      "fecha": "2026-12-18",
+      "valor": 12.87,
+      "cambio_pct": 0.86,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 304.23,
-      "cambio_pct": 1.11,
-      "fecha": "2026-12-18",
+      "valor": 305.93,
+      "cambio_pct": 0.56,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1456.64,
-      "cambio_pct": 0.78,
-      "fecha": "2026-12-18",
+      "valor": 1488.75,
+      "cambio_pct": 2.2,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
@@ -33,17 +33,17 @@
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 41.35,
-      "cambio_pct": 1.0,
-      "fecha": "2026-12-18",
+      "valor": 41.78,
+      "cambio_pct": 1.04,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 14900.0,
-      "cambio_pct": -3.87,
-      "fecha": "2026-12-18",
+      "valor": 15460.0,
+      "cambio_pct": 3.76,
+      "fecha": "2026-12-21",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
@@ -57,21 +57,21 @@
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 53.88,
-      "cambio_pct": 4.6,
-      "fecha": "2026-12-18",
+      "valor": 54.19,
+      "cambio_pct": 0.58,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 60.99,
-      "cambio_pct": -0.65,
-      "fecha": "2026-12-18",
+      "valor": 60.88,
+      "cambio_pct": -0.18,
+      "fecha": "2026-12-21",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
     }
   },
-  "actualizado": "2026-12-19"
+  "actualizado": "2026-12-21"
 }
