@@ -1,26 +1,26 @@
 {
-  "actualizado": "17 dic 2026, 7:17 a. m. (hora Bogotá)",
+  "actualizado": "23 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-17-01",
-      "fecha": "2026-12-17",
+      "id": "2026-12-23-01",
+      "fecha": "2026-12-23",
       "categoria": "biotecnologia",
       "formato": "hechos",
-      "empresa": "RCUS",
-      "fecha_noticia": "2026-12-16",
-      "titulo": "Gilead vende 5,9 millones de acciones de Arcus Biosciences y se queda con el 17,7%",
-      "resumen": "Gilead Sciences vendió 5.896.226 acciones de Arcus Biosciences a US$14,59 cada una, unos US$86 millones en total. La venta fue el 14 de diciembre y se conoció en un documento firmado el 16 de diciembre y presentado ante la SEC, el regulador del mercado de valores de Estados Unidos.",
-      "contexto": "Fue una venta en bloque hecha con Morgan Stanley. Después de la operación, Gilead conserva 25.528.534 acciones de Arcus, el 17,7% del total. En su reporte anterior, de agosto de 2026, tenía 31.424.760 acciones, el 24,7%. Gilead informa su participación en Arcus con este tipo de documento desde julio de 2020.",
-      "que_significa": "Gilead es una farmacéutica que también es accionista grande de Arcus. Con esta operación vendió cerca de una quinta parte de las acciones que tenía. Su porcentaje bajó por dos razones: vendió acciones y, además, desde agosto Arcus tiene más acciones en circulación (pasaron de unos 127 millones a unos 144 millones), así que cada acción representa una parte más pequeña de la compañía. El dinero de esta venta es para Gilead, no para Arcus, porque las acciones ya existían y solo cambiaron de dueño.",
-      "mirar": "Arcus dijo en noviembre que espera empezar antes de terminar 2026 el estudio de Fase 3 PEAK-20 de casdatifan, su medicamento contra el cáncer de riñón.",
+      "empresa": "PVLA",
+      "fecha_noticia": "2026-12-22",
+      "titulo": "Palvella inicia un estudio de Fase 2 con un gel de pitavastatina para una enfermedad rara de la piel",
+      "resumen": "Palvella Therapeutics anunció el 22 de diciembre que empezó PELAS, un estudio de Fase 2 de QTORIN pitavastatina en gel para la poroqueratosis actínica superficial diseminada (DSAP).",
+      "contexto": "La FDA autorizó la solicitud IND para hacer el estudio. Participarán entre 10 y 20 adultos en centros de dermatología de Estados Unidos, que se aplicarán el gel durante 12 semanas; todos reciben el medicamento y se comparan con su propio estado al inicio. El investigador principal es Keith Choate, de la Facultad de Medicina de Yale. La compañía estima que en Estados Unidos hay más de 50.000 pacientes diagnosticados.",
+      "que_significa": "La DSAP es una enfermedad genética que llena la piel de lesiones que pican, crecen con el tiempo y casi nunca desaparecen solas; algunas pueden volverse cáncer de piel. No existe ningún tratamiento aprobado por la FDA para ella. El estudio medirá, a las 12 semanas, cómo califica el médico el estado de la piel con una escala llamada PK-IGA, y también la opinión del paciente y la revisión de fotos por un comité independiente. Es el segundo medicamento de la plataforma QTORIN que llega a estudios en personas, después del gel de rapamicina. El comunicado no dice cuándo habrá resultados.",
+      "mirar": "La fecha en que Palvella anuncie los primeros resultados del estudio PELAS.",
       "terminos": [
-        "Venta en bloque",
-        "Formulario 13D",
-        "Dilución",
-        "Fase 3"
+        "Poroqueratosis actínica superficial diseminada (DSAP)",
+        "Fase 2",
+        "Solicitud IND",
+        "FDA"
       ],
-      "fuente": "Gilead Sciences (formulario 13D/A, SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001724521/000112329226001697/primary_doc.xml"
+      "fuente": "Palvella Therapeutics (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425870/0/en/palvella-therapeutics-announces-initiation-of-phase-2-pelas-clinical-trial-of-qtorin-pitavastatin-for-the-treatment-of-disseminated-superficial-actinic-porokeratosis-dsap.html"
     }
   ]
 }

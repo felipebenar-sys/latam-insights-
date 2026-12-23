@@ -2,6 +2,27 @@
   "mes": "2026-12",
   "notas": [
     {
+      "id": "2026-12-17-01",
+      "fecha": "2026-12-17",
+      "categoria": "biotecnologia",
+      "formato": "hechos",
+      "empresa": "RCUS",
+      "fecha_noticia": "2026-12-16",
+      "titulo": "Gilead vende 5,9 millones de acciones de Arcus Biosciences y se queda con el 17,7%",
+      "resumen": "Gilead Sciences vendió 5.896.226 acciones de Arcus Biosciences a US$14,59 cada una, unos US$86 millones en total. La venta fue el 14 de diciembre y se conoció en un documento firmado el 16 de diciembre y presentado ante la SEC, el regulador del mercado de valores de Estados Unidos.",
+      "contexto": "Fue una venta en bloque hecha con Morgan Stanley. Después de la operación, Gilead conserva 25.528.534 acciones de Arcus, el 17,7% del total. En su reporte anterior, de agosto de 2026, tenía 31.424.760 acciones, el 24,7%. Gilead informa su participación en Arcus con este tipo de documento desde julio de 2020.",
+      "que_significa": "Gilead es una farmacéutica que también es accionista grande de Arcus. Con esta operación vendió cerca de una quinta parte de las acciones que tenía. Su porcentaje bajó por dos razones: vendió acciones y, además, desde agosto Arcus tiene más acciones en circulación (pasaron de unos 127 millones a unos 144 millones), así que cada acción representa una parte más pequeña de la compañía. El dinero de esta venta es para Gilead, no para Arcus, porque las acciones ya existían y solo cambiaron de dueño.",
+      "mirar": "Arcus dijo en noviembre que espera empezar antes de terminar 2026 el estudio de Fase 3 PEAK-20 de casdatifan, su medicamento contra el cáncer de riñón.",
+      "terminos": [
+        "Venta en bloque",
+        "Formulario 13D",
+        "Dilución",
+        "Fase 3"
+      ],
+      "fuente": "Gilead Sciences (formulario 13D/A, SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001724521/000112329226001697/primary_doc.xml"
+    },
+    {
       "id": "2026-12-16-02",
       "fecha": "2026-12-16",
       "categoria": "biotecnologia",
@@ -474,6 +495,7 @@
     "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526490196/d130110d8k.htm",
     "https://www.sec.gov/Archives/edgar/data/0001628171/000119312526489708/d124160d8k.htm",
     "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001724521/000112329226001697/primary_doc.xml",
     "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526488894/rlay-ex99_1.htm",
     "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea0314013-6k_ascentage.htm"
   ]
