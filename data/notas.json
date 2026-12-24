@@ -1,26 +1,24 @@
 {
-  "actualizado": "23 dic 2026, 7:12 a. m. (hora Bogotá)",
+  "actualizado": "24 dic 2026, 7:12 a. m. (hora Bogotá)",
   "notas": [
     {
-      "id": "2026-12-23-01",
-      "fecha": "2026-12-23",
+      "id": "2026-12-24-01",
+      "fecha": "2026-12-24",
       "categoria": "biotecnologia",
       "formato": "hechos",
       "empresa": "PVLA",
       "fecha_noticia": "2026-12-22",
-      "titulo": "Palvella inicia un estudio de Fase 2 con un gel de pitavastatina para una enfermedad rara de la piel",
-      "resumen": "Palvella Therapeutics anunció el 22 de diciembre que empezó PELAS, un estudio de Fase 2 de QTORIN pitavastatina en gel para la poroqueratosis actínica superficial diseminada (DSAP).",
-      "contexto": "La FDA autorizó la solicitud IND para hacer el estudio. Participarán entre 10 y 20 adultos en centros de dermatología de Estados Unidos, que se aplicarán el gel durante 12 semanas; todos reciben el medicamento y se comparan con su propio estado al inicio. El investigador principal es Keith Choate, de la Facultad de Medicina de Yale. La compañía estima que en Estados Unidos hay más de 50.000 pacientes diagnosticados.",
-      "que_significa": "La DSAP es una enfermedad genética que llena la piel de lesiones que pican, crecen con el tiempo y casi nunca desaparecen solas; algunas pueden volverse cáncer de piel. No existe ningún tratamiento aprobado por la FDA para ella. El estudio medirá, a las 12 semanas, cómo califica el médico el estado de la piel con una escala llamada PK-IGA, y también la opinión del paciente y la revisión de fotos por un comité independiente. Es el segundo medicamento de la plataforma QTORIN que llega a estudios en personas, después del gel de rapamicina. El comunicado no dice cuándo habrá resultados.",
-      "mirar": "La fecha en que Palvella anuncie los primeros resultados del estudio PELAS.",
+      "titulo": "Palvella registra ante la SEC la posibilidad de vender hasta US$350 millones en valores",
+      "resumen": "Palvella Therapeutics presentó el 22 de diciembre un registro en estantería (formulario S-3) ante la SEC por hasta US$350 millones. Con él podrá vender acciones, bonos u otros valores en el futuro, en una o varias ventas.",
+      "contexto": "Del total, US$280 millones son valores nuevos y US$70 millones son un cupo que no había usado de un registro anterior. El documento incluye acciones comunes y preferentes, bonos, warrants, unidades y derechos. No nombra un agente de ventas ni dice en qué usará el dinero; eso se informaría en cada venta concreta.",
+      "que_significa": "Las compañías de biotecnología gastan mucho dinero en estudios clínicos antes de vender un medicamento, y por eso necesitan conseguir dinero varias veces. Este registro funciona como un permiso preparado con anticipación: no significa que Palvella ya esté vendiendo acciones. Si en el futuro vende acciones nuevas usando este cupo, cada acción que ya existe representará una parte un poco más pequeña de la compañía. La compañía decide si usa el cupo, cuándo y cuánto.",
+      "mirar": "Si Palvella anuncia una venta concreta de acciones u otros valores con cargo a este registro.",
       "terminos": [
-        "Poroqueratosis actínica superficial diseminada (DSAP)",
-        "Fase 2",
-        "Solicitud IND",
-        "FDA"
+        "Registro en estantería (formulario S-3)",
+        "Dilución"
       ],
-      "fuente": "Palvella Therapeutics (GlobeNewswire)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425870/0/en/palvella-therapeutics-announces-initiation-of-phase-2-pelas-clinical-trial-of-qtorin-pitavastatin-for-the-treatment-of-disseminated-superficial-actinic-porokeratosis-dsap.html"
+      "fuente": "Formulario S-3 de Palvella Therapeutics ante la SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001583648/000110465926140144/tm2632163-1_s3.htm"
     }
   ]
 }
