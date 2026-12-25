@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-24",
-  "generado": "2026-12-24 12:41",
+  "fecha": "2026-12-25",
+  "generado": "2026-12-25 12:40",
   "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
@@ -10,22 +10,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Arcus Biosciences stock hits 52-week low at $15.26 - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORERsWXBpdEFGc1pZX0FxQ1AzSFZGekY2SzVYME5XZ3FTa2FjaHBiU0JQVWFJM3hjRjNReXlwRzNQa09rQkxsU3oxRTE4b3VUZFpKSU5DM1F4OHdmWnpOd194cjFmTWxfYkMxdGZkajFBcTZjVHk1YlVVS0xLN3hSY3F0aHRUSDdWd1V4NUttZUFMNld2RnBYNVhQbDE3T1NNWlVtUGJsSQ?oc=5",
-          "fecha": "2026-12-23 10:15"
-        },
-        {
-          "titulo": "What Arcus Biosciences (RCUS) Bears Saw Before The Fall - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQklZa2Z6aDRyTlpSUGl3Wnh5LUpQNGI2V1JTdjRsS1Joa3M4eU5IOExHYU9jZ1NvRzMtWFQ5RkJrRElaTWREX3V0S3hFMkE1eDJrWHpxcExtV0hnc3NLUlo1MElQZkdBLWFtUU02cEw5anBjQ1lpQjlBV2RBV1c0aXZmdXc5VWxuN1k1ZmlOSXhFeVZQa2JWYXgyanpzUQ?oc=5",
-          "fecha": "2026-12-23 03:08"
-        },
-        {
-          "titulo": "Arcus Biosciences CAO Azoy Sells 6,609 Shares at $16.02 - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa09ncFUtOXN3YzZRNUhsZlpXYzNxZktKTmtLVk1XZjQ4N3BwUnFwZDhRUVRJeGpMYjJzcHRyQ1llNTV3RTRyS29pcEx3YXgxNy1kQmxYcGRIcUFGem15ZjdEVzU3a0NXRUw0QzVtNmdOdDZlZVRrUTRXcnBMR1dETno0Wk80NGZ5NnFvWDNhQlU2YkxJQ3c?oc=5",
-          "fecha": "2026-12-22 19:13"
+          "titulo": "RCUS Breaks Below $17.55 Support - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm9iaEg1RjJnVDlzNTR5TzdKU0FIMzctQktVMWFGYU1EWDg4dElLY3k0eFZmd1IzeUlLQU51eG1GV1dJMWZSYkxyUmNVRVowbGNVR1FibnJFRVJGVmJ3cmRTVnhjdVdjMWx0Z0RTTy1PRnU4OEFHOFlEVDNaN05hSXJRUk5VaU53UV9DV2x6THRMQjA2cHpCQWFveHFhdE1vVzYwdmp1X25teVpMcnR4MGxDTmJtWlJEQkE?oc=5",
+          "fecha": "2026-12-23 16:28"
         }
       ],
       "grupo": "biotecnologia"
@@ -33,21 +21,8 @@
     {
       "clave": "AAPG",
       "nombre": "Ascentage Pharma",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Ascentage Pharma to Present at the 45th Annual J.P. Morgan Healthcare Conference - Yahoo Finance UK",
-          "fuente": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUVZDNkFSWU1iZ0Vhc0oyTEhmeVhmSW1CYjFQX2xOb1hUMzRDYk9IeTJqcVNZSWtEckdvb2JFWGM4RTV4X1d5OEt2LVdXdUFfSHB6U3RjYnQ5bHpURW5OM24zZE8tNERUTDNpVFd4WUZXTG9WVzVHenFwUXNoYlp4cjU1VGJ5RE9rbnp1dkNR?oc=5",
-          "fecha": "2026-12-22 16:21"
-        },
-        {
-          "titulo": "Ascentage Pharma (AAPG) ASH 2026 Data: Lisaftoclax and Olverembatinib Show Early Clinical Activity in AML and Pediatric Ph+ ALL - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZ0p2aXhVNlY4bnBwWW1WODBZVEt6OFVZQXU4RmsyQjhRMkZDX0syRjNoNHk1NGpxV2hRb3I3ZUp0amxLcU9YSXRTcl9QSUNLWm9ueXhXZDJ1TkFVeHhYdHBFaTkxekJSVWRvdmpuSFdqQWhhbGZjRlNhaXRHcDJIbndHR2FTMHJxQWpsRE44QlhjYWpwOENIdFM1WFdMTDZmNkxHNmdpdHFzSElGbTMyNHRBRTZNLWNXSS1ZZmRkdkh2d3QzNk9hcVhtWWFwakE5dUhtNXkweWJoN3RLQnpJYUgzT0hPN0xZVk1UZlF1RFZaY2RLWkR0Q09ReVk4emdIUFZTblVVbDlEUDMxOU1scUN3cDV4LXRrLWg0SQ?oc=5",
-          "fecha": "2026-12-22 12:46"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -80,15 +55,8 @@
     {
       "clave": "EWTX",
       "nombre": "Edgewise Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Edgewise Therapeutics CEO Koch Exercises 12,000 Stock Options - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGpMQnJtaHE2RkZxX0pfdmd5NmpWTktPTnlWQUJ4ZjhnZkNiV3FHeENvNkZrQ2ttV2p0NXVXSXE4SmUxZ3RVdkJsd0JES2FvYXVCQ0ltc0ExMzRtdUJKQUxtZS02WWtfdldvclloU1lZU1E0Q21MMmVCV1M0NWdEalhxbUduazk1dlNBTWkxV1AyRXQ0TmFrbjNKU2xXeGlaOWZXY2pXUW9yd09OSktpU25iNmxpR2ZUQW9V?oc=5",
-          "fecha": "2026-12-22 17:17"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -121,16 +89,16 @@
           "fecha": "2026-12-23 19:09"
         },
         {
-          "titulo": "Form 8K Faeth Therapeutics, Inc For: 23 December By Investing.com - Investing.com Nigeria",
-          "fuente": "Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZXUEl5N3NYcnVpNzJsMTdyVUllaGs1djEzTTJiWHZWc1prc2lDYkdvOE1JYUgyRHlRMHpZNnlOU0VVS1p3czBHb2FIVERPUlRqallsLXRIVWV3Ym9DeWZXSVF1YzJscWo0TE9iaVlRNmh1TmhheWpqbkI2YU13ZGt0WU9KS3g3LXUweDZfU3M0emhZY2ZVQXE3aVFVa2xJUkFOZHdhbW1qTEU?oc=5",
-          "fecha": "2026-12-23 18:50"
-        },
-        {
           "titulo": "Faeth Therapeutics CEO Anand Kiran Parikh Sees Stock Options Repriced to $7.80 on December 23, 2026 - Kalkine Media",
           "fuente": "Kalkine Media",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQODQ2eXVWTFlGZEVGN0UtUWgtaFlPU3U2SjRNeThEYkdSSEM1dFJWTDYxNWNMNklnemduM05mVDJ4UEw2WnRyRU81RERXbm1RYWE4bUR0R1c5UHdKNzRFek1LYmVFUURhWnV2SGJSMmxKd1pqSVk5M2l0aC1EU3VCVDhXQVFYVGNqdUZScmV4T0JETmxXdnFSRkZSNXhHT09aaEptVlJGYUp2ZDNOOHJMOHdsZkliMmUwODRHYTVKSVFLZExzVUN3VVpMZkhzaFZleDRtUnFxRVZ6Q28?oc=5",
           "fecha": "2026-12-23 17:18"
+        },
+        {
+          "titulo": "Faeth Therapeutics reprices employee stock options to $7.80 per share - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjJzT1RZclJfR0h4T0VfcEFQQWkyVnk5Yko4anB0ZFJfTmU4Y0E1MjhQLW5TN3ZaVXRYbGVuOWNJZXF5bDEyYjdzSkVmX3NMRTJoaERla1dIam1wdG1SYmpQaFRNWklhcE9DUVNEWTVqUjBJWFN6MzBnUjJ5RHdvSzd3RlUzQUdfZTBmQ0Frd2cyNVJRdG9lNGJKUHVrV3djbF9SdnpUUXhSMGlrMWF0OWFQdkVnYVVjWGxlUzBwX2Y?oc=5",
+          "fecha": "2026-12-23 17:02"
         },
         {
           "titulo": "Faeth Therapeutics CEO Parikh Reports Stock Option Repricing - StockTitan",
@@ -171,27 +139,8 @@
     {
       "clave": "PVLA",
       "nombre": "Palvella Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Palvella Therapeutics stock reaffirmed Strong Buy by Raymond James on DSAP trial start - Investing.com South Africa",
-          "fuente": "Investing.com South Africa",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM0Q3emdyV0pnanlYcG9fN1Z0R1d4SFpnZ3puY1pLc1VQY3RmYmwwZ1NtNXk0OVAtYUp4ejBQU2IyT0VNd1o5TXZRT0pFdXpTbUJ5ckNWTF85N3M5QTJpeDQ3Y01EMFh2R0M2bjJ1NnJCZXp6bXVhRHlWNGxlc1ZXZWVBT3RFZWtZX2dIQ2dlV3hIR3lURGdxT1doY1ROVHpldWh4LWZCWnludko4Y1hsaHVCdnM3WjNVWkxPU0VKSmdJTUg5NzdVMy1pajlkMEZ1Wm1oT2NrSFYzWWdzODdVWg?oc=5",
-          "fecha": "2026-12-23 03:18"
-        },
-        {
-          "titulo": "Palvella Therapeutics Seeks Up to $350M Shelf Registration - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbll3ZUp4MFQxdmhXdVJtckZ4bXRGN001UGZXaWJnem9RSjNGVDR5U2ZiY21MWU1PLWNNVmtiUXBuSUttR1FuWWkxN3F0a2lTSDAyY2xlRFMxX2FieGptdk5ROFRISlNXQk5HWV9UX0N5c2NiY2hlenBVOVZBcUZfV1oxamt6Sk13WlVld1lLdzUwRGpDVGE1X0lfZzRYSUdiTG1pSEx4c01ROTM0aWpsZTZ6WmFnaXdzUUN0TA?oc=5",
-          "fecha": "2026-12-22 16:46"
-        },
-        {
-          "titulo": "Palvella Doses First Patient in Phase 3 VIRTA Trial of QTORIN Rapamycin for Cutaneous Venous Malformations - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPemowS3B0dDE2TWFzVmdvWUIyMGxKWlFENURwM1A2dE9VaHpvRjd3OTV4a2JyclV6T0pOdTJ1YlQwOTdZX09ZQzZZSjkwd1dERGdUaDY1c1pCM2dxSEswdVZVZTJjblo4X2lhZEo0NTEtZFpUbzRlN2g2RkhwMEhLYm5JUW05bjY1X1otYlZYTTd1X3h5Q0ZwblFsS2RqOHN4M0oxZHV1cWU2NTZJbllPZzl3NlhrTXVlNDc4RXJWWmdweFZPdnA4REc2eDVKb0V4aE9CNGN4V3lTVzBGbWxzUzc4ZERMVmxTNkcxSThGOHFzWUIyaUNhdTg2dkRzUHRJaExMMXZHbXFINGk2OWVGdXItcFAwSWc?oc=5",
-          "fecha": "2026-12-22 13:07"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -200,16 +149,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Relay Therapeutics (RLAY) Could Be 18% Below Fair Value On FDA Pathway And Phase 2 Data - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFdHN2xSRG4xRkdhYTNyUkdpbThGa2tqNVh0c0F5bXZXU3lPaDhkck5VQ0xHUTJIU21LdU0tbTRuZU5iRzBUVlpvdGNBY1lTNU9NWEI4NkgweFBzRGhQMXotaWEzb1BjVlJuNzhSWVh0TnZPeVc3NWVMWndwczgzQkdrNC1OSFJGc0VFSjI4N2tDR3g4YlJzaQ?oc=5",
-          "fecha": "2026-12-22 23:18"
-        },
-        {
-          "titulo": "Relay Therapeutics Chief Corporate Development Officer Sells - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUg0V3F4YXBxVC1IUTlZaG9iMTZQNThDazdxbktFNmgxNl9rSHlxSnU0d3lYaG1aYnlWekR5WVM5WjU4TjVDSXBNTFExSUhfQ2hGMnRXYmFQaGNYaWMxVzU3Nng5RzQtLXhhUUVvNXF2SDdDb1RMRGFXT2FyaUVUM2Q3ZGsyUFRvQzVSZ0NTalpSd0NBTUFCcUpham5oMDd3MEVuWGlWTFBMbHN6ZkxCNzljNmxycEU?oc=5",
-          "fecha": "2026-12-22 16:22"
+          "titulo": "Relay Therapeutics stock: zovegalisib data support FDA pathway - AD HOC NEWS",
+          "fuente": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVh6Y2luZW1hT3FLNFFjbjJJNE0xMU43bEp5Yi1ySFFuNGFoMjBObjVXZjV6OFdaWHRaajZQT3Q1LW9fWDJ5b3B0WlRlZnRmS3ZZTHNRZ0dPazdQM2hUZXctMTNKdTZJYnBxcjV3WE5yd0NsdTN0ekM3dHdsVGZDY2FDcDl1RDFzUHRYeGdBRUxlR2p1U0dnMlNDTU5nbVN2TzNkczJ0Tkt1MDcwZnVGZXU4aWdEeWRwUDlUcQ?oc=5",
+          "fecha": "2026-12-24 18:14"
         }
       ],
       "grupo": "biotecnologia"
@@ -219,6 +162,12 @@
       "nombre": "Revolution Medicines",
       "estado": "con_noticias",
       "noticias": [
+        {
+          "titulo": "Rasonque: Revolution Medicines pledges to accelerate access in France - dukagjini.com",
+          "fuente": "dukagjini.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLS1UX3h3Tlp4TXBKdjd6Q3JoMF9tVFRRc3FtUzBnTEg1TDhpbDI1dTFNT3l6UnVZMWd4RExyUkF5WGhmVnZRX0NoNG9uNzZtUWxtSkZkWDBDRzd6SXRScVI0RFFXZHdzYlRQOWY1TTM5eEdmNXJOS0h4d0ZneW8wSDJTTTRyUV9BN25FX0NGYjRpbmlhYmhSdlp0SXgzOGhNbUE?oc=5",
+          "fecha": "2026-12-24 14:14"
+        },
         {
           "titulo": "Revolution Medicines (RVMD) Stock Looks Overvalued Following Its 6x Five Year Run - Yahoo Finance",
           "fuente": "Yahoo Finance",
@@ -230,30 +179,6 @@
           "fuente": "Stock Traders Daily",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc193cy0zZER6a0M3V21RSWh6c1padVNjbDUybnVFemFiRHQ5emRCU3hWaWUzdEhlMjRmMzhNbURGOXViTHJlWE0tUWxRd21BRjVvN0pTQXREZHB3WHFNMkU5c0lTMFpjejNtUmh4R0lyQ2c4LS1vTUpUZm5yZ1pmdUZFTnVsSkducTNjbFJ4c3QybW92a0pSWmVFWjhNalBQS0x6MVRqUmp5dHFuQWVBZm9pUEZraUpUWUhJUnBrNGJNTkU?oc=5",
           "fecha": "2026-12-23 19:58"
-        },
-        {
-          "titulo": "Revolution Medicines Inc. R (42Z.HA) Q2 FY2026 earnings call transcript - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnN5NkE3RUtzdnBFV3lFN3dZWEwxQVBWUTR5NXFvaXZsLWExakcwdEZPTkdNZnNranpxckphbks3M3BJNk85RWpwSlFBRHAwampKVlFnRnFJcjZlaDlPNmhHcFFfTm81eEFaS0p6ZWZXUnpqSmJaTDlBV1BDeFlCY2l6bnhpMWhsTm5NSmJwT3prZw?oc=5",
-          "fecha": "2026-12-22 21:49"
-        },
-        {
-          "titulo": "Revolution Medicines Chief Development Officer Sandler Sells - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemZERG5nc1l6TTFneGRMNHdYZ01qTXBxV2NYYzA2aGEwdlQ0OGJZNVVuMWZiNnk1bElwOXF6alBNemRrWTZlcExIaFhGVWcwVGFwVEthejRLUjJCTnVSbzVSQ1FSTnVjYWVGNE1FXzB3cm9vOEs0WWNjc2J1RTVseWFWelgzY2JUSVVVa2d5UHFxZ2Z6eGJERTZOMVlkQ18wVGFwREttUG5ob0JDUy13T3E5YUFZLUdPVFE?oc=5",
-          "fecha": "2026-12-22 18:00"
-        },
-        {
-          "titulo": "Revolution Medicines Inc. R (42Z.HA) Q4 FY2025 earnings call transcript - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMS1ZZkQ4RzRrbUJVdUJDcVdGMDAtVzNXWUFXS1E3ckhNSXZSZ211WTBoNzJBNzdpSTN5Ry1VT0NfcV9UaTVLZ29HN0RBbGsxNjU5UHMzRlkzWnExRVpDZmN2aFcwVmZLcG9tV3pXYmZWUHpYeHF4emloTjZPbWZGWS0yYUd5RkVIMXQ1YnViOTJZZw?oc=5",
-          "fecha": "2026-12-22 16:52"
-        },
-        {
-          "titulo": "Revolution Medicines Inc (42Z.HA) balance sheet - Yahoo Finance UK",
-          "fuente": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14b0VROVJGZk5zRHBpWWg1YldZV1pGdFduM0E1d2kxV2VkTFF5Umx3bHM2LXhaNzF2T1E1b0lxbEloa0dCNnpRNG5GdEFESGE1NFdjUVp0bFpKUzVvZTJTMV9mVEZrMjg?oc=5",
-          "fecha": "2026-12-22 13:02"
         }
       ],
       "grupo": "biotecnologia"
@@ -264,52 +189,16 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "AstraZeneca's $10.1bn Rhythm Deal Lands Inside the Worldwide Healthcare Trust (LSE:WWH) Portfolio - kalkine.co.uk",
+          "fuente": "kalkine.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3J0blpCRFNvT2NaTGkwRkwzRExwMlBnVHFHQ1lFMm9YdFBCaWFLVGZfcEpJeWltNlY4UGFLekNQOTN1OUpzSV9FenZLWjJCdUUwT3BrSTA4TnhPNG5yMnNWVDJjVVRGSUxPV19ybnVVQS1kSjVDQTBuYVJNT0NTWHBlQnc0OXVNV0RrT0dZNTN1U2JoeTZ0RjBkcWZoMGdzVWd2bDVRQU5oOGZXYkg3R25FMExLVGlMaGdWUG9NTVNQSWlQQ0hv?oc=5",
+          "fecha": "2026-12-24 07:18"
+        },
+        {
           "titulo": "Avoiding Lag: Real-Time Signals in (RYTM) Movement - Stock Traders Daily",
           "fuente": "Stock Traders Daily",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWks4alhsdFN4VHhNZ0dmNTU2MThvTEN2MldWbldvVVhUQy15OXE2eXpKWXlXcnZMd3VKQ05RUFhGYnRWT0psUDBEYkxwcHpoa2xwdGJLZjlUUTY0Vk95V09RYlYtbFk1SVJCZkZaRXlCcFVUanVtRzJzOWRBemhldkJHLUlnYnVBV29XOWxQeG9ITHprU2oyd203eFpWNmFNRjdtaDZTandjb19MdmdUQkp1TFJhTEJFVzc1d2o0SWx3VzF4Uy0w?oc=5",
           "fecha": "2026-12-23 20:26"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals DEFA14A: AstraZeneca Acquisition Update and Investor Risks - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ3dYTnFhRzN5ZmlfMm1pcUFuOXlDejltZVdGTk8tTXZBSTd1MGpibTAwUDN3S0ZWdmhUN2pYdE5HZTljN09sbzhUc3lJUDB3cC1ZcUZXU1dsSXRvWTdRSjU3VlQxNlpiODNOSlRPTGxLVGlzb1E5dkRaMW13eTFZdElFOU9kUTVwelYwbFNBOUJIOGxtbl9vZkJpRUdzZUdNMGxzQmVqa3VybkZyTzBMQ3BfOXl2eFlNQ1c3d0FHTGozRGYySTFxbVc5cTY0blJZYkxiMUlMS0htb3VaMmRxTWNHZWJVRXB3azVKemM0aGlpQ1lR?oc=5",
-          "fecha": "2026-12-23 10:36"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals to Be Acquired by AstraZeneca: Proposed Deal Details and Investor Risks - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWjNNeThWTXN0UlZ4Sld5aWktWVhaa3ZEekp0Qm4taHpTdzR4Y01KRG1TTzhMRndIcThBem9qUG1jQVVoczluamUzZ2VhcFNEcmUxVHdMR0o4MVBJdTdKazJBUGczVTNDUlZrUklIY0thcmk1WDA0Z2ZGUV9SSDRaSnphdUl5T2Jvd19GTzJuNC1lU2xTTzF4OVlPSXBPdHhiMUN3SzBRTXVvaTBVV21EelVqdW11RGtBa0FPUFk3ZFdDRU15YzlCZ29uRjFWY1phNDBGQ2ZBTWYzV1Q3bjFvOEdHZWZUUGExMzNoNndmVTBuMjl0X3E2SzJ6WFpEMm0wdEZFd3FB?oc=5",
-          "fecha": "2026-12-23 10:35"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals DEFA14A: AstraZeneca Acquisition Update and Payor Notice - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTVdWczlHS3ljVEQ4ZTZFM1BnSUlXYmFxSmtScUZHaFpVc1BIcG8xaF82aHVtcW1HRnNwY1ZTVV9qR3hIVTd3TmV4cnY1UUplWmNqbE0xbDhqVVUzT3JRdHIzOUtaNFRCSmg4cDExZnBQY1F3Z1RjRVhrWkJUOTd0dkJtaDBOSUVZS0V2YV9yaDNYYTFiLTdPT1FiSkZJUWJNZTZlVUxvb2ExN0NVSlpfZkktWm5fRmZINkdxM2tzdkw0TWdYRjlKSHpfUWZiQnhMZ1BjRUxucnpzTVBMREFVQXZxb01oX01oNThGVUNNMk1ndw?oc=5",
-          "fecha": "2026-12-23 10:32"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals (RYTM) to Be Acquired by AstraZeneca: Proposed Deal, Timeline, Risks - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWW5QRGtZcDFjYmlBX3NLYlNWcUlTd0dGOVgyN0tDYWl6cU5hZTVmMDE1MFJ0TGJ1czRTVV9MRHhScHI0ZkJEa0paanFKNWlyU3NzZ3JsaXVDVUdNOU5sSElidjJ1UGF5REtjazh4Yks5cENnRkNBb3Fpbk8xRFdqOUhsNU9hZXRsVy1vTFEyNWdQcDFEVndUNHVuYUR4cmFDQXVNWE9yajR6QWN3c1lMX1gxUVJ5M0dKdjBuVEx6SGM1RGdSRUxSdW5UQUZERHhjeERyeTRnNzVSZFNHeEhHY1hTU09wTERrZkZDN3lSZmlYc0JUUzlPc1hyTkM?oc=5",
-          "fecha": "2026-12-23 10:31"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals (RYTM) to Be Acquired by AstraZeneca: Definitive Agreement Announced, Closing Expected H1 2027 - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMzFRVndsUlNNTXJ6ZVZGbW5SVkdZMUg0OExUWndGakZNRlNxSy12YjNQQmpUSTJaaTA2b240Znk4d09JMnJZazVDZmcwby1SY1U2VDV0WF9RUDE1alJkSWNsaW9aRmhuSEVqb0M1dVNjaHo4RGVDX0N1T0prdndJY3lFbDVtSm5QeHNQR21xdG5MZTN4aU8zUlBKNVRGUFhDOHZrYWNHTEhoQWFhRUNhdFJ4cm5rVE9MTEFfZkdKb3dDUHFxX04yd2c1SEd6b2I3MnVJemhNVkRHb210VFZNcWhmYkIyZW5YS1hwOHVlWVBGVmd5N3NyYnhMRUJ0eXBiTUw2SDlxZ1p0Ukx0ZFBpNW1sSlg4SVJ0QmRYZQ?oc=5",
-          "fecha": "2026-12-23 10:30"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals DEFA14A: Definitive Agreement to Be Acquired by AstraZeneca — Proposed Transaction, Risks, and What Investors Need to Know - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPck9fajlMR1JWQUNmNDBfWHZuSk9rRy1XeEJBSXRfWVRGaUhXb0tQQlZ0UUFmMldRcExXU2hBaGM0NzNUdVFzOWQ0MDJMZVpyNUViTmlDanRPTFV4SG85MDA1NzdRQ0Q3Wjh6ZFVoOUQwWEhjU3pUSnotYjhqMExoa3VUWTkybURKNlFNRm53ZDNCUDhtRFc4dzZkanZrYTkyOW9fa3RlWnJFdl9vTjU4aGptRGRCV2FOeDQ4ZW5MNGRGT0lTLTM3ZllwdFVMZE5BclpSd2w0Vks0aE9Wc0hCY1RoeUhIekVjM01ZRUl1ckpRNjgwSkxsOF9kbWxteGRYd1pMMHlXYlJUUzhDaXRmSG51TXhBZTQ2Z2NzVw?oc=5",
-          "fecha": "2026-12-23 10:28"
-        },
-        {
-          "titulo": "Rhythm Pharmaceuticals to Be Acquired by AstraZeneca for $128 Cash Plus CVR - Minichart",
-          "fuente": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY0l3S2RpTDFmVThFa20yc0pHeHoxdV95Z2xtZjM2dWRVODB5TWRBbkNneGxiZm1zcXA4cjlUQkpqeHhwaHMtU1dFaTFlQ0FBNkVHMVBFemNOZTY5c0haekgwandSV2FDQmV6MEMtajBjbElZZ05IOXVnWjN3QUIxS2FqTWwyMFZ3Rmo3dmJuUUFocXlFQVloa0NDek1Rc3BibjFVSEJra0V0bC1WSm1wRHAwLXNuU0hjWG41WlpCQTVXZHd6bnNJcTR4T3E4WWdZX1R3dUkyTEZkVWpOM1J6NEdHTjBZZF9RY2VsRw?oc=5",
-          "fecha": "2026-12-23 10:27"
         }
       ],
       "grupo": "biotecnologia"
