@@ -50,8 +50,8 @@
     },
     "BVC": {
       "valor": 16900.0,
-      "cambio_pct": 0.96,
-      "fecha": "2026-12-23",
+      "cambio_pct": 0.0,
+      "fecha": "2026-12-24",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
