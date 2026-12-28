@@ -1,5 +1,5 @@
 {
-  "actualizado": "Dec 21, 2026",
+  "actualizado": "Dec 28, 2026",
   "fases": {
     "Phase 1": "First test of a drug in people, usually in a small group. The question it tries to answer: is it safe, and what dose can be given without causing serious harm? It does not yet try to prove that the drug works.",
     "Phase 1/2": "A study that joins two stages into one. First it answers the phase 1 question (is it safe, and what dose should be used?) and then, with the chosen dose, it starts answering the phase 2 question (are there signs that it works?).",
@@ -12,7 +12,7 @@
     "Approved (China)": "China's drug regulator has authorized selling it there, but it is not yet approved in the U.S. The remaining question is whether it can be approved in other countries, and for that the company keeps running studies, usually phase 3."
   },
   "panorama": {
-    "actualizado": "Dec 21, 2026",
+    "actualizado": "Dec 28, 2026",
     "companias": [
       {
         "nombre": "Arcus Biosciences",
@@ -112,7 +112,7 @@
         "enfermedad": "Microcystic lymphatic malformations",
         "hito": "FDA deadline to decide on QTORIN rapamycin",
         "hito_fecha": "Feb 28, 2027",
-        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html"
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/22/3425870/0/en/palvella-therapeutics-announces-initiation-of-phase-2-pelas-clinical-trial-of-qtorin-pitavastatin-for-the-treatment-of-disseminated-superficial-actinic-porokeratosis-dsap.html"
       },
       {
         "nombre": "Relay Therapeutics",
@@ -169,7 +169,7 @@
   "calendario": {
     "mes": "2026-12",
     "mes_texto": "December 2026",
-    "actualizado": "Dec 21, 2026",
+    "actualizado": "Dec 28, 2026",
     "eventos": [
       {
         "fecha": "2026-12-01",
@@ -290,6 +290,22 @@
         "evento": "AstraZeneca agreed to buy Rhythm for $128 per share in cash, plus up to $14 more per share if a regulatory goal is met; closing is expected in the first half of 2027.",
         "confirmada": true,
         "fuente_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+      },
+      {
+        "fecha": "2026-12-22",
+        "ticker": "PVLA",
+        "tipo": "Other",
+        "evento": "Started PELAS, a phase 2 study of its QTORIN pitavastatin gel in about 10 to 20 adults with disseminated superficial actinic porokeratosis (DSAP), a rare skin disease.",
+        "confirmada": true,
+        "fuente_url": "https://www.globenewswire.com/news-release/2026/12/22/3425870/0/en/palvella-therapeutics-announces-initiation-of-phase-2-pelas-clinical-trial-of-qtorin-pitavastatin-for-the-treatment-of-disseminated-superficial-actinic-porokeratosis-dsap.html"
+      },
+      {
+        "fecha": "2026-12-22",
+        "ticker": "PVLA",
+        "tipo": "Other",
+        "evento": "Filed with the SEC a shelf registration (Form S-3) that lets it sell up to $350 million in shares or other securities in the future.",
+        "confirmada": true,
+        "fuente_url": "https://www.sec.gov/Archives/edgar/data/0001583648/000110465926140144/tm2632163-1_s3.htm"
       }
     ]
   },
@@ -600,7 +616,7 @@
         "enfermedad": "Microcystic lymphatic malformations"
       },
       "que_hace": "Develops gels for rare diseases of the skin and blood vessels. QTORIN rapamycin is applied to the skin in microcystic lymphatic malformations, birth lesions that currently have no FDA-approved treatment.",
-      "estado": "In October 2026 the FDA accepted the application and granted priority review; it has breakthrough therapy, Fast Track and orphan drug designations, and in its phase 3 study SELVA it met all six efficacy goals. In December 2026 the first patient received the gel in VIRTA, a phase 3 study of about 40 people with cutaneous venous malformations.",
+      "estado": "In October 2026 the FDA accepted the application and granted priority review; it has breakthrough therapy, Fast Track and orphan drug designations, and in its phase 3 study SELVA it met all six efficacy goals. In December 2026 it started VIRTA, a phase 3 study in cutaneous venous malformations, and PELAS, a phase 2 study of its QTORIN pitavastatin gel in about 10 to 20 adults with a rare skin disease (DSAP).",
       "hitos": [
         {
           "texto": "FDA deadline to decide on QTORIN rapamycin",
@@ -619,7 +635,7 @@
           "fecha": "Mid-2027"
         }
       ],
-      "fuente_url": "https://www.globenewswire.com/news-release/2026/12/15/3421454/0/en/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations.html",
+      "fuente_url": "https://www.globenewswire.com/news-release/2026/12/22/3425870/0/en/palvella-therapeutics-announces-initiation-of-phase-2-pelas-clinical-trial-of-qtorin-pitavastatin-for-the-treatment-of-disseminated-superficial-actinic-porokeratosis-dsap.html",
       "endpoints": {
         "estudio": "SELVA (phase 3)",
         "items": [
