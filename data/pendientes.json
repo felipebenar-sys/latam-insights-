@@ -1,28 +1,28 @@
 {
-  "fecha": "2026-12-25",
-  "generado": "2026-12-25 12:40",
-  "ventana_horas": 48,
+  "fecha": "2026-12-28",
+  "generado": "2026-12-28 16:27",
+  "ventana_horas": 96,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
     {
       "clave": "RCUS",
       "nombre": "Arcus Biosciences",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "RCUS Breaks Below $17.55 Support - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm9iaEg1RjJnVDlzNTR5TzdKU0FIMzctQktVMWFGYU1EWDg4dElLY3k0eFZmd1IzeUlLQU51eG1GV1dJMWZSYkxyUmNVRVowbGNVR1FibnJFRVJGVmJ3cmRTVnhjdVdjMWx0Z0RTTy1PRnU4OEFHOFlEVDNaN05hSXJRUk5VaU53UV9DV2x6THRMQjA2cHpCQWFveHFhdE1vVzYwdmp1X25teVpMcnR4MGxDTmJtWlJEQkE?oc=5",
-          "fecha": "2026-12-23 16:28"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
       "clave": "AAPG",
       "nombre": "Ascentage Pharma",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "AAPG Breaks Below $15.91 Support - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTZBT29lRlJFdWI3SFRrZ3QxZUxjOEJvYUdDa3R4QlM0SEtua283WlNKMkxXSWwzRWNiS0tHVnozOFVyd0x6TDNxSTNyWGlqZ0lKUm5YaXVxQmZWS05sRml2clBWOXpyZXpGQVhTWXU3cG05OWx2UndCRjFNcGhjRDU4MW0tdlpZZVY3cWlWMldaOWk3LUNGWVppWE05ZDJHMzcwMEZSWjZZbW51dmxzTjE4WmFBaFJfM053S1RTTWJEWERGREhJ?oc=5",
+          "fecha": "2026-12-27 00:06"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -38,16 +38,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Cytokinetics Callos Sells 681 Shares to Cover Taxes - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTNGdVJZUzI3OTNqVWdUX0ZXSWtkSGJxUHNHZFBUbUVxQ2cxWkdDRjZvV2FBQkJiUEV3ZGpqcWMwRks5SUJjcW5Mb0dFbE9Oc0piT0YtX3Q1SjVUcEpYSVg2WlVIWjVyVWxYTnhJYnplSjJDU09KVlhYakQ1M2ZNdXIyTlp0bzUtRVNESWJMbTR5dGFETGR2VlJGX2Qxdmw0d3hmZS1UWW9rV1hPVlJB?oc=5",
-          "fecha": "2026-12-23 16:39"
-        },
-        {
-          "titulo": "Cytokinetics’ Malik Sells 1,026 Shares to Cover Taxes - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTllpZGpFUVE4aFVWTU1LOVlDWjRGemNlZHpMQmJ0NXllSk1rWDVfTGs4Um5kS0g5M3ppa2c0SUoybnV6T0xNTWxRWmJkWG0tcHNBVlc3b1JOUTN1eGRyakEzT0VHZkE1cjA5VU5HMFhkejRGa2JTR1VtVmxRRGpUbDBaSzZ0ZENYZ0htbVBMcERUVnlRa3dTWTlpRUVldU5MS0tDRFNxZFBTanJGc2Jr?oc=5",
-          "fecha": "2026-12-23 16:32"
+          "titulo": "CYTK Breaks Below $53.61 Support - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVW9wUzRzODVjYUp5X3FQOVVZRzBBclhwQXNYX2N4WHRxdno5UVZjSndNM3hfY3lEcHdwdFRyVTdSR05GTFNramR4Vmo3SGdNWmlIQm4xVHI2bEpvbG9VVmdoWUJZMEZMZTg0SXAxckFEaFY5ZnAwT3Radlo5S0pFUTdyYkRZX2JGZlRYVkJEQ3pwWFpqSXhfM3VrenRpekFaXzIzWkRuM3MzSG5WcWtEYTV0cUhQU2x4?oc=5",
+          "fecha": "2026-12-26 17:18"
         }
       ],
       "grupo": "biotecnologia"
@@ -55,64 +49,28 @@
     {
       "clave": "EWTX",
       "nombre": "Edgewise Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Edgewise Therapeutics Director Russell Gifts 6,775 Shares - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHFHemY2dnVsUXlUNzRJRmFCZmVJV3F1aW5hNEQzT1QzYVAtRzZ2MDFWcUViVWktNkNHV0I1SERFaDl5eG1tcmxSTmx2MjlrR3ExVlNfaWhLVERWUXJmMmkwSnVEQ19aclcwWVJ2cHhRZ3d2WXRZSDJIVnZXWmNQZGQ1OW1RVDZoaGJUS1J0dGFvSHdJWGxLUmZSejFIRWJPMzB0OEpsM21BOFhvcEx0czd6TEtIdFlST1hJ?oc=5",
+          "fecha": "2026-12-28 16:22"
+        },
+        {
+          "titulo": "Is Edgewise Therapeutics (EWTX) Reasonably Priced After A 278% Run? - Yahoo Finance",
+          "fuente": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPblhSQlNDVXEzekxuaDE3bE9BazMzdkFXSEdoNV9mVlZhQkQ5SUQxRXhPNmttaTFfYV8wQ09PaDJxZVY0XzVObFNINlMwSV9IR2czcHh1TmZ6ZnRacVd6ZlJoSTZIUkNsTkRIaXE4RzQ2YWM4bEZCc0tBd3pzTjJNVEc0Q2pBS3pjQ0lVRjR4SHpnd3YwZGpIZ2RWYlFVdWdOT3BYamc1Um02UzR4UVE?oc=5",
+          "fecha": "2026-12-25 19:12"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
       "clave": "FTH",
       "nombre": "Faeth Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "FTH SEC Filings, May-Jun 2026 - Faeth Therapeutics, Inc. Filing Archive - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wUVJDVlZFZk1qTUl3VGhTMi1NQTkwY3VrMU9jNFgxVVk1ak56UGphVmJVNHBWTmNaWUw2dTNLVF9ZY2R1VnVWM3dVVjRaZDgxM0d3b194WGZzeTBPZGVLdUR1amo?oc=5",
-          "fecha": "2026-12-24 02:41"
-        },
-        {
-          "titulo": "Faeth Therapeutics (FTH) CEO Parikh received 1,239,305 units - Quantisnow",
-          "fuente": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOE9fODNNaXhQdGtDeEVZdjdqUU5VRkM4dDBFazB4Tk5GdV9hMUxVY3VUcVBUNGVXcWYxcnJEOTZncUtma1cxWngxZkN4ZGtUaFVfSzhJOHNCSlhsYUNHR1B1NlNqa3d4dHpqOUp0YUdxWnh2RFZDcndVVmpnZ05zeHdqbUJ3ZndTSDR3SXh5TzdrdzZvckZURWZwWDFlWlJEWlBGYXJZdk9KbTIt?oc=5",
-          "fecha": "2026-12-24 01:21"
-        },
-        {
-          "titulo": "Faeth Therapeutics stock: SEC filing details officer compensation - AD HOC NEWS",
-          "fuente": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDk4bTdOMEpsYVpCcUFRakU1T3FKc2RYTmhUUnFqVjNfQjNUZ0ROTHo2Yjc0Z0hwRHN2TnBncnRWdTUxNkpPZWljcWtXSWdzdlQyRTBCX3VXOTFBZE1UY0g0V1duUlFtS0lOaV8tREN5cmR3eFFWdXJTczdOLVBnTkczemIzcjItMVVXaG16eTJGcUhabko2TU55aTM5WkVCX1F3NHBLMmhXRDEzdGFmTWpVY1N4cDB6SnNKTDAwZks?oc=5",
-          "fecha": "2026-12-23 20:35"
-        },
-        {
-          "titulo": "Faeth Therapeutics, Inc. Approves Repricing of Certain Outstanding Stock Options - Nasdaq",
-          "fuente": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTXlXQko4Tkd4blFleHlKaThaa1F3VHFVcm9QR2FKWFRxSFBkejZjMy10WVB5VldtRUNmX1dKemdxa0F0cHo4YnA5NFZYT0ZGZ3l0aERqVUNrd2VHZXhkSE5xdWNEMEp6TDBnZnpPbWRTdDFDY3ZSS2ZBRnIydUhKY3FaUlIxbk5QM09YbW9mR2l1SWRrSHpzNW5nd3FkZXB0YmJrb3BfSnlOZk0?oc=5",
-          "fecha": "2026-12-23 19:09"
-        },
-        {
-          "titulo": "Faeth Therapeutics CEO Anand Kiran Parikh Sees Stock Options Repriced to $7.80 on December 23, 2026 - Kalkine Media",
-          "fuente": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQODQ2eXVWTFlGZEVGN0UtUWgtaFlPU3U2SjRNeThEYkdSSEM1dFJWTDYxNWNMNklnemduM05mVDJ4UEw2WnRyRU81RERXbm1RYWE4bUR0R1c5UHdKNzRFek1LYmVFUURhWnV2SGJSMmxKd1pqSVk5M2l0aC1EU3VCVDhXQVFYVGNqdUZScmV4T0JETmxXdnFSRkZSNXhHT09aaEptVlJGYUp2ZDNOOHJMOHdsZkliMmUwODRHYTVKSVFLZExzVUN3VVpMZkhzaFZleDRtUnFxRVZ6Q28?oc=5",
-          "fecha": "2026-12-23 17:18"
-        },
-        {
-          "titulo": "Faeth Therapeutics reprices employee stock options to $7.80 per share - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjJzT1RZclJfR0h4T0VfcEFQQWkyVnk5Yko4anB0ZFJfTmU4Y0E1MjhQLW5TN3ZaVXRYbGVuOWNJZXF5bDEyYjdzSkVmX3NMRTJoaERla1dIam1wdG1SYmpQaFRNWklhcE9DUVNEWTVqUjBJWFN6MzBnUjJ5RHdvSzd3RlUzQUdfZTBmQ0Frd2cyNVJRdG9lNGJKUHVrV3djbF9SdnpUUXhSMGlrMWF0OWFQdkVnYVVjWGxlUzBwX2Y?oc=5",
-          "fecha": "2026-12-23 17:02"
-        },
-        {
-          "titulo": "Faeth Therapeutics CEO Parikh Reports Stock Option Repricing - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2JGQUNpeWFDS094aTJkelVrODNadTZXODItX1RyRUJuaGlhWVUtOHpNeEFqRHNoUHlPbEJ5OC1NVGVLUFRYbWZOVDNSS2c3M3VlQlV3bDJiSllaQzFOblRCRHlNT1FvdDVWcEMwYWhsaEFqZ1dUb0llLXlxQjNkN2RxVXdvcGJKUkRTUzVTcElrQnJ4MFlzOTRRWUVYbFptaFN4MnRRaF9Ic3EzOGNyS3JKczdMZw?oc=5",
-          "fecha": "2026-12-23 17:02"
-        },
-        {
-          "titulo": "Faeth Therapeutics CFO Stephenson Reports Option Repricing - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemdYRmp1T0hTRjV5SG9WWWNfa0JlaXBvVmpoeVpCV3YxYVJxUkpZaGQ0SUg5RVVFSUVDeldNeEhKZEdTWF9pWmw5QVpNNzJJWFpoUHEtSjJMWHJrU1FuZ0hqZC1oTFV3T0pPY2FaYkVkVE5hdG40d3ZKcWFydl9oTnh3dTRfOGJCVC1lVl9VbzJONjFIeUs0a2pKR2JqaUs4ZDdaclJMTkRSdXBYSEY4eTlsaGxQZw?oc=5",
-          "fecha": "2026-12-23 16:59"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -132,8 +90,21 @@
     {
       "clave": "KARD",
       "nombre": "Kardigan",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "InvestingPro called KARD’s 47% fall while Wall Street said buy By Investing.com - Investing.com",
+          "fuente": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTctVXNDNG9SOXg0R3FsdFh5a0w5WEhVaXBBWHQ2TjFWTHowd2J2WDk0WXVhcmFFYWlkaWNEajNWZDk0NmxWZzZnSjV4WjEzdzFsTUxYMEk0TFl0X1MzQ3E2TmlQQWZQa0MxT2wtNWtDQ2diNnBDM0dad2huVWhwU3k5d05mcm9kblNUU3I2WVFPWlR0cWZjUFNCd2g4MEpZbDVsOTFVMFhMcHptM0l5TlVBTnA1QmVHTDRmdjZ3?oc=5",
+          "fecha": "2026-12-27 06:18"
+        },
+        {
+          "titulo": "KARD 13D / 13G Filings - Kardigan, Inc. SEC 13D / 13G - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWTRRalVtR0U3aFpGRm9Yb2lZWVg3Z2RORnN6QnVfLVhSWTlaM05NOEF4SXI0a3RoWEtPRVRscUwwUDdpeEZwejF4OEtPQk1FbDVINFJ5bkJFTzZ3MGw5V2VQR0lydk0?oc=5",
+          "fecha": "2026-12-26 14:39"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
@@ -149,6 +120,12 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "RLAY Holds $25.35 Support - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXNTaHZQVTFwaUg3YTBubUJrMGVlR0cwMHRPSnFWY1RRd0hqR3BJYWV3Y0pVdzFXNEFGYU4wSEpwLTlKQUFCTXRWMF9rVnh4QjV3cDJCallLS1NtT1QzUnVaWEREbWxlNkNiTm91NDZZQno0N0w0N0U0UGdSUTl5bDFEZmFvQzhPRENUc255SUtJVE15X2lGVS13MGZSdk1uenBUTVlVSER5MzE2bi1Rd2ZDYzI1VTYtT1JZVWRaMXpXaHR4T0pSN0otQQ?oc=5",
+          "fecha": "2026-12-27 17:02"
+        },
+        {
           "titulo": "Relay Therapeutics stock: zovegalisib data support FDA pathway - AD HOC NEWS",
           "fuente": "AD HOC NEWS",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVh6Y2luZW1hT3FLNFFjbjJJNE0xMU43bEp5Yi1ySFFuNGFoMjBObjVXZjV6OFdaWHRaajZQT3Q1LW9fWDJ5b3B0WlRlZnRmS3ZZTHNRZ0dPazdQM2hUZXctMTNKdTZJYnBxcjV3WE5yd0NsdTN0ekM3dHdsVGZDY2FDcDl1RDFzUHRYeGdBRUxlR2p1U0dnMlNDTU5nbVN2TzNkczJ0Tkt1MDcwZnVGZXU4aWdEeWRwUDlUcQ?oc=5",
@@ -160,27 +137,8 @@
     {
       "clave": "RVMD",
       "nombre": "Revolution Medicines",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Rasonque: Revolution Medicines pledges to accelerate access in France - dukagjini.com",
-          "fuente": "dukagjini.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLS1UX3h3Tlp4TXBKdjd6Q3JoMF9tVFRRc3FtUzBnTEg1TDhpbDI1dTFNT3l6UnVZMWd4RExyUkF5WGhmVnZRX0NoNG9uNzZtUWxtSkZkWDBDRzd6SXRScVI0RFFXZHdzYlRQOWY1TTM5eEdmNXJOS0h4d0ZneW8wSDJTTTRyUV9BN25FX0NGYjRpbmlhYmhSdlp0SXgzOGhNbUE?oc=5",
-          "fecha": "2026-12-24 14:14"
-        },
-        {
-          "titulo": "Revolution Medicines (RVMD) Stock Looks Overvalued Following Its 6x Five Year Run - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVEUHdpOW44aFY5WC0zTUM1Qkl5aVZkZWFLd2tZYmkyaXBFdy12bFlDUHBxZV8tV1hXeXNQOGFmbTBWWlNlR3p3S2JtcnBTZUJTcDdqbk40TWItYnNpd2xxWS1kNGV0QVFWZUVXRk8yeXZTTmUtSThNRy1lZFp1SDBzck5BMzluTlpRUXI2WFFUZElUTnoxVnFFNzZOakd4ZDdpOQ?oc=5",
-          "fecha": "2026-12-24 01:11"
-        },
-        {
-          "titulo": "RVMD Breaks Above $182.04 Resistance - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc193cy0zZER6a0M3V21RSWh6c1padVNjbDUybnVFemFiRHQ5emRCU3hWaWUzdEhlMjRmMzhNbURGOXViTHJlWE0tUWxRd21BRjVvN0pTQXREZHB3WHFNMkU5c0lTMFpjejNtUmh4R0lyQ2c4LS1vTUpUZm5yZ1pmdUZFTnVsSkducTNjbFJ4c3QybW92a0pSWmVFWjhNalBQS0x6MVRqUmp5dHFuQWVBZm9pUEZraUpUWUhJUnBrNGJNTkU?oc=5",
-          "fecha": "2026-12-23 19:58"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -189,16 +147,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "AstraZeneca's $10.1bn Rhythm Deal Lands Inside the Worldwide Healthcare Trust (LSE:WWH) Portfolio - kalkine.co.uk",
-          "fuente": "kalkine.co.uk",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3J0blpCRFNvT2NaTGkwRkwzRExwMlBnVHFHQ1lFMm9YdFBCaWFLVGZfcEpJeWltNlY4UGFLekNQOTN1OUpzSV9FenZLWjJCdUUwT3BrSTA4TnhPNG5yMnNWVDJjVVRGSUxPV19ybnVVQS1kSjVDQTBuYVJNT0NTWHBlQnc0OXVNV0RrT0dZNTN1U2JoeTZ0RjBkcWZoMGdzVWd2bDVRQU5oOGZXYkg3R25FMExLVGlMaGdWUG9NTVNQSWlQQ0hv?oc=5",
-          "fecha": "2026-12-24 07:18"
-        },
-        {
-          "titulo": "Avoiding Lag: Real-Time Signals in (RYTM) Movement - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWks4alhsdFN4VHhNZ0dmNTU2MThvTEN2MldWbldvVVhUQy15OXE2eXpKWXlXcnZMd3VKQ05RUFhGYnRWT0psUDBEYkxwcHpoa2xwdGJLZjlUUTY0Vk95V09RYlYtbFk1SVJCZkZaRXlCcFVUanVtRzJzOWRBemhldkJHLUlnYnVBV29XOWxQeG9ITHprU2oyd203eFpWNmFNRjdtaDZTandjb19MdmdUQkp1TFJhTEJFVzc1d2o0SWx3VzF4Uy0w?oc=5",
-          "fecha": "2026-12-23 20:26"
+          "titulo": "Rhythm Pharmaceuticals announces regulatory approval for hypothalamic obesity therapy after muted trading session - Traders Union",
+          "fuente": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2hMcjdab1hyRTA4dHlXNEVjNHZtdE1sbS1ETC04eWctRUw5OGhOZWM0SFcwS1V3Y2dmeWdrQTVGOGRmNHQ1LTZQRmg5TzFrc0lqckVjREE0anVaTVpwQ1R0WkFBbm54NFg4dTJZdGFZamNzeFVNTUQybzFPRXlXck1Md0xlYU1kSUFPb3ZXLXZIVWx3blRHQTNB?oc=5",
+          "fecha": "2026-12-26 10:04"
         }
       ],
       "grupo": "biotecnologia"
@@ -206,8 +158,15 @@
     {
       "clave": "TNGX",
       "nombre": "Tango Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "TNGX Rejected at $28.77 Resistance, $22.97 Support Next - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa0o1aHhIbEQxUVlPeFJzX2dGUGtKa3dQYm95UmQySXhpQi1tMTZHcFhIRlJfOHo1U2RpOTREWl9WbldDTVUwY3ZjeVhxNWtjbkVNR0QwdjZjTWVla29XUlpQcFduZGxEbWxrc2JkdUpjamRhQVU3bHZoR2FnbFNJZ1lPaE1EdmE5LWxGVWFzRUlGSzhTZ0VUSE94Mmh6bUoyUHpTeWd5T0J2cG04eE9JMjBZaGR1Tm5MNF9JUWMyR0tIZw?oc=5",
+          "fecha": "2026-12-27 20:22"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
