@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-28",
-  "generado": "2026-12-28 16:27",
-  "ventana_horas": 96,
+  "fecha": "2026-12-29",
+  "generado": "2026-12-29 13:46",
+  "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
     {
@@ -14,15 +14,8 @@
     {
       "clave": "AAPG",
       "nombre": "Ascentage Pharma",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "AAPG Breaks Below $15.91 Support - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTZBT29lRlJFdWI3SFRrZ3QxZUxjOEJvYUdDa3R4QlM0SEtua283WlNKMkxXSWwzRWNiS0tHVnozOFVyd0x6TDNxSTNyWGlqZ0lKUm5YaXVxQmZWS05sRml2clBWOXpyZXpGQVhTWXU3cG05OWx2UndCRjFNcGhjRDU4MW0tdlpZZVY3cWlWMldaOWk3LUNGWVppWE05ZDJHMzcwMEZSWjZZbW51dmxzTjE4WmFBaFJfM053S1RTTWJEWERGREhJ?oc=5",
-          "fecha": "2026-12-27 00:06"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -35,15 +28,8 @@
     {
       "clave": "CYTK",
       "nombre": "Cytokinetics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "CYTK Breaks Below $53.61 Support - Stock Traders Daily",
-          "fuente": "Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVW9wUzRzODVjYUp5X3FQOVVZRzBBclhwQXNYX2N4WHRxdno5UVZjSndNM3hfY3lEcHdwdFRyVTdSR05GTFNramR4Vmo3SGdNWmlIQm4xVHI2bEpvbG9VVmdoWUJZMEZMZTg0SXAxckFEaFY5ZnAwT3Radlo5S0pFUTdyYkRZX2JGZlRYVkJEQ3pwWFpqSXhfM3VrenRpekFaXzIzWkRuM3MzSG5WcWtEYTV0cUhQU2x4?oc=5",
-          "fecha": "2026-12-26 17:18"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -52,16 +38,22 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Edgewise Therapeutics (EWTX) executive Russell gifted 6,775 shares - Quantisnow",
+          "fuente": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjluZHBibHdsLTRSQk5QMEo1MEVtMnJMcHpVRkM1c3VMSk5ZYk0tbzJBQVJaR2E3TEV5RkVKdEpiSjBjYV9oYUNSM2VoRVNSamRJTDF4WHhhcjQzNHgzeklhSDhCMzFCN2E2VXlVVzdMVl82Z1N4UTFNSUdlRmZEMm00Zmw3ZnlUYmRSM2l3VjdQX2R3aGc5cmxBSVF3bXd0bzdPWWJkRmx6Uy1JWU44OXhR?oc=5",
+          "fecha": "2026-12-28 21:35"
+        },
+        {
+          "titulo": "Alan J Russell Gifts 6,775 Edgewise Shares to Donor Fund - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTlaWVA3Wno1enh1Y0I3S0ZoZnlkQll0akZIRC1CZHNKVVRDUnpEcFBUZGFDSWxaRTV2Y2lSeHJqdmlpaWduVnd5bDdKWUdKVG94WEdHSWhNOUVKQkRGRjBRa3A5dV9TVk5WQk0xV1FpMDFrN0pkeFA4aEJZdXZmVUtGZVF5al9FSVhpdmlnWldDVWVaaUhyZDdR?oc=5",
+          "fecha": "2026-12-28 16:30"
+        },
+        {
           "titulo": "Edgewise Therapeutics Director Russell Gifts 6,775 Shares - StockTitan",
           "fuente": "StockTitan",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHFHemY2dnVsUXlUNzRJRmFCZmVJV3F1aW5hNEQzT1QzYVAtRzZ2MDFWcUViVWktNkNHV0I1SERFaDl5eG1tcmxSTmx2MjlrR3ExVlNfaWhLVERWUXJmMmkwSnVEQ19aclcwWVJ2cHhRZ3d2WXRZSDJIVnZXWmNQZGQ1OW1RVDZoaGJUS1J0dGFvSHdJWGxLUmZSejFIRWJPMzB0OEpsM21BOFhvcEx0czd6TEtIdFlST1hJ?oc=5",
           "fecha": "2026-12-28 16:22"
-        },
-        {
-          "titulo": "Is Edgewise Therapeutics (EWTX) Reasonably Priced After A 278% Run? - Yahoo Finance",
-          "fuente": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPblhSQlNDVXEzekxuaDE3bE9BazMzdkFXSEdoNV9mVlZhQkQ5SUQxRXhPNmttaTFfYV8wQ09PaDJxZVY0XzVObFNINlMwSV9IR2czcHh1TmZ6ZnRacVd6ZlJoSTZIUkNsTkRIaXE4RzQ2YWM4bEZCc0tBd3pzTjJNVEc0Q2pBS3pjQ0lVRjR4SHpnd3YwZGpIZ2RWYlFVdWdOT3BYamc1Um02UzR4UVE?oc=5",
-          "fecha": "2026-12-25 19:12"
         }
       ],
       "grupo": "biotecnologia"
@@ -90,21 +82,8 @@
     {
       "clave": "KARD",
       "nombre": "Kardigan",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "InvestingPro called KARD’s 47% fall while Wall Street said buy By Investing.com - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTctVXNDNG9SOXg0R3FsdFh5a0w5WEhVaXBBWHQ2TjFWTHowd2J2WDk0WXVhcmFFYWlkaWNEajNWZDk0NmxWZzZnSjV4WjEzdzFsTUxYMEk0TFl0X1MzQ3E2TmlQQWZQa0MxT2wtNWtDQ2diNnBDM0dad2huVWhwU3k5d05mcm9kblNUU3I2WVFPWlR0cWZjUFNCd2g4MEpZbDVsOTFVMFhMcHptM0l5TlVBTnA1QmVHTDRmdjZ3?oc=5",
-          "fecha": "2026-12-27 06:18"
-        },
-        {
-          "titulo": "KARD 13D / 13G Filings - Kardigan, Inc. SEC 13D / 13G - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWTRRalVtR0U3aFpGRm9Yb2lZWVg3Z2RORnN6QnVfLVhSWTlaM05NOEF4SXI0a3RoWEtPRVRscUwwUDdpeEZwejF4OEtPQk1FbDVINFJ5bkJFTzZ3MGw5V2VQR0lydk0?oc=5",
-          "fecha": "2026-12-26 14:39"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -124,12 +103,6 @@
           "fuente": "Stock Traders Daily",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXNTaHZQVTFwaUg3YTBubUJrMGVlR0cwMHRPSnFWY1RRd0hqR3BJYWV3Y0pVdzFXNEFGYU4wSEpwLTlKQUFCTXRWMF9rVnh4QjV3cDJCallLS1NtT1QzUnVaWEREbWxlNkNiTm91NDZZQno0N0w0N0U0UGdSUTl5bDFEZmFvQzhPRENUc255SUtJVE15X2lGVS13MGZSdk1uenBUTVlVSER5MzE2bi1Rd2ZDYzI1VTYtT1JZVWRaMXpXaHR4T0pSN0otQQ?oc=5",
           "fecha": "2026-12-27 17:02"
-        },
-        {
-          "titulo": "Relay Therapeutics stock: zovegalisib data support FDA pathway - AD HOC NEWS",
-          "fuente": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVh6Y2luZW1hT3FLNFFjbjJJNE0xMU43bEp5Yi1ySFFuNGFoMjBObjVXZjV6OFdaWHRaajZQT3Q1LW9fWDJ5b3B0WlRlZnRmS3ZZTHNRZ0dPazdQM2hUZXctMTNKdTZJYnBxcjV3WE5yd0NsdTN0ekM3dHdsVGZDY2FDcDl1RDFzUHRYeGdBRUxlR2p1U0dnMlNDTU5nbVN2TzNkczJ0Tkt1MDcwZnVGZXU4aWdEeWRwUDlUcQ?oc=5",
-          "fecha": "2026-12-24 18:14"
         }
       ],
       "grupo": "biotecnologia"
@@ -147,10 +120,52 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Rhythm Pharmaceuticals announces regulatory approval for hypothalamic obesity therapy after muted trading session - Traders Union",
+          "titulo": "Rhythm Pharmaceuticals amends LG Chem agreement after muted trading session - Traders Union",
           "fuente": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2hMcjdab1hyRTA4dHlXNEVjNHZtdE1sbS1ETC04eWctRUw5OGhOZWM0SFcwS1V3Y2dmeWdrQTVGOGRmNHQ1LTZQRmg5TzFrc0lqckVjREE0anVaTVpwQ1R0WkFBbm54NFg4dTJZdGFZamNzeFVNTUQybzFPRXlXck1Md0xlYU1kSUFPb3ZXLXZIVWx3blRHQTNB?oc=5",
-          "fecha": "2026-12-26 10:04"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3BmcjYyQ0JiTW5EM2VsMWZDeUR3SzdJN0FXeXQxbXhhcHhzeHozRUVNbm95V003OFVTZkpGc1FPTUJjUURPcUd2UFk4NFZVMGc0alJrV0FvNi1jczZxTjNMM0dUWVAzYzV2UGFzLWI0OW1uaExkMGJ6SjEyWTNZMjlHbVhmRTVta3B3OTJsQVJTTHd3M3lCbnY0Zw?oc=5",
+          "fecha": "2026-12-29 09:24"
+        },
+        {
+          "titulo": "Rhythm Pharmaceuticals (NASDAQ:RYTM) Combines Trend Template Strength With High-Growth Momentum and a Bull Flag Setup - ChartMill",
+          "fuente": "ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd1BhQm1OT2dILWVWSFFPczJuZnN1LV94V3pucUgzR1JncTJzQ2JicXhtOUEzVXFtWGFDdkY5NXkycVVsWHo3UXJQSFEtSUR2RHJuVFBwRy1HOFZFSHpESVVFRkliMEhCOEpoOFJ4UFA1a05QTTBZQVQ2NEZZekJyMGhqUWtKbHplTXlVRzhycmJZaXd2dHJXZXZJVXdFS2w0UXc1aGVjbUx3OC13RUZJbWRUVUh4aHF2Z0ZiMEVGQ3lQNlZEeGlKSjVWZ0ZNT0RYUE5Ma2N4eVFSeUdLSmFNdkhxZkhmTmFpYmtKNWN3VnFLem1oSHVWb0lR?oc=5",
+          "fecha": "2026-12-29 04:51"
+        },
+        {
+          "titulo": "AstraZeneca Returns to Big Dealmaking With $11.2B Rhythm Pharmaceuticals Deal - Barron's",
+          "fuente": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkJlVjhvUjUxcVREeXVwU2xiQkhhSTRmdnpEZG1hUHhMT2R4SFBYclhrVFVxSTdBSGItMWhDUGtpbTB2aFRoNHAzSVJXOWhpVG5BZjJCdmNkazBVcnI4Y2NrOFJ5M2tQeWhJb1BGcHZfd3gwUGJDTVFyb1ViTDFWbVloN1dGWUdmMVVzTw?oc=5",
+          "fecha": "2026-12-29 03:33"
+        },
+        {
+          "titulo": "David Meeker RSU Vesting and Tax Withholding at Rhythm Pharma - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWUzTHlVdk9UVVBJRllYZGhpejlnTWFLNU04MW9uTEppY2hOTzBzWHM0b19idlNfMy13TloxNnJsOEZ4RU1oWHJONFdWR3R5X1NNV29jT1VlTE8tTmlHR2VHYTRzcnFlOVNmMXRUWW8wYWFQXzZIWDNfSktyeWZHQm1Kbzh5M2N1X2IyWDc2bjduUnQyWWFfM3pvME1sbVctUXc?oc=5",
+          "fecha": "2026-12-28 21:02"
+        },
+        {
+          "titulo": "Manher Joshi RSU Vesting: 12,500 Shares at Rhythm Pharma - kalkine.com",
+          "fuente": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVdRSGJHM3lOQ1VlTC1kRnNqOTBoMnllN0hpQ2VsUVF3cWJpNVZkdVlFZ2RmVTI2dFBHMXJlOV9kaHV4aFYxdHRRR2NsQVFDSkxhclkxMzh6bVM5dXA0QlgxQVNRdnVNbVhSc3IxZEYtWTE4NWE3U3BOSmtHUFN2Yk41a1lTT2xSeE9QN21KNDBPdGRFZHN0eg?oc=5",
+          "fecha": "2026-12-28 20:53"
+        },
+        {
+          "titulo": "Rhythm Pharmaceuticals CEO Meeker Receives 86,688 Shares - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXUwMnRJSk9kaFdoMXVPOGZhVXNzZkdtNE9Od1dhOHBpaFhTcFpUWEYtejN5SkktSGkyS3lJbFUxTEJNS2NqRVhmNXh5LUFtLU5yZk14aHdwYkVHQmNOTWVFTFNsY2wxc1ZfcDJvTWZSeGtkdzBaWVZqUmRFREhDdGJQUnBpSXl2eF9nZW9jSjBqaWpOUGdpaHk5ako5RHJqWWxfX3dpeEpTMjVCSkc5RjlQUmtTcXFUeVMzQQ?oc=5",
+          "fecha": "2026-12-28 20:50"
+        },
+        {
+          "titulo": "Rhythm Pharma Chief Medical Officer Receives 12,500 Shares - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWTd5dW4tTFp5SGM1OFpKOU1Ybjh1UGZuNUlfdTZKell3ZlpLQUNFbHdscnBJMmNYNm9Cc2E1aGRVdHc1aFRHeEljWUZVVFZaRUc1OXRGd2FRQVJmYlRsb011b2RiVzhmd052MWF3MnlrNlB5WERia0IxZ0Vrdnhqangyb09RV0JWbEtTOG5LbjRPbUZMMGljNXc3YmdIYlBqSTFVcENPeWtvaHo2bk54RVBkM21yYVVwUEdzQw?oc=5",
+          "fecha": "2026-12-28 20:49"
+        },
+        {
+          "titulo": "Rhythm presents positive two-year HO trial results after muted trading session - Traders Union",
+          "fuente": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDZmNkhMWnE2NkNfcnI5SkNxRDRLMVpYblFibFJjR3R5VWdsSVRWSXpDdXFadlluRnd4VldjbnlySlFyeDg3Mk54VGwxbnNmam8zMDRwRHk3bWdTNFNNcGM5M0dxVkNQbWxHXzJjLXZ6bVVSUnFndXVXUXM5LVN3SUxtc2hyN21NZTVibjMyMFA4SS03SExkRW53?oc=5",
+          "fecha": "2026-12-28 08:24"
         }
       ],
       "grupo": "biotecnologia"
