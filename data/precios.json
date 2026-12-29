@@ -25,9 +25,9 @@
       "fuente": "Yahoo Finance"
     },
     "RMS": {
-      "valor": 1207.0,
-      "cambio_pct": 1.13,
-      "fecha": "2026-12-24",
+      "valor": 1208.5,
+      "cambio_pct": 0.12,
+      "fecha": "2026-12-28",
       "moneda": "EUR",
       "simbolo": "RMS.PA",
       "fuente": "Yahoo Finance"
@@ -73,5 +73,5 @@
       "fuente": "Yahoo Finance"
     }
   },
-  "actualizado": "2026-12-28"
+  "actualizado": "2026-12-29"
 }
