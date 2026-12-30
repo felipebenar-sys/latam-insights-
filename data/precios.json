@@ -41,9 +41,9 @@
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 16300.0,
-      "cambio_pct": 0.74,
-      "fecha": "2026-12-28",
+      "valor": 16280.0,
+      "cambio_pct": -0.12,
+      "fecha": "2026-12-29",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
@@ -51,7 +51,7 @@
     "BVC": {
       "valor": 16900.0,
       "cambio_pct": 0.0,
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-28",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
