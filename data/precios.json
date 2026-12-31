@@ -41,9 +41,9 @@
       "fuente": "Yahoo Finance"
     },
     "PFGRUPOARG": {
-      "valor": 16280.0,
-      "cambio_pct": -0.12,
-      "fecha": "2026-12-29",
+      "valor": 16360.0,
+      "cambio_pct": 0.49,
+      "fecha": "2026-12-30",
       "moneda": "COP",
       "simbolo": "PFGRUPOARG.CL",
       "fuente": "Yahoo Finance"
