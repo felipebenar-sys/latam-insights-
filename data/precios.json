@@ -1,41 +1,41 @@
 {
   "activos": {
     "NU": {
-      "valor": 13.02,
-      "cambio_pct": -1.59,
-      "fecha": "2026-12-29",
+      "valor": 12.81,
+      "cambio_pct": -1.61,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "NU",
       "fuente": "Yahoo Finance"
     },
     "JPM": {
-      "valor": 311.19,
-      "cambio_pct": -0.07,
-      "fecha": "2026-12-29",
+      "valor": 308.22,
+      "cambio_pct": -0.95,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "JPM",
       "fuente": "Yahoo Finance"
     },
     "MELI": {
-      "valor": 1493.68,
-      "cambio_pct": -1.45,
-      "fecha": "2026-12-29",
+      "valor": 1465.02,
+      "cambio_pct": -1.92,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "MELI",
       "fuente": "Yahoo Finance"
     },
     "RMS": {
-      "valor": 1205.0,
-      "cambio_pct": -0.29,
-      "fecha": "2026-12-29",
+      "valor": 1200.5,
+      "cambio_pct": -0.37,
+      "fecha": "2026-12-30",
       "moneda": "EUR",
       "simbolo": "RMS.PA",
       "fuente": "Yahoo Finance"
     },
     "BN": {
-      "valor": 42.72,
-      "cambio_pct": -0.07,
-      "fecha": "2026-12-29",
+      "valor": 42.5,
+      "cambio_pct": -0.51,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "BN",
       "fuente": "Yahoo Finance"
@@ -51,27 +51,27 @@
     "BVC": {
       "valor": 16900.0,
       "cambio_pct": 0.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "moneda": "COP",
       "simbolo": "BVC.CL",
       "fuente": "Yahoo Finance"
     },
     "TQQQ": {
-      "valor": 53.01,
-      "cambio_pct": -1.85,
-      "fecha": "2026-12-29",
+      "valor": 51.82,
+      "cambio_pct": -2.24,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "TQQQ",
       "fuente": "Yahoo Finance"
     },
     "COPX": {
-      "valor": 59.8,
-      "cambio_pct": -1.47,
-      "fecha": "2026-12-29",
+      "valor": 58.6,
+      "cambio_pct": -2.01,
+      "fecha": "2026-12-30",
       "moneda": "USD",
       "simbolo": "COPX",
       "fuente": "Yahoo Finance"
     }
   },
-  "actualizado": "2026-12-30"
+  "actualizado": "2026-12-31"
 }
