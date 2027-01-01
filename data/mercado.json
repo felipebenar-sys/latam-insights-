@@ -1,8 +1,8 @@
 {
   "brent": {
-    "valor": 85.87,
-    "cambio_pct": -3.92,
-    "fecha": "2026-12-30",
+    "valor": 90.26,
+    "cambio_pct": 3.71,
+    "fecha": "2026-12-31",
     "fuente": "ICE vía Yahoo Finance"
   },
   "colcap": {
@@ -20,7 +20,7 @@
     "periodo": "oct 2026",
     "fuente": "DANE vía La República"
   },
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "usdcop": {
     "valor": 3465.89,
     "cambio_pct": 1.22,
