@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31",
-  "generado": "2026-12-31 13:39",
+  "fecha": "2027-01-01",
+  "generado": "2027-01-01 13:50",
   "ventana_horas": 48,
   "nota": "Pre-revisión automática de titulares. Revisa a fondo solo los activos 'con_noticias' y los 'sin_revisar'; los 'sin_noticias' no tuvieron titulares en la ventana.",
   "activos": [
@@ -10,22 +10,22 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Arcus Biosciences (NYSE:RCUS) Sinks To A Yearly Low In A Tough Biotech Session - Kalkine Media",
+          "fuente": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUlMMjlZbFNralFwTUVJcmNJb2RtaHFjOGdsRWcwdllZcmFhOGhEWUdGNWx6djQ1S0JQakducG11MjJZakdkUDlZZGdLMUR0MkZ4ekdmdFZhbTQ5eFJwQ3praFdPMU9UZW1WSDJCWUxBMjQ5R2EwTWFvOEs5TUJ6S0tpeE05YlM3cDl1UW1BUFFDdXduYnFQTVRmTVZXb1Jqd0lueVZPQV9jWG5tVlh4ZnBWaDVQZ05JMmVLTEZR?oc=5",
+          "fecha": "2026-12-31 13:17"
+        },
+        {
           "titulo": "Arcus Biosciences CFO Goeltz Plans 7,605-Share Sale - kalkine.com",
           "fuente": "kalkine.com",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWlsLWJ6X0gtNWRXR0VmZUktenhZZE5tbjNKcTZ0VzUwZm5JTjlySEI2c3VhaU1MMnY2THkwY3BwejlqUWtCMDdJdmpXd0dUTE1mbHRjRDRJaWRkRVBpdmNjVnp5MVozM0ZwbWxVQXJmN2pNZWRndDZHQnpsS1hyNXAwMFRrVGh0UkZna0x6NXNSSmM?oc=5",
           "fecha": "2026-12-30 17:44"
         },
         {
-          "titulo": "Arcus Biosciences CFO II Goeltz Sells 7,605 Shares - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa19abnhibVhENWZPZnRJRDdPdlhJb0dSSTdwSkctOWJSQk1xWEVmOVpRcFBxMURGTHVMd2pQbGpYREdURmNRdnJPU1IzeWh4dHIyVzFFN1RtY1hzLU5QSlVGblJGajlkeFZscEJ5R3Rlc3Bib3N0V0hqSkZMZlVTT1N4VlFMT0xQTlpVZ0cydXQ2YnFfaDBYQXpDWTRkTEtINURzXzlnZmFYYS1zS3ViYkNiQ3R1dw?oc=5",
-          "fecha": "2026-12-30 16:22"
-        },
-        {
-          "titulo": "Arcus Biosciences stock hits 52-week low at $14.76 By Investing.com - Investing.com India",
-          "fuente": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHRHbmpDdFh5dmMxY3Fmd2hkWUprNnZaQjFRUmN2UDAxSXpQZUpSTEotblJFOFBfVE91SDVvcC1wUlRpdjBkQzNNS3RwSloyR2w0a2toYVJ0cVdkTUJGcVhXWmVOY0x4MmZ6dlljZHE4Z2ZKN19FR3labnFCbHZhNURLVFlreC1vUFo1RG1xWV9FNkcxY2J5MTk1a1N6dDMydEZndXJFenpReDli?oc=5",
-          "fecha": "2026-12-30 11:51"
+          "titulo": "Arcus Biosciences stock hits 52-week low at $14.76 By Investing.com - Investing.com South Africa",
+          "fuente": "Investing.com South Africa",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1JKMXBidG82dnUwS2FnNDN2UVNGTXBrQi00RG9vNXgxZXMyVjFtUmY3ejRNcG5TQkdkUVpoOXkteTU5NEhoM3QxYmV4YUg4NnM0bTZrVm9ENmlGNVg1MXRvZ1dSclA1eXhpTjhNM3N0eEZiNjBQVnpaWDMxbTBmQTRsVWVoTHQ1eF8wUG9adlpnOVpjc2JlZm05VXlUMU5aeWkxdENXV1drbW5W?oc=5",
+          "fecha": "2026-12-30 13:56"
         }
       ],
       "grupo": "biotecnologia"
@@ -64,28 +64,10 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Top 3 Drug Developers Losing Ground: Edgewise (NASDAQ:EWTX), Tarsus (NASDAQ:TARS), Viking (NASDAQ:VKTX): What's Behind It? - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeE45NFJEX1hZSThwc09mMEtlaXBoa2NRMUhLeWZONGhxMjFCdDQxb2pHaWQ5RW1xQVZ5M0R0QTZoQ3dYWU00ZzBmNUdKNkF3Q3VqelZkMXVBUVRPaG5JSGlZcFBCbUE1WU1jY1BXaEpUc0I5NjRiSEdXcUplS3hZT2R1bzh4UUo4Vm83d2x0Y05nMTNGb0xwWE1QMFY4ZVJTLVZJei1uMXlENjU5eWhGRFNYbkpIZmJpSzVhQkdsV2pRNVNuMnpiQnhpc0E2d2k2OTR1bk5XVjZaWVU?oc=5",
-          "fecha": "2026-12-30 11:18"
-        },
-        {
-          "titulo": "What Is Weighing on Edgewise (NASDAQ:EWTX) Despite USD 1.74 Billion in Cash? - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2szczZNbE56VFg1MlFBWUpvX3NTY2Qtd21fVWduZGgzVGlwZlFoRHNwWjJCU0dPdTFyQUFPekI1NUQ4ZjBSdU9VemRhemFfYXQ0anBRNjcwekxiVEdCenZpQnFNallyc0NXNVJaYkdWQVhqMGkwOUNBQ19vVHJrLW5wdXlyUTRLdENBaFo3WXRqbDNaR0ExMlZkb0pGTmdTcXFkWDhhd0I0dw?oc=5",
-          "fecha": "2026-12-30 11:16"
-        },
-        {
-          "titulo": "Top 3 Emerging Drug Makers Under Pressure: Edgewise (NASDAQ:EWTX), Tarsus (NASDAQ:TARS), Viking (NASDAQ:VKTX): Why Are They Sliding? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRlJCc3BsTzRReWNseGFneGV6SXp5bUxPaC1FYXBvOGtBWU9CY2VHYU9sSVlQb3Z1akd3ZkhLY3VQaUg0RjhseXU4YTVzS2lNR1pzaTIya29hZWxDVmRWOTI2Mm42VFc1T2NXbjJEbFVEMDZkWXhVemVSSy1VS3RyLWd0LWx6eEdwVl9qQm9LUk5CdWFsNXpaQTRyZmpkYmFjQlY2d194dVg0YXFLYldSazhxUmRXQjFhaXdMV0xkbTFXcnJXTW5keDBZTjY4UU9weldCY3BZT2dmMUg3c3p5cVU0ckpnQnd0QkJ3VWxn?oc=5",
-          "fecha": "2026-12-30 11:13"
-        },
-        {
-          "titulo": "Could Edgewise (NASDAQ:EWTX) Be Slipping as Investors Await Its Phase 3 Start? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXdnR1IwZFJ3MHVNdzlGdHBtc014cmMyLW81dnQyQkFfNEF5WW9Rc0Fha3Z1SktDNTRoekpkR3pQSkFqXzRyUG9ySVpTNS13enVCdjItX2hwdjhsWnNDWmNxQTZuTWhrNUt3M2NtWWNKZGhHbDhYdDUxVVB4ODVESmJqTXk4bVBaZmNja19FOXFkS1JoQVlLNDZITFBJTEdFZG5qRnBvYWtuV3Y0MVZxSk5Taw?oc=5",
-          "fecha": "2026-12-30 11:13"
+          "titulo": "EWTX Rejected at $41.30 Resistance - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQei1HbEg5UW50Nm1kamlIUlpVckdMeUNsU21KQUFIV2FuNUhDdTd2M3hKN2JZZnNqNlZyWGVyNW5tRmZSa2FvWUZPTmRQZER3V3ZTNHh6bG5SWEFWd0JDczRvY1ZmM3BSY01zUWNkNnhpTHJ3a2VPdmdpbmV4eHNFUjNXYlRVQjFJNDRucTltd1VBdk5yYkVRNWhwdUVCaXFDV20zYVJqRjVpai1RT2JUTUw5TElSV2JaMW9ObzlnMG42ZzdoaDl6Mw?oc=5",
+          "fecha": "2026-12-31 18:44"
         }
       ],
       "grupo": "biotecnologia"
@@ -102,22 +84,10 @@
           "fecha": "2026-12-30 21:39"
         },
         {
-          "titulo": "Faeth Therapeutics (FTH) 10% owner Khosla Ventures VI sold 161,816 shares for $1.21M at $7.46 - Quantisnow",
-          "fuente": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZG5NMWlwTGxqb2tvaVJ1X1ZQSncyeHZMT1lYYUtpYWtrT01EaUdhdDY2LUNuM25EcWJEckpfZ0hQcmVJVGFhaVo1YnFaUGRLM1pWQlVBaUlqUFFMTGhnbzB6YktKQXlSWUZlWmJsVUlDa25rT2pteF9pMUVKd04zc2F0RkkwZ0EwaURDRDhPWTFtODZPTl9UTHlnNTVoUTA?oc=5",
-          "fecha": "2026-12-30 21:35"
-        },
-        {
           "titulo": "Faeth Therapeutics 10% Owner Sells 161,816 Shares - StockTitan",
           "fuente": "StockTitan",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVFQdER0dERSNU5fSE5PNzc2cUxWLV9ya1NRNGVVdzBCUW5sZk4tc3lROFBQV3VCNzE3aUgzOEl2aEtWYkJHci12RzdQa3dFMzgwVk11VlZlOEwzeTNiVVZ4UkZ2THJ1bzRuSlJxZEJMa25WbmFXU2hUSHROOWZVaDlRSEx3VlZrMW1sNWtyZHZ3R3pweHV4N1l4S0w1N2w3VGNZVUF6WEp0VHBTME9ydkZrT2Yydw?oc=5",
           "fecha": "2026-12-30 21:35"
-        },
-        {
-          "titulo": "FTH SEC Filings, Feb-Mar 2026 - Faeth Therapeutics, Inc. Filing Archive - StockTitan",
-          "fuente": "StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJWnN5NlJkcXdZRDEzV29QaHZvR1h3dTMyZVZZT1pmeEQwdGlfTk53X2xEelhGbkhDN29zeXN6SnFrWFIxSzZ4S1BhRHNNX2lfT0ZQang3LWI1cEp2S3RjTjkzMFo?oc=5",
-          "fecha": "2026-12-29 23:40"
         }
       ],
       "grupo": "biotecnologia"
@@ -128,16 +98,28 @@
       "estado": "con_noticias",
       "noticias": [
         {
-          "titulo": "Ideaya Biosciences stock hits 52-week low at 25.44 USD - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxxbkpCYXFKa1ltWmdPR3N6aE55LXFOZUM1Nnk0QnNQZm5WNVhndzRxQ1lkbmc3dHNGTldpX2NBUmN6dFRna2F2RWhFUjNNbV85Z2NiZUplRXBwMUFtcnR5eVYzSEFTbWVhRlpfWGhJczJ0N2tTVnU1a1ROcDZPT0p6dlhoMTJQbVNFVUdQaU9iMXVsSjlQRldVLUp5ejMxUEtzbHV6YTNaMVVoNGc?oc=5",
-          "fecha": "2026-12-30 11:23"
+          "titulo": "IDYA Breaks Below $27.52 Support - Stock Traders Daily",
+          "fuente": "Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONkpMbkxBazVrYXozSE1rTElOZXBUOGVfWnFNaEdqejV0VVNPVHpzMk9RQm5fTlBCeXBWT1JUUWQ4NzJjczllNndKRHh3UEhscGtzN292WHQ1b2dES2xPWVVtSHJPYW1md29waEdnYUVvOUI4V2k4cnkzN090UTgxNU5iWllPWHhzaUhGYlo5LXFsTDdmRFRNdVlhQmViSlpfTHRqbm5pbHNJUGhoYW43bGJPd2hFeUVkWTlOMlBxUUs3QQ?oc=5",
+          "fecha": "2027-01-01 13:16"
         },
         {
-          "titulo": "Stuart Dorman Exercises 4,940 IDEAYA Options at $20.24 - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1gtVGZLazhyQ3pKb2NBMEg1TjdTWjkzMXBoX0FtbUVneHZUUEk0UU9feWN3alFMcHY5Ym5DQjJ5QkIwNm5mVmhtc1hpeTZId0t2QkxZY3haZ2R5bV9CYnR2d2pBbnlhU3lwWkxYdERlZENxVjhtNG90cGdfZ0hTcll6bXI4MWJXLVlPRzZMcWJmeXBN?oc=5",
-          "fecha": "2026-12-29 16:12"
+          "titulo": "IDEAYA stock: 95,600-share employee option grant - JournalArta",
+          "fuente": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnRycWFNVkk3bGdLUkVYUndKa3BSbWhmV0pVWkJiUFRzS0dGY1JIQU9BX2tmSV9CWGdteDJ4dXlPSGRlSnJKbW1pemdOSVVvSHFlQUg3bDVPTml6T0ZtSExOd3NkR19vR1RjQk5NRlZsYkVyeENyRU1Ha0Uzd1MwRmtZaUpXbzdqVmNldkp5MFR3S1BIRTQ2VDRoMGdLVDBXSzA2STYwNFFsUm9nWDd2MWo0OUM1eUVMZy1xWmxzSzZPSFBl?oc=5",
+          "fecha": "2027-01-01 06:45"
+        },
+        {
+          "titulo": "IDEAYA Biosciences Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4) - PR Newswire",
+          "fuente": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYmduM2x0UVp0QUdiakhBaDhkV29mTWozemlfdkNTUGt2Z2xpQjUyS2JhRHNMN3NadXZSblhmNXQ3eEtERnRGa3VTU3hYdWJzd3RXUy1vUlltRjJGVzY1RlBDaGNwejI4NGhfekxmM3ZSMVotVk1JZkRqVDUwUm1jQkVMaFZVdXVXcHduMWhhcFZWaGR1Yk5oT3FGaFNWRHdTakFkOHYyVEh0WlJnZElkVE5SWGZDYWVPX1p4SE8zcGZaVnIxUWhmbk5vUndyZGRt?oc=5",
+          "fecha": "2027-01-01 06:00"
+        },
+        {
+          "titulo": "Ideaya Biosciences (NASDAQ:IDYA) Drops To A Yearly Low As Biotech Weakness Grows - Kalkine Media",
+          "fuente": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkRPZ3VvNmRHRlhQaVAwVGhfc2NqNDY3d2VSYnpFREdzZDY0SDlnSDlRckpVMGZhbzJWQ2d6TUV5UXZpNkJWQmxJUkZoamJGTTdjT2MyblNWRk9WVlNQMGlBLW9IQ0Nibk1RN0tmMmljZE5KNDBDM1FoTGFBZmxLRVRPbkM0SkdYekxOQmVJMnFiRklXYXVBNEhlR2x0SHMybUp2RmQzb3FMWnozTVhCZUF5NThTdjJPc21mbEVHZGg?oc=5",
+          "fecha": "2026-12-31 13:17"
         }
       ],
       "grupo": "biotecnologia"
@@ -145,15 +127,8 @@
     {
       "clave": "IMNM",
       "nombre": "Immunome",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Immunome stock hits 52-week low at $13.31 - Investing.com",
-          "fuente": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVVGYVVOVGFQcjhfbEQxZHRTRDMyU2VTQ2RPVU9WZGc5NjRSVEVfdHN5UjlxNFFSNjQtcTMtWnRKdW1ZTkdEUHNZbEFLcWZ6SkJCNzkyWU9QSzBfU0NfSEluRzU1ZWNLTGNRTzlPS0lYTkRMTDU2c0gtNmJHdmhWWkh1MWJsMlpXOUxzYXdSMklmMEJKUTd2VW5Vbw?oc=5",
-          "fecha": "2026-12-30 11:29"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -166,39 +141,8 @@
     {
       "clave": "PVLA",
       "nombre": "Palvella Therapeutics",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "Top 3 Slipping Biotechs, Trevi (NASDAQ:TRVI), Palvella (NASDAQ:PVLA) and Enliven (NASDAQ:ELVN): Which Stands Out? - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdi05Q3lpdjd4TFRoeXZ2NzRvb3BJRFkwSFE2V2poRWJIdnVEYndjV1RXVmFmRmpyQS1oaGtoLUlOM21wYmVFQ1lGMWdQY0F1dHpNbHJWcnlEQVZZRHNENjh1dWhmSDcxT1ZaX0JqbHNSRHdSeW1LSHl4UzNtVXUyRWF6blpwMWhia2J6Mm5Kd3kwTVVybkJLR05kMjVpQTdLaU9qMTBzWEUtQjM5alNGazBDdDhHSWNxYXl2MGhaQU9MSnpyeGxQZk1PMWhXYnF2TGc?oc=5",
-          "fecha": "2026-12-30 11:18"
-        },
-        {
-          "titulo": "What Should Readers Make of Palvella Therapeutics (NASDAQ:PVLA) Easing 2.59%? - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWhzMVhNZDlJM2RyeVVpSWRRWEIweU1DQ0VrT2Y2N21mdzlZODhMNUZYZWdJM2J5czc5Qmt5eTBXWC1UVzRscjJfX3htLXl5eGlKdkdsZlhHRHVWakdaTERhdXk5bzFTVmRmVG54S2pmblV5YUJBN3Y1SXFueWFldURWeUZ3Q2xBVGoyMWk3U1BtenRRYk03Tk02QTVzbVJ4VThMQzdjaWZ6Zw?oc=5",
-          "fecha": "2026-12-30 11:16"
-        },
-        {
-          "titulo": "Top 3 Biotech Decliners, Trevi (NASDAQ:TRVI), Palvella (NASDAQ:PVLA) and Enliven (NASDAQ:ELVN): Which One Stands Apart? - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVUhtTnowMExJSmVjNVhfOUZRWGJ3dzh1dXFHS2VrckJJSWlvM2lNc0pJX0Q3Q2J4SlVIY2t4SGRvTzZCOWd2T2VkenYyYllRZkYxUnlESTNHdGoyemFvM3kwT2JEVkVGcGFkbUVlSGRBN1hOME9qaDRUNGtyZGR6Uk12Y1pCVlk5WFU1WXVfMVlqRGJpR0FldmVrMU9hYWlZblNLcEs2U25oUE1QY09IVURTVWhTUHo2akVodW41cjFXNmN6cmpUOVYxSGNNWUhfZW4yRUN1TFE?oc=5",
-          "fecha": "2026-12-30 11:16"
-        },
-        {
-          "titulo": "Why Is Palvella Therapeutics (NASDAQ:PVLA) Giving Ground Before Its FDA Date? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXBGU0tQbHNEQkx6ay12RWt0aG5iaTVzU29najNUZTFPRFloZUFWSFk2UzgyZVUxTUVZSDFQQXJrSjhfbzdmLW9KT1J1ZnA2SFBBTnFpZUhlQ0ZXZnZLREpDMlJtcV9MREp6VzI0MTJaQ1NvcFVSdEdKSE1IYjBhS2ZaM0xHSHJvYS1sb0I4bjQxRkxJNXRXa3F4U1ZMcnVkRmRfZDUtRUxFeTdYcWF0aUFn?oc=5",
-          "fecha": "2026-12-30 11:13"
-        },
-        {
-          "titulo": "Top 3 Biotech Shares Losing Altitude, Trevi (NASDAQ:TRVI), Palvella (NASDAQ:PVLA) and Enliven (NASDAQ:ELVN): How Do They Compare? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYjUxdVVKMG53cWY5dF9hYW83WTJqbGcyNkl4OVdqLW10eGg5MmtPX0FRRXgwYno3MkVCS2xfeVlUWndKQTdNckJkOUFTZFZROUJZZkt1YnNFcVlreGtVR2c0czUtU1ZxLXFqNmg4T1BVNzlNM0RKdHRydThDTFhpSHo1clAwdjREcjRlRzhaTEFzS2FkNktQMmJsZ3pIMXEtamxfNHlXbk5VSlJ5dThXVVhyQkF4RklGVlpYb21TdnQ2MXA2Y3EyNW1RbXlQcW0xZ1ZxTWV6ckQzRVdwQUFnckVPbFFGYjFHekJF?oc=5",
-          "fecha": "2026-12-30 11:13"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
@@ -214,6 +158,12 @@
       "estado": "con_noticias",
       "noticias": [
         {
+          "titulo": "Revolution Medicines Chief Development Officer Sells Shares - StockTitan",
+          "fuente": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlBxSGxib3oxQnpPeFRvakVBZ1dValhPLWVQVlBDNGJzTVlHZ0hXdGpHZjlSZHNCNGYyVS10alZsRFY1LWhISmFEZWkzNXJrZUI4SVhUajRDZ3NrVEhvSXFEQklTbVRKZzFNemNEUUpmZzdGMEZFR1RWSlVRV2JqUEtSZ2dFTzZkLWg4S28wNkVYOVV4TE1pQVhYUUNxOUFDM3gxRHNUWl9jMmZRMi1GN2dFWTF3dXhWekE?oc=5",
+          "fecha": "2026-12-31 18:00"
+        },
+        {
           "titulo": "Revolution Medicines (RVMD), Why Is It Getting Attention Now? - Yahoo Finance",
           "fuente": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVBuV3VYVXpCa19pWVI1aW5xZGpxcmhqeXVwdlE4ZUJUcWFwTE5kUUNSZGdXZWcyYmFJckVmMVdrR01QVHBkU05PS255U1RyLWUwNUtuNTdLWGlwcjk0TnRzTXlVRC1uMUQ3UThWZ3ZybmJ0UzZKdVRYanJwYTFtc0dSNUFCOGFQSHIzb1ZqMXB3VTA2RG9HczQyU3A4Y0U?oc=5",
@@ -224,42 +174,6 @@
           "fuente": "kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR1RRQ0V6ZzFkZTJxeUhfa1pwRDdGMEh5OW9uZy1vbDBrS0Z5UHZhYzRtbl92Q3ZfbW1GbW1XVnY3Ym5KVm9nc2laX2RsN0lvLUVEZ0p3UUFkcnN2ZlBpaUFFSHNodWQ5VXo3MG9uT2JIRDBqUDFDQm9PRnVOcDZRRDdqWFMtVmZ6VndPNk5OTkQ3ek5OYU9OV2s4d1M1d0hZbmZzcy1XUHgySk1fQUV0cVBRMHdMQl84c1hzYWZEejNqT2J6VUhIUkVFV2JfLTFtUDVaVEp0UHpLNlVMSXB3?oc=5",
           "fecha": "2026-12-30 14:04"
-        },
-        {
-          "titulo": "What Is Behind the 4% Retreat in Revolution Medicines (NASDAQ:RVMD) When the Company Had No News, and What Comes Next? - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkM2M29oUGdaNHQ4bEMzei1xM3FKSk5Qb1d3UjdvOHhyeXNITklKZU5rVlViYXZTWk1qcEd3V21nM2pSWE9nVHV0bmpwS01ma0pRXzlIMVg4WFhVZkhNRnRkZnpHbE5pWXhkZ3Q1b25fZXNYNGh5TS1tTmNCWkZOaTczYTJkd1hWM3g0SzMyaFZWRmxGVjNERnREUHk4UDBfREptZ1p6dW5PWFN3QVVNa0w4ZVVkLTFxNEdDMlU0c2JicUJ4anJ1OTFobm85dFVzWnF4VWl2WERWRXBPSlhBSw?oc=5",
-          "fecha": "2026-12-30 12:43"
-        },
-        {
-          "titulo": "Should a 4% Dip in Revolution Medicines (NASDAQ:RVMD) on No Fresh News Concern Those Watching the Stock? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaUxOaHB3SGZQelhlYjZTM2UyZExSdG5zampDZDFpWTJOZ2Y5bFNCSUg4ZnR2SUhpUENXY1J2Q3I1djY1UG56d2swQmpIbERUd0JYeko2Qk1zMXNFNXZKeHhkcHdzVFJKSHNmN2tLQnByd25QaEI2eUxWdUFZalVHOXVVOXM3dDItTndvV2oyZmYydmJXZ0x0SVk3LTBUbC15V1hXeExFUEFlOXJTaUxyMGx6WllWUlZiMG4zTHpUMGh0X2E2QmpLdnNkZEl5X0dOeG02TA?oc=5",
-          "fecha": "2026-12-30 12:29"
-        },
-        {
-          "titulo": "After a Rough Week, Which of These Top 4 Healthcare Stocks Can Best Argue for a Rebound: Revolution Medicines (NASDAQ:RVMD), Insulet (NASDAQ:PODD), Arbutus Biopharma (NASDAQ:ABUS) or Anavex Life Sciences (NASDAQ:AVXL)? - kalkine.ca",
-          "fuente": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQNTNPOTNUazBrZjNDbklWZUx4OHYtQXhWbW4yVG1XNU96RUpUZ0lMTzhEdGpjYW93eHc2VDJKdVpUTHJSTjZFYmZzMldOenZhX1FoN0ZLenpzMElvdVQ5NWpRMFRyR0plTVYtQS1RMkphVVdPTXloRjdMQ01oblRyWHByYXdRNzNHV0oxRC1uZTRnWWdRZ2RzQ21OYllKUDNWZjFvajd6WVlQOXBiQ0RHdzNHcEVQaWJnVldraHVoZ2FyMnhXVW9VVWVGaUxhWG5HUnpUTEswWDlOVWphckxOR051Y0UtRG5MSE00ZmwtcXJ2Wm1LYnBKbU9nZ29oeDY0RXRlYUF5UzA3cUtHVjlVQXVmb3BhV09LdHZZOHVldkluWldZS3d0UVM3alN3YnRIYy00MUprSEdudkt6VjVvRm1TSWFJYWZVRTZLajVjX19MUV93RXNR?oc=5",
-          "fecha": "2026-12-30 11:27"
-        },
-        {
-          "titulo": "Down This Week, but Which of the Top 4 Healthcare Stocks Looks Best Placed to Recover: Revolution Medicines (NASDAQ:RVMD), Insulet (NASDAQ:PODD), Arbutus Biopharma (NASDAQ:ABUS) or Anavex Life Sciences (NASDAQ:AVXL)? - Kalkine",
-          "fuente": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPVXFIU1V1RGhYLTZSeVpXb05fRmtiV2p4RkRFZXFPM0wwZnVEZDNFLWZqRGNtNy1kUkpCeGdkSFU3aHl6bWwyZ3JVUkI3NjAta1BHeHYzVldrSFQyNG5lVjdZWnlLTlhPNV9hZDlPZ1VMZEFqMGZkY3hxQV83a3Z0RnphMmxEejJLNW5uOUUySUVpNnJPVy1DUHZSRTBuSjh4VXFBVWcwTkFfWWN3WVM3dG9JcHQ1d29PZDQ1RDl6eDloMWU3TjNKczVKTHlNdVJYaHBTWTBLVzJUSXIwN3c4VjJyUXV3UUxNa0RGeTVYRjJvczQwWE4xWFI3R05BT1VFZFRJMmpMWGVTWlYwNGlXLURuN0pVLV80OGtBNHNreDJUY3B3bF9wT21OV3paRFlNYkRGREVRVFdZWV9iYU9rM29sNXVYUHVKNVcyRkxxQWQzbGRDdm1CMm5B?oc=5",
-          "fecha": "2026-12-30 11:25"
-        },
-        {
-          "titulo": "Why Did Revolution Medicines Fall 4% With No Company News, and What Should Investors Watch at Revolution Medicines (NASDAQ:RVMD)? - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVklXNGk4bVZiUEE0MFcwN1VOY0xSZ3FLRHhTMkhkQXlHVGRERG1aQml2dmRPdGJSOTExWlVQcGpSc1hRNHNCcjhKU3ZRdkkycXhQUm9UdjJLM0dVbTEwVVVpMEJVZTBvZkktY1RmMzYzd185RlZON3VFTU54b0Z1bkVnaXgtR0lTRDhMVlRPYnlNdkJhV3FiWld0WUJBS2dlSFVlT3FndGR2Q01LNVhKM3N5eHBIWHFBM3piSU5VZE44UkFETlBsWURiMDdsSDc1U0U0N1BKODFjUjZ0SjFwNUVsQ2FFRXh2c1NRbXh3QUg?oc=5",
-          "fecha": "2026-12-30 11:21"
-        },
-        {
-          "titulo": "Which of the Top 4 Healthcare Stocks That Fell This Week Has the Strongest Recovery Case: Revolution Medicines (NASDAQ:RVMD), Insulet (NASDAQ:PODD), Arbutus Biopharma (NASDAQ:ABUS) or Anavex Life Sciences (NASDAQ:AVXL)? - kalkine.com",
-          "fuente": "kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPN3BNdndwWHNzU2lrUHRjUXRpSVlqbGlZcWlXM0ozVkhiY1EzWHBCcmF3UkpEc3FFUzRRXzZwQjE1MU9aTlJhdWc1enFNLW9pQ1h1czJMbWlXX3FMdThqZ0tyUDVRSUpIUGtEUF85dnRvTHlUaG1pNWpndWxMMnpkaHpDRXEzenFlT0EwbmVHR19mVE9LM3dtZGJpb3ZQWjgxWmZwVGJ0Y0o4RDVHMkE1R1BOOTJqdVRqRjJxTldrYnAxWGRPLXNNV1ZsUVRpZUVjRU5pdmk5SEtEbnZydjlYemdjb0JNdUt6aTBkX09ZTElBT1A0WnRWUXMxMXVqZFFkTWtyVlh0LWRUQWx5YzFLdDU3cmRQNW1vMzhPMkpHdTJHMmdoVHZDSFNHdnEza1JoYkVYc2pSSFVBSUVfZFdzZEw1UDRJYXdTYzNzSHRpRlRWeHpMclBfU0JpWQ?oc=5",
-          "fecha": "2026-12-30 11:21"
         }
       ],
       "grupo": "biotecnologia"
@@ -267,28 +181,22 @@
     {
       "clave": "RYTM",
       "nombre": "Rhythm Pharmaceuticals",
-      "estado": "con_noticias",
-      "noticias": [
-        {
-          "titulo": "AstraZeneca's $12 Billion Rhythm Acquisition: Why LG Chem's Royalty Rate Dropped to 1% - BigGo Finance",
-          "fuente": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80OXQ0ZFU1N0lydExYaEhkaXNUVE5aQXd3b040Ym42TWI1dlk4eHpzR2ZqQmRWTVJOOTdETHh5dTMwUk1mbFJmTERlZ183amZsNGd5aUhPT1pCS3RlZ1BvQmoycXFWZHZ3TUZPeTRzd3RHN3RpaXc?oc=5",
-          "fecha": "2026-12-29 16:55"
-        },
-        {
-          "titulo": "AstraZeneca's Rhythm deal puts focus on LG Chem's uncertain returns - Chosunbiz",
-          "fuente": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVJKcG1vQjhQLWhyVk5pbUtUcWxGZ3pHMVlCNEsyNnBibnkyM0RmNTY2b3ZCZkc1R3Bja2Iwd2xJQ3MxVllrODFkbUpZOXlwUC0zQ09pWWZsYnNtTHVxQ1RBbE5aaGFBZmZKR2xmSUdxektvZ2NMUElYMDBJWjFlZtIBlAFBVV95cUxQSVBaaEJPUE14dmxnaE40TkdJTUtVbWVacUZvc01UMHVYbG1rVVU5LUVHeGF6aWZKX3BvTHgwZy1EYXdjT04tSnFzNXpseVZlTDBoRnFZQ0RvR1lwOEhISHN1V08tcGw5c3hyRjJkTUlrMDBvYXMxcWdWMVVRZzhXYlZieV9VYmtMVWNUS1hPZU1UZXNq?oc=5",
-          "fecha": "2026-12-29 16:00"
-        }
-      ],
+      "estado": "sin_noticias",
+      "noticias": [],
       "grupo": "biotecnologia"
     },
     {
       "clave": "TNGX",
       "nombre": "Tango Therapeutics",
-      "estado": "sin_noticias",
-      "noticias": [],
+      "estado": "con_noticias",
+      "noticias": [
+        {
+          "titulo": "Tango Therapeutics Inc (NASDAQ: TNGX) Dividend History, DPS & Yield - grafa.com",
+          "fuente": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSGJjSF96NU15cFgtaEJaVTJWMFl4THVzc2pnLV9GcTNuU3N1UHgxSkhHTThWdDRWWU13Z3cwaHZIak80UEp6cGZQQWpJdFZ5RmJmSWxvMDJxeXlfa1RHSg?oc=5",
+          "fecha": "2027-01-01 11:35"
+        }
+      ],
       "grupo": "biotecnologia"
     },
     {
